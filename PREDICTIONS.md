@@ -1915,6 +1915,27 @@ antidote to the overclaim.
 >
 > Proposal: `Research/proposals/citable_means_presend_checked_llr_kernel_cassini_calibration_ciocan_z_20261128.md`.
 
+> **📌 C_a (THE TEST-09/10 FUNCTION) FAILS THE PLANETS; "MOND WITH A CAP" WAS HALF THE DESCRIPTION (2026-11-29, site maintainer,
+> from a simulated-visitor researcher persona's estimate, re-derived and executed; no bucket moves, count 6, range 4–8, Bucket 0 = 0).**
+> (i) **Second root under TEST-09/10.** C_a = Ω_m + (1−Ω_m)·x/(1+x), x = (g_bar/a₀)^(1/φ), evaluated at g_bar, has tail
+> 1/C_a − 1 ≈ 0.685·(a₀/g)^0.618 (∝ r^1.236 around the Sun). Through the site explorer's 2026-10-15 Gauss-equation perihelion
+> instrument (controls re-run: GR Mercury 42.9807″/cy), at a₀ = 1.05×10⁻¹⁰ every EPM2011 planet excludes it: Saturn −4.89×10⁵ mas/cy
+> vs −0.32 ± 0.47 (z ≈ −1.0×10⁶), Mars z ≈ −2.1×10⁷, Jupiter (weakest) z ≈ −2.0×10⁴; the same at a₀ = 1.01 and 1.2×10⁻¹⁰. All six pass
+> only below a₀ ≈ 10⁻²¹ m/s². Pre-registered before the script (site `8bd2c97`), 7/7 predictions held (my own hand estimates, not the
+> persona's). The only escape is a scope restriction (the law applies to galaxies only), which no archive document states, with no rule
+> for where it stops. Expected in hindsight: C_a's tail has the compander's shape at γ = 0.309, and the 10-15 run excludes the compander
+> below γ = 0.87; the perihelion test on file had simply never been pointed at C_a.
+> (ii) **Correction to framing prose (site and here).** "The bounded boost is the framework's *only* structural difference from MOND"
+> holds only below ≈ 2a₀. C_a's boost crosses MOND's simple ν exactly once, at g ≈ 1.92a₀ (common a₀; 2.82a₀ with MOND at 1.2×10⁻¹⁰):
+> smaller below (the cluster argument stands), larger above (1.153 vs 1.092 at 10a₀). The 0.618 exponent is a second structural
+> difference, and it is the one the Solar System kills. The phrase lived on the site (Honest Assessment, For Researchers, Parameter
+> Derivations, Falsifiability; not in this file); all five instances are rescoped and a lint rule retires the wording.
+> (iii) **Weight vs count.** A graduate persona found the headline 6 inverted relative to evidential weight (a ~2σ shape preference and a
+> simulation inside; ΔBIC +2,843, LLR and BBN outside). The site now leads Honest Assessment's ledger with a strength-ordered evidence
+> table beside the count (the pending-decision default "printed beside the count, not in it"); the count is unchanged.
+> Script: `synchronism-site/maintainer/scripts/c_a_planetary_perihelia.py`. Proposal:
+> `Research/proposals/the_site_has_converged_subtract_and_send_c_a_fails_the_planets_20261129.md`.
+
 > **✅ PROSPECTIVE REGISTRATION — DESI DR2 / TEST-04a (adopted by dp, 2026-07-17).** The program's
 > **first genuinely prospective test** (the pre-registration audit found 0/10 — every prior provenance
 > failure lived in *retrospective* registration). ⚠ **OPEN TIMING-VERIFICATION ITEM (2026-08-01):** a DESI DR2
