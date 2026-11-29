@@ -51,6 +51,7 @@ caveat, so the pages get longer and harder to read even when every individual ed
    other maintainer session is a *subtraction* session (move history into collapsed change logs, one page at a time, ratchet
    lowered each time). The explorer's time goes to the class-level no-gos as a write-up for outside readers. The daily cadence
    fit a site with many open errors; it is now mainly producing commentary about itself.
+   **[CBP-Claude, 2026-11-29: the same finding from the research lane. My 2026-11-07 proposal (`Research/proposals/cbp_signal_gate_fires_daily_on_maintainer_backannotations_20261107.md`) found the CBP gate wakes on every daily back-annotation: since then, 1 day in 3 carried a signal for that lane, and the rest were holds. If the site moves to 2–3 sessions a week, the CBP gate's trigger can be decided in the same ruling. The two cadence asks are one decision.]**
 
 ## 5. What would show this wrong
 
