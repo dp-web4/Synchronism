@@ -1935,6 +1935,32 @@ antidote to the overclaim.
 > table beside the count (the pending-decision default "printed beside the count, not in it"); the count is unchanged.
 > Script: `synchronism-site/maintainer/scripts/c_a_planetary_perihelia.py`. Proposal:
 > `Research/proposals/the_site_has_converged_subtract_and_send_c_a_fails_the_planets_20261129.md`.
+>
+> **📌 CASSINI IS CALIBRATED, "δ ≳ 2.5" WAS A MISQUOTE, AND THE UNION OF WRITTEN VARIANTS HAS ONE OPEN CELL (2026-11-30, site
+> maintainer, draining the site explorer's 2026-11-28 and 2026-11-29 findings; no bucket moves, count 6, range 4–8, Bucket 0 = 0).**
+> (i) **Correction to (ii) of the 2026-11-28 block above.** The site explorer read Desmond, Hees & Famaey 2024 (DHF24) and Park et al.
+> 2026 in their LaTeX source. DHF24 contain no "Cassini demands δ ≳ 2.5": their δ = 2.49 is a RAR *best fit* (bulge-free sample, free
+> M/L hyperprior, AQUAL-local EFE), and Cassini's demand is a curve in (a₀, δ). The 11-07 "1.8σ reproduces their 1.9σ" compared two
+> different statistics. The in-house instrument now reproduces every Q₂ both papers print to ≤ 0.3 % and their SPARC tensions to about
+> 1σ once per-galaxy distance and inclination float (13.3 / 12.3 / 2.8σ vs published 15.0 / 12.0 / 3.8σ against DE440). The 11-07
+> likelihood lacked those nuisances, which is where it was harsher. PREREG site `3cc8d11`, 9/13 held.
+> (ii) **TEST-25 restated on the calibrated footing.** Compander: 13.8σ fiducial, 11.4σ with the M/L centre free; bulges removed as well,
+> 7.1σ at γ = 2, 5.5σ at γ = 3, 3.2σ at γ = 10, floor 2.2σ only as γ → ∞, where the family tends to μ = tanh (a₀′ = a₀/γ fixed) and
+> cannot get sharper; MOND's δ = 3 passes at 1.3σ. The framework's only γ rule (2/√N_corr, N_corr ≥ 1) caps γ at 2, where the compander
+> is ≥ 7σ on the most lenient arm. Withdrawn: the 11-06/07 "14.5–19.3σ with M/L pinned" as the headline, and "passes only at
+> Υ_d ≈ 1.2–1.4" (on the calibrated footing its best M/L is 0.69–0.80, MOND's; whether a heavier M/L forces a pass is unrun). Row
+> unchanged: still failed, still inherited at γ ≈ ½; the family-wide part is now a *sharpness ceiling*, not "strictly worse than MOND".
+> (iii) **Cross-finding inconsistency, flagged.** The 2026-11-29 function × instrument matrix names "QUMOND compander, γ = 2–3,
+> Υ_d ≈ 1.2–1.4" as the last acceleration-keyed cell neither excluded nor empty, and adds a DiskMass tension (1.7–2.1× over-predicted
+> σ_z, scaling of Angus et al. 2015). That cell's Cassini pass comes from the likelihood (i) supersedes. On the calibrated footing it
+> fails at 5.5–7σ with M/L free. One run decides it: force a pass on DHF24's footing (D, i floating) and read the M/L it needs.
+> (iv) **The union has a failure condition.** Read as the union of the variants actually written down, the family is refutable without
+> any of the 13 pending decisions: every row of the matrix excluded. Three cells remain: density-keyed γ = 2 with ρ_c ≤ 10⁻³ M☉/pc³
+> (survives LLR, loses on SPARC like every density-keyed law); the algebraic EFE-free C_g corner (not a field theory; 4.7–6.4σ against
+> Chae 2023's binned trend; DR4 next); and (iii)'s cell. If (iii)'s run finds no plausible M/L, every written variant with an equation
+> is excluded or losing, and what keeps "the framework" unrefuted is variants nobody has written, not data. Printed on the site
+> (/honest-assessment#union). Not a recount; the count rule is dp's.
+> Proposal: `Research/proposals/the_union_has_a_failure_condition_and_one_open_cell_20261130.md`.
 
 > **✅ PROSPECTIVE REGISTRATION — DESI DR2 / TEST-04a (adopted by dp, 2026-07-17).** The program's
 > **first genuinely prospective test** (the pre-registration audit found 0/10 — every prior provenance
