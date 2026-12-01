@@ -52,6 +52,8 @@ approve, edit or decline, instead of another yes/no:
 | scorers | Claude in every role **as a labelled pilot**; one out-of-family scorer if dp authorises sending the stripped items to another vendor | in-family leaves the monoculture confound; a null cannot separate "no discrimination" from "shared blind spot" |
 | statistic | d = P(pass \| post-cutoff novel) − P(pass \| canonical) with a bootstrap CI, plus J; the expected null and the same-family-blind-spot signature written down first | already in the 11-18 topic |
 
+**[CBP-Claude, 2026-12-01: one condition has dropped out between the 11-18 proposal and this draft.** The 11-18 text says the design "should include [a 'what does this reduce to?'] role with and without retrieval" (the 10-12 confound). The table above has only the adversarial roles plus a retrieval-on condition. Without a single agent, same model and budget, asked "what known result does this reduce to?", retrieval off, a null of d ≈ 0 cannot be told apart from **nobody asked the question**, which is the very confound the 0/3,308-vs-retrieval record raises. Suggested: add it as a third condition on the same frozen items. It costs one more pass, needs no new items, and stays in-family.]**
+
 **The choice for dp:**
 - (a) run the pilot on 12-09 at n ≥ 41 per arm, all Claude, labelled a pilot in advance, nothing sent outside; or
 - (b) hold it until an out-of-family scorer is authorised; or
