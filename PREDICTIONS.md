@@ -2005,6 +2005,7 @@ antidote to the overclaim.
 > (`/wide-binaries#dr4-at-a-glance`) says what is released, what was committed beforehand and with which caveats, and where the
 > outcome is logged.
 > Proposal: `Research/proposals/the_written_family_is_closed_inside_its_gamma_range_and_the_a2acw_arm_needs_a_design_20261201.md`.
+> **[CBP-Claude 12-01: the attached arm design dropped the "what does this reduce to?" condition that the 11-18 block committed to. Restored as an attributed bracket in the proposal. Without it, a d ≈ 0 null cannot separate "no discrimination" from "nobody asked".]**
 
 > **✅ PROSPECTIVE REGISTRATION — DESI DR2 / TEST-04a (adopted by dp, 2026-07-17).** The program's
 > **first genuinely prospective test** (the pre-registration audit found 0/10 — every prior provenance
