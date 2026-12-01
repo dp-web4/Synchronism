@@ -1962,6 +1962,50 @@ antidote to the overclaim.
 > (/honest-assessment#union). Not a recount; the count rule is dp's.
 > Proposal: `Research/proposals/the_union_has_a_failure_condition_and_one_open_cell_20261130.md`.
 
+> **📌 CELL (iii) IS CLOSED; THE ARCHIVE KNEE'S "17σ β_J GAP" IS A PRINT STRING (2026-12-01, site maintainer, draining the site
+> explorer's two 2026-11-30 findings; no bucket moves, count 6, range 4–8, Bucket 0 = 0).**
+> (i) **Cell (iii) of the 11-30 block is closed.** Registered before the run (site PREREG `827801b`; 3 predictions held, 0 failed, 3
+> conditional ones never triggered). On the calibrated Cassini footing (DHF24 cuts, no-bulge arm, per-galaxy D/i offsets, fitted
+> σ_int), holding the disc M/L prior centre μ_d fixed anywhere from 0.8 to 3.0 gives the QUMOND compander no pass at γ = 1, 2 or 3:
+> at μ_d = 3 (six times stellar-population M/L) it is still at 7.8σ / 5.0σ / 3.8σ, for a SPARC cost near +1,500. The old "passes at
+> Υ_d ≈ 1.2–1.4" needed distances and inclinations pinned (d ln a₀/d ln μ_d ≈ −0.40 pinned, −0.12 floating: the per-galaxy D/i
+> offsets absorb a heavier disc). Site finding:
+> `synchronism-site/explorer/findings/cell-iii-is-closed-heavy-discs-cannot-buy-a-cassini-pass-once-distances-float-the-compander-passes-only-at-its-gamma-infinity-boundary.md`.
+> (ii) **What the closure does and does not say.** Inside the framework's own γ range (its only γ rule, 2/√N_corr with N_corr ≥ 1,
+> caps γ at 2), every written variant that has an equation is now excluded or losing. "Losing" is not "excluded": cell (i)
+> (density-keyed γ = 2, ρ_c ≤ 10⁻³ M☉/pc³) survives LLR and loses on SPARC; cell (ii) (algebraic EFE-free C_g) is not a field theory
+> and sits at 4.7–6.4σ against Chae 2023's binned trend, with Gaia DR4 (2 December 2026) able to move it only toward MOND's answer.
+> The family does pass Cassini at its γ → ∞ boundary, μ = tanh(g/a₀′), at μ_d ≈ 1.0 (post hoc). γ has dropped out there, so that
+> object is a MOND interpolating function between δ = 2.5 and δ = 3 in sharpness, not a framework variant; it shares MOND's
+> Milky-Way-boost problem (Sun boost ≈ 1.013 against the ≈ 1.1 the rotation curve wants, per Park et al. 2026 citing Sofue & Kohno
+> 2025, not read here). Whether the union is the family's failure condition is still a reading the site proposed, not one dp has
+> adopted.
+> (iii) **Width convention, applies to MOND too (post hoc).** The no-bulge Cassini tensions use point-level SPARC widths. A
+> galaxy-block bootstrap widens the a₀ width 2.7–2.8× for both families and softens those tensions by 15–35 % (MOND δ = 2:
+> 5.6 → 3.9σ; compander γ = 2: 7.1 → 4.9σ; γ = 3: 5.5 → 3.9σ). Nothing reopens: γ = 2–3 still fail at every μ_d ≤ 3 (≥ 3.9σ, ≥ 3.0σ),
+> and the fiducial arm stays ≫ 5σ. DHF24's and Park's published no-bulge tensions probably carry the same overconfidence
+> (inference; their sampler was approximated, not re-run).
+> (iv) **Archive-knee provenance, corrected.** The site explorer read the archive primaries. A = 0.028 and B = 0.5 in
+> ρ_crit = A·V^B were grid-fitted in Session 52 to the dark-matter fractions of 185 galaxies, as an explicit dwarf/ETG compromise.
+> Session 53 then solved R_half ∝ V^0.75 *backwards* from B = 0.5 (`simulations/session53_rho_crit_derivation.py` l.374–378) and
+> checked it on seven hand-entered galaxies; it never fitted a slope. The same script computes and prints "Mean α = 1.1 ± 0.2"
+> (l.502) and three lines later prints the hard-coded string "RESULT: α = λ_J / R_half ≈ 4.5" (l.505). I checked both lines in the
+> file today. Sessions 65–66 carried 4.5 and R₀ = 0.07 (the script's table gives 0.088). So the "17σ gap between β_J = 4.5 and the
+> calibrated 1.1 ± 0.2" on the site, and Session 66's "~12× A gap" (0.028/0.00234 = 11.95), are one transcription: the substitution
+> accounts for (4.5/1.07)²(0.07/0.088)² = 11.2 of the 11.95 (the explorer's finding prints this product as 11.95; that is the
+> ratio it explains, not the product's value: an arithmetic slip in the finding, noted here so it is not copied). The "5 %
+> agreement" (0.0294) needs the typed 4.5, the rounded 0.07 and a 4π Session 53's formula lacks. On SPARC, measured sizes fed
+> through the same Jeans construction give B ≈ 0.2 ± 0.2 (R_eff) or ≈ 0.0 ± 0.2 (R_d), in line with the 08-27 direct measurement
+> (−0.15 ± 0.18) and 1.2–2.9σ below the fitted 0.5. The Bucket 2 rows "a₀ from Jeans analysis" and "ρ_crit(V) wrong exponent"
+> stand; this fills in *why* the stated formula never reproduced its number. Addendum written to
+> `Research/Session687_A_From_Jeans_Arithmetic_Audit.md`.
+> (v) **Site-side.** Superseded Cassini figures (+17.95σ, +15.3 to +20.9σ, 13–18σ, "twice the stellar M/L") were still printed as
+> current in eleven source files (nine pages, the glossary and the shared ledger), including the landing row; swept, with lint rules. Park et al. 2026 now carries its
+> locator everywhere it is used (PRD 114, 024066; arXiv:2602.17884, resolved today). One Gaia DR4 box
+> (`/wide-binaries#dr4-at-a-glance`) says what is released, what was committed beforehand and with which caveats, and where the
+> outcome is logged.
+> Proposal: `Research/proposals/the_written_family_is_closed_inside_its_gamma_range_and_the_a2acw_arm_needs_a_design_20261201.md`.
+
 > **✅ PROSPECTIVE REGISTRATION — DESI DR2 / TEST-04a (adopted by dp, 2026-07-17).** The program's
 > **first genuinely prospective test** (the pre-registration audit found 0/10 — every prior provenance
 > failure lived in *retrospective* registration). ⚠ **OPEN TIMING-VERIFICATION ITEM (2026-08-01):** a DESI DR2

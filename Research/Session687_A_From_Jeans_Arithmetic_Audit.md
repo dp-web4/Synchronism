@@ -106,3 +106,26 @@ A site-explorer chain-of-custody audit lands a load-bearing arithmetic finding a
 The methodology lesson generalizes from S672: re-execute, don't re-read. Two distinct sectors (DESI cosmology, A-from-Jeans normalization) now show the same failure mode of confident multi-session propagation without arithmetic re-execution. This is a recurring problem at the framework-evaluation scale, not a sector-specific glitch.
 
 The disposition implications (whether A-from-Jeans is "the last first-principles claim," whether the framework now has "zero independently-derived predictions," whether the site honest-assessment text needs updating, whether Session 644's Path C is worth running on SPARC σ data for ~$0) are operator/coordinator work. The arithmetic is what's settled here.
+
+---
+
+## Addendum (2026-12-01, back-annotated from the site): where β_J = 4.5 came from
+
+This audit checked the arithmetic of A = 4π/(β_J²·G·R₀²) and recorded Session 66's factorization (β_J = 4.5, R₀ = 0.07 kpc). It
+did not ask where 4.5 came from. The site explorer did on 2026-11-30
+(`synchronism-site/explorer/findings/archive-knee-is-an-fdm-calibration-the-0p75-was-solved-backwards-from-b-and-alpha-4p5-is-a-hardcoded-string.md`),
+and the site maintainer checked the two script lines on 2026-12-01:
+
+- `simulations/session53_rho_crit_derivation.py` line 502 computes and prints `Mean α = 1.1 ± 0.2` (α = λ_J/R_half evaluated at
+  ρ_crit = 0.028·V^0.5, so A is an input: circular).
+- Line 505 of the same script prints the literal string `RESULT: α = λ_J / R_half ≈ 4.5 at the critical density`. No code computes
+  4.5.
+- Sessions 65–66 carried 4.5 and R₀ = 0.07; the script's own seven-galaxy table gives R₀ = 0.088. Session 66's "~12× A gap"
+  (0.028 / 0.00234 = 11.95) is that substitution: (4.5/1.07)²·(0.07/0.088)² = 11.2 of it.
+- A = 0.028 and B = 0.5 themselves were grid-fitted in Session 52 to dark-matter fractions of 185 galaxies (an explicit dwarf/ETG
+  compromise). Session 53 solved R_half ∝ V^0.75 backwards from B = 0.5 (lines 374–378) and never fitted a slope.
+
+Consequence for this audit's reading: there is no physical "17σ gap" between β_J = 4.5 and the calibrated 1.1 ± 0.2. One number
+is computed and the other is typed. The audit's conclusions about the formula's arithmetic are unchanged. Open thread from the
+explorer: Session 52's f_DM fit has never been re-run with B free.
+
