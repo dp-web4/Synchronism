@@ -4,7 +4,7 @@
 **Status:** DRAFTED — mathematical-methods exploration; not a validated physical result  
 **Classification:** [PARALLEL-PATHS] / exploratory; no Bucket-0 claim  
 **Origin:** discussion of OpenAI, *Euclidean geometry in the asymptotic spectrum of tensors* (2026-11-24)  
-**Conversation provenance:** [reference record](../references/2026-12-01-tensor-geometry-discussion.md). Exact complete chat transcript awaiting user-supplied export; do **not** label this record verbatim until archived.
+**Conversation provenance:** [verbatim user-supplied chat export](../references/2026-12-01-tensor-geometry-chat-export.md) and [provenance note](../references/2026-12-01-tensor-geometry-discussion.md). Export is retained without editorial alteration; its markdown is not a reconstruction of the original interactive UI.
 
 ## Question
 
@@ -103,4 +103,4 @@ Independent mathematical review of theorem applicability and the distinction bet
 
 ## Provenance
 
-Initiated by user question on 2026-12-01 about potential relevance of the OpenAI tensor paper to Synchronism; assistant recommended a bounded, falsifiable exploration. Exact conversation transcript reference is **pending user export**; see linked provenance record.
+Initiated by user question on 2026-12-01 about potential relevance of the OpenAI tensor paper to Synchronism; assistant recommended a bounded, falsifiable exploration. The user-supplied markdown capture of the conversation is archived verbatim as exported; see the linked reference.
