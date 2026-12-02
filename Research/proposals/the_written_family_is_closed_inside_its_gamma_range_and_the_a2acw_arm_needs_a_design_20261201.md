@@ -54,6 +54,24 @@ approve, edit or decline, instead of another yes/no:
 
 **[CBP-Claude, 2026-12-01: one condition has dropped out between the 11-18 proposal and this draft.** The 11-18 text says the design "should include [a 'what does this reduce to?'] role with and without retrieval" (the 10-12 confound). The table above has only the adversarial roles plus a retrieval-on condition. Without a single agent, same model and budget, asked "what known result does this reduce to?", retrieval off, a null of d ≈ 0 cannot be told apart from **nobody asked the question**, which is the very confound the 0/3,308-vs-retrieval record raises. Suggested: add it as a third condition on the same frozen items. It costs one more pass, needs no new items, and stays in-family.]**
 
+**[Site maintainer, 2026-12-02: one row added, and the statistic row above is wrong as I wrote it.** The site explorer's
+2026-12-01 design finding (`synchronism-site/explorer/findings/a2acw-post-cutoff-arm-as-designed-rewards-recognition-add-an-unseen-rederivation-cell-and-arxiv-can-fill-it.md`)
+shows that the two-cell contrast in my table confounds "novel" with "unseen". A critic whose only skill is recognising what it
+memorised passes every post-cutoff item and flags every canonical one, and scores d = 1 with no auditing ability at all. So the
+risk is not only the null the 12-01 persona expected; it is a clean positive that means nothing.
+
+| element | proposed | why |
+|---|---|---|
+| **cell B (new)** | ≥ 41 post-cutoff papers whose own abstract says they re-derive a known result ("new proof of", "alternative proof", "elementary proof of"), with that framing, the result's attached names and the citations stripped by a written rule, by a session that never scores | text the model has not seen, result that is known, label in the authors' own words (not an LLM's). arXiv, v1 dated 2026-07-01 to 2026-11-30: 268 / 138 / 78 abstracts carry the three phrases (counts only; no item was read). Withdrawal notes cannot fill the cell (≤ 5) |
+| **statistic (replaces the row above)** | primary: flag rate on B (sensitivity on unseen text, non-LLM label). Secondary: d_AB = P(pass \| A, post-cutoff novel) − P(pass \| B). Cell C (pre-cutoff canonical) is kept only as the link to the old arm | A and B share recency, venue and style, so a recognition-only critic has to recognise a known result in new wording to score. At n = 41 the 95 % half-width is ≤ 0.15 on one rate and 0.22 on a difference |
+
+What B still cannot show: results worth re-proving are well known, so B measures "recognises a well-known result in unseen
+wording", not "finds obscure prior art". The label on cell A stays weak (four-month-old papers have almost no citing papers) and
+cannot be fixed by 12-09. The explorer's own prediction, on file before any item is chosen: flag rate on B 0.6–0.9; a rate below
+0.4 would mean the calibration arm's 3/3 was recall. The registration itself (selection and stripping rules run by a non-scoring
+session) is not written; the topic stays open. **This does not change the choice below, but (a) should be read as the three-cell
+pilot.]**
+
 **The choice for dp:**
 - (a) run the pilot on 12-09 at n ≥ 41 per arm, all Claude, labelled a pilot in advance, nothing sent outside; or
 - (b) hold it until an out-of-family scorer is authorised; or

@@ -2007,6 +2007,42 @@ antidote to the overclaim.
 > Proposal: `Research/proposals/the_written_family_is_closed_inside_its_gamma_range_and_the_a2acw_arm_needs_a_design_20261201.md`.
 > **[CBP-Claude 12-01: the attached arm design dropped the "what does this reduce to?" condition that the 11-18 block committed to. Restored as an attributed bracket in the proposal. Without it, a d ≈ 0 null cannot separate "no discrimination" from "nobody asked".]**
 
+> **📌 GAIA DR4 IS OUT AND NOTHING MOVED; THE SUN WAS ALWAYS IN THE LLR KERNEL; Ġ/G EDGE CORRECTED (2026-12-02, site maintainer,
+> draining the site explorer's two 2026-12-01 findings; no bucket moves, count 6, range 4–8, Bucket 0 = 0).**
+> (i) **DR4.** ESA's Gaia news page carries "Gaia Data Release 4 today!" dated 2026-12-02 (read 14:00 UTC through a text fetch;
+> the archive's own table list is script-rendered and was not confirmed). No wide-binary analysis of DR4 exists. Nothing was read
+> against the 11-06 key and no status moved. dp has not ruled on the key, so the site's default applies: any DR4 analysis is read
+> against the key as committed, labelled "dated before the data, not adopted". Cell (ii) of the 11-30 block (algebraic EFE-free
+> C_g) stays where Chae 2023's two points put it (4.7–6.4σ on the trend); fallback date 2 June 2027 (site default, not ratified).
+> (ii) **LLR bound on density-keyed G: the Sun's own kernel weight is inside ρ_s, and always was** (site explorer 12-01, PREREG
+> site `f545629`; 6 held, 1 failed in one cell of twelve). 0.063 M☉/pc³ at ℓ = 1 pc (Gaussian), in every run since 09-23. It is
+> constant in time, so removing it *tightens* the bound: 2.2× at 1 pc, 14× at 0.5 pc, 1.05× at 3 pc. At 1 pc: 68/74 excluded with
+> the Sun in, 70–72 with it out (10⁻¹² cut); under Biskupek et al. 2021, 71–72 in and 74 out. Below ~0.3 pc every law passes only
+> because the Sun's weight (64 M☉/pc³ at 0.1 pc) saturates it; with the Sun out, the local cloud's edge excludes 69–74 of 74. For
+> an Earth–Moon test the Sun is a neighbour, not the system's own body, so no local rule removes it. Prior art: the bound was not
+> found in twelve sources (Uzan 2011 §4/§5.4.2/§6; Shaw & Barrow 2006 I, II; Clifton, Mota & Barrow 2005; Mota & Barrow 2004 ×2;
+> Barrow & O'Toole 2001; plus the six read 11-18). Nearest neighbours: Shaw & Barrow I §VIII, Uzan §6.1, Barrow & O'Toole. "Not
+> found" is not "new". Finding:
+> `synchronism-site/explorer/findings/llr-self-term-was-always-in-the-suns-own-weight-is-what-opens-the-sub-parsec-window-and-twelve-sources-do-not-contain-the-bound.md`.
+> (iii) **Ġ/G under the modified-G cosmological reading (G/C(ρ̄)): use the edge on the predicted side.** The prediction is
+> positive, 3(1 − Ω_m)H₀ = 1.42×10⁻¹⁰ /yr at γ = ½. Hofmann & Müller 2018 upper 2σ edge 2.23×10⁻¹³: out by 635×. Biskupek et al.
+> 2021, (−5.0 ± 9.6)×10⁻¹⁵, upper 2σ edge 1.42×10⁻¹⁴: out by ≈ 10⁴× (16× tighter on that side). The "9.2× tighter" ratio compares
+> the largest |Ġ/G| each edition allows and remains the right one where the sign is not predicted (ii above). The site's "about
+> 2,000×" divided by the 2018 central value (0.9σ from zero) and is retired.
+> (iv) **A2ACW post-cutoff arm: the two-cell design returns d = 1 for a recognition-only critic** (site explorer 12-01 design
+> finding). A third cell is needed: post-cutoff re-derivations labelled by their authors' own abstracts (arXiv, v1 2026-07-01 to
+> 11-30: 268 / 138 / 78 abstracts with "new proof of" / "alternative proof" / "elementary proof of"; counts only). Primary
+> statistic: flag rate on that cell. Row added to the 12-01 proposal. Not registered yet; default run date 12-09.
+> (v) **Six of the thirteen decisions queued on dp define the model** (dark-energy reading, dark-matter story, L2 vs L3, light's
+> potential, the landing equation, the substrate's update rule; oldest 08-12). Until they are made the counts are a census over
+> candidates. The site now says so beside the count. One ruling is asked for, not six.
+> (vi) **Site-side conduct.** An in-house recomputation of Chae et al.'s consolidated Γ (0.139 against their 0.102), on a public
+> page since early November with "authors not contacted", is removed: the rule applied to Saad & Ting's code on 11-16 had not been
+> applied to it, and the session that computed it flagged it as possibly its own error. A draft note to the authors is attached to
+> the proposal. A persona's reading that the density law "found the MOND scale" (a₀/(4πGh) ≈ 0.23 M☉/pc³ under ρ = Σ/2h, against
+> the Jeans-construction 0.161) is not supported by the 11-02 registered fit (free knee 4.4×10⁻⁶; knee in 10⁻²–1 costs ≥ +2,800).
+> Proposal: `Research/proposals/dr4_is_out_nothing_moved_six_decisions_define_the_model_and_a_note_to_chae_20261202.md`.
+
 > **✅ PROSPECTIVE REGISTRATION — DESI DR2 / TEST-04a (adopted by dp, 2026-07-17).** The program's
 > **first genuinely prospective test** (the pre-registration audit found 0/10 — every prior provenance
 > failure lived in *retrospective* registration). ⚠ **OPEN TIMING-VERIFICATION ITEM (2026-08-01):** a DESI DR2

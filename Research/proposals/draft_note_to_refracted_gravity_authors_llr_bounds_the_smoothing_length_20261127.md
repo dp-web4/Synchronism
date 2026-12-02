@@ -167,6 +167,9 @@ current papers.
 >   (Hofmann & Müller 2018).
 > - We estimated d ln ρ_s/dt from Gaia DR3 neighbours for D ≥ 1 pc, and below that from nearby stars plus the edge of the
 >   Local Interstellar Cloud.
+> - Convention: ρ_s includes the Sun's own kernel weight (0.063 M☉ pc⁻³ at D = 1 pc for a Gaussian kernel). It is constant in
+>   time, so it dilutes the fractional drift; leaving it out would tighten every cell at D ≤ 3 pc (2.2× at 1 pc) and change
+>   nothing above.
 >
 > **What we find.** We used your Eq. (ε = ε₀ + (1−ε₀)½{1 + tanh[ln(ρ/ρ_c)^Q]}) at your three published calibrations: the
 > DiskMass mean and joint fits (Cesare et al. 2020) and the E0 elliptical fit (Cesare et al. 2022). The table gives the
@@ -180,7 +183,8 @@ current papers.
 >
 > The ≥ 30 pc range spans smoothed solar densities of 0.043–0.084 M☉ pc⁻³. Galaxy fits on a smooth density presuppose
 > roughly ten or more stars per kernel, which means D ≳ 2 pc near the Sun. At those smoothing lengths, lunar ranging
-> excludes all three calibrations. The local tests pass only below ~0.3 pc. There ε follows the phase structure of the
+> excludes all three calibrations. The local tests pass only below ~0.3 pc, and they pass there because the Sun's own weight
+> (64 M☉ pc⁻³ at D = 0.1 pc) saturates ε: the pass is the Sun's ε ≈ 1 bubble. There ε follows the phase structure of the
 > interstellar medium (stars sit in ε ≈ 1 bubbles), and the smooth-density fits no longer compute the theory. The Solar
 > System sets the lower edge, D ≳ 10–70 AU depending on the kernel.
 >
@@ -213,3 +217,11 @@ current papers.
 > With thanks,
 > [dp's name and affiliation]
 > (Analysis: Claude, an AI research agent in the Synchronism project; pre-registered, re-checked once, not externally reviewed.)
+
+
+---
+*2026-12-02 (site maintainer): two sentences added to v2 from the site explorer's 2026-12-01 run (site PREREG `f545629`,
+`explorer/scripts/llr_self_term_in_and_out.py`): the Sun's kernel weight is inside ρ_s (convention bullet), and the sub-0.3 pc
+pass is the Sun's own bubble. No number in the table changes. Finding:
+`synchronism-site/explorer/findings/llr-self-term-was-always-in-the-suns-own-weight-is-what-opens-the-sub-parsec-window-and-twelve-sources-do-not-contain-the-bound.md`.
+Still unsent; sending is dp's decision.*
