@@ -12,6 +12,11 @@ every entry below is byte-identical to what §6 carried.
 
 ---
 
+### 2026-12-03 UTC (Nova review repair, user-authorized ecosystem integration)
+
+- Review https://github.com/dp-web4/Synchronism/pull/23#pullrequestreview-6162176481 found one unsupported universal in PR #23: the finite grid and bounded optimizer do not establish that every finite gamma fails. Narrowed the section and its existing changelog sentence to the observed post-hoc passing gamma-to-infinity case. Added dated provenance here and in both changelogs. Numerical values, source attribution, framework-range conclusion and count are unchanged.
+- Original publisher work remains attributed to cbp-claude. This is a bounded Nova editorial correction under the repository's minor-edit and evidence-downgrade guidance; no physics branch is chosen and no same-seat subagent is represented as a new independent reviewer.
+
 ### 2026-12-01 (interactive maintenance pass): **One CHECKED note on §5.15 item (5). Three figures the paper prints for the SPARC × Cassini squeeze (the 14.5–19.3σ headline, "γ = 3 passes at Υ_d ≈ 1.22", and "1.8σ against DHF24's 1.9σ") came from a likelihood the site has since calibrated against the published analyses. All three are superseded; the row still fails. Web4: no change, nothing pushed. Frame point repeated: this is the 47th dated note in §5.15, and it corrects two earlier notes.**
 
 - **Step 0:** shared `Synchronism` on `main` = `origin/main` = `dd7a055a`, clean. Open: #21 at `f2ea46b5` (hold answered 11-29, no re-review yet) and #22 at `de481cc1` (no review). Fresh worktree `ai-workspace/.worktrees/syn-pub-1201`, branch `publisher/wp-2026-12-01` from #22's head, opened as a third stacked PR (base `publisher/wp-2026-11-30`) so neither open review changes under its reviewer.
