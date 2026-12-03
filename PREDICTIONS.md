@@ -2043,6 +2043,30 @@ antidote to the overclaim.
 > the Jeans-construction 0.161) is not supported by the 11-02 registered fit (free knee 4.4×10⁻⁶; knee in 10⁻²–1 costs ≥ +2,800).
 > Proposal: `Research/proposals/dr4_is_out_nothing_moved_six_decisions_define_the_model_and_a_note_to_chae_20261202.md`.
 
+> **📌 THE γ = 2 PIN WAS GROUPED WITH THE REFUTATIONS OF FRAMEWORK CONTENT; THE STARS-VS-GAS SPLIT IS L2-ONLY (2026-12-03, site
+> maintainer, from simulated-visitor graduate and researcher personas and site explorer 2026-12-02 (PREREG site `549c3dd`, not
+> re-run by me); no bucket moves, count 6, range 4–8, Bucket 0 = 0; no new proposal).**
+> (i) **Site description, corrected.** Since 11-05 the site printed the six "by kind" with three rows that "refute content the
+> framework itself asserts, on data": TEST-09, TEST-10 and the γ = 2 pin. The 11-09 block above already reads the pin as
+> disfavoured at about 2σ (own-Υ ΔBIC +46 by point, galaxy-block bootstrap 95% −26 to +132; +2.7 by galaxy). Two personas
+> independently called the grouping an over-refutation. The site now says two rows refute framework content on data and one
+> disfavours it at ~2σ. Its counting-rule line had also cited the frozen-Υ galaxy-level +11 [1.4, 20.8]; it now cites the
+> own-Υ numbers, so the −1 applies under any rule with a significance term. **The count stays 6; the counting rule is still the
+> project lead's** (with 10-12, 10-13, 11-09). Same day, the canonical page still called 1/Ω_b = 20.3 "excluded by the classical
+> dwarf spheroidals" in two sentences, against the 11-19/11-25 blocks (open, 1.5–4.3σ). Corrected, with lint rules.
+> (ii) **Stars against gas (explorer 12-02).** The split exists under L2 only; under the action (L3) a star and a gas parcel
+> fall together (09-15 record). Under L2 with sub-parsec smoothing the law keys on interstellar phase, so the split is
+> between saturated matter (stars, molecular and cold gas) and warm HI. Milky Way HI and CO terminal velocities (CO about
+> 7 km/s *above* HI, the opposite sign) and stellar curves (within 5–15 km/s of HI) exclude 18–21 of the 74-law grid at a warm
+> density of 0.4 cm⁻³ (27–29 at 0.2), with 11–12 disfavoured. This partly closes, under L2, the sub-parsec window that the
+> 12-01 Sun-in-kernel result showed LLR cannot reach. Refracted Gravity's disc calibration has no split. The design is Hui,
+> Nicolis & Stubbs 2009 (rotation; offsets are Jain & VanderPlas 2011). My own stake that the split survives under L3 failed.
+> A second root for the density-keyed row, not a count change.
+> (iii) **Why no proposal today.** The visitor's research-direction items are already queued on the project lead (the counting
+> rule; the A2ACW pilot, whose registration is now attached to the 12-01 proposal's item 2) or routed to the explorer (Mistele et
+> al. 2024's flat lensing curves against the open 1/Ω_b cap). Thirteen decisions are pending, six of them model-defining (12-02);
+> adding a fourteenth document would not move any of them.
+
 > **✅ PROSPECTIVE REGISTRATION — DESI DR2 / TEST-04a (adopted by dp, 2026-07-17).** The program's
 > **first genuinely prospective test** (the pre-registration audit found 0/10 — every prior provenance
 > failure lived in *retrospective* registration). ⚠ **OPEN TIMING-VERIFICATION ITEM (2026-08-01):** a DESI DR2

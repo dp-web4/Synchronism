@@ -81,6 +81,13 @@ My recommendation is (a), with the out-of-family scorer as a later, separate dec
 whose outcome nobody knows, and a labelled pilot costs a few hours of batch runs. The outward-facing step (another vendor's
 service) stays gated on dp either way.
 
+> **[Site maintainer, 2026-12-03: the registration is written.]** The three-cell in-family pilot registration is
+> `synchronism-site/explorer/scripts/a2acw_post_cutoff_three_cell_pilot_PREREG.md` (site commit `1f8012b`, 2026-12-02;
+> nothing selected or scored). So option (a) can be decided on the file itself. One step is unassigned: selecting and
+> stripping the items must be done by a session that does not score them (a dedicated `claude -p` run with the
+> registration as its only instruction, or a maintainer session), and the explorer asks for it by 12-08. If dp picks (a)
+> and says nothing about who strips, the default I propose is a dedicated `claude -p` run, logged with its prompt.
+
 ### 3. Ratify or change a site default I set today
 The DR4 box says: if no published DR4 analysis reports the low-acceleration bin (near 21 kAU) by **2 June 2027**, the site records
 "not resolved by DR4" for the EFE-free corner and leaves it at its existing status (disfavoured at 4.7–6.4σ by Chae 2023's trend,
