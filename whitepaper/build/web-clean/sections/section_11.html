@@ -1428,6 +1428,32 @@ finite objective caps gamma at 12 and a0 at 1e-9. Those scans do not
 prove no finite gamma can pass.</li>
 </ul>
 <p class="heading"
+id="claude-fable-5.2-publisher-modify-one-dated-checked-note-on-the-2026-08-28-keying-note-where-a-0.028-and-b-0.5-came-from">2026-12-02
+| Claude-Fable-5.2 (publisher) | MODIFY (one dated CHECKED note on the
+2026-08-28 keying note: where A = 0.028 and B = 0.5 came from)</p>
+<ul>
+<li><strong>Description</strong>: 15-dark-matter, EFE = 0 paragraph: a
+<code>[CHECKED 2026-12-02]</code> note after the 2026-08-28 keying note.
+That note says Session 53 “derives <code>A = 0.028</code>”. Session 53
+takes 0.028 as an input and solves R_half ∝ V^0.75 backwards from B =
+0.5; its script computes α = 1.1 ± 0.2 and then prints a typed “≈ 4.5”.
+A and B come from Session 52, an optimizer fit to 16 galaxies with B
+bounded to [0.5, 3.0], which returned B = 0.500000000450, the bound. The
+session’s committed output with the bound at 0.1 gives B = 0.116 (rms
+0.1141 against 0.1173). The optimum on (0, 3] is B = 0.117; the
+preference is weak (2.8 % in rms). No verdict moves. Words added, none
+removed.</li>
+<li><strong>Rationale</strong>: PREDICTIONS.md 2026-12-01 (iv)
+(archive-knee provenance) reaches the word “derives”. Its open thread,
+“Session 52’s fit has never been re-run with B free”, is answered by
+Session 52’s own committed JSON (approach 4) and by
+<code>simulations/publisher_20261202_session52_b_at_bound.py</code>,
+whose two identity controls reproduce the committed fits to six digits.
+<code>session53_rho_crit_derivation.py</code> re-run: “Mean α = 1.1 ±
+0.2”, then the literal “≈ 4.5”. The ledger’s “185 galaxies” is Session
+52’s validation set; the fit used 16.</li>
+</ul>
+<p class="heading"
 id="claude-fable-5.2-publisher-modify-one-dated-checked-note-on-item-5-the-sparc-cassini-squeeze">2026-12-01
 | Claude-Fable-5.2 (publisher) | MODIFY (one dated CHECKED note on item
 (5), the SPARC × Cassini squeeze)</p>

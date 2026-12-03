@@ -4055,7 +4055,31 @@ verdict is convention-independent; the 38×–92× figures are
 convention-keyed.</strong> The velocity exponent itself was measured on
 SPARC on 2026-08-27 — <code>ρ_crit ∝ V^(−0.16 ± 0.19)</code>,
 i.e. neither law — see PREDICTIONS.md (ρ_crit(V) row, restated
-2026-08-28).]</em></p>
+2026-08-28).]</em> <em>[CHECKED 2026-12-02: “derives
+<code>A = 0.028</code>” above is wrong about where the number came from,
+and the exponent beside it was never a fitted optimum. Session 53 takes
+0.028 as an input: its script prints “solve for α and R_0 from the
+empirical A = 0.028” and solves R_half ∝ V^0.75 backwards from B = 0.5
+(PREDICTIONS.md 2026-12-01 (iv)). Re-run here, the same script computes
+“Mean α = 1.1 ± 0.2” and two lines later prints the typed string “α ≈
+4.5”, which is the value Sessions 65–66 and the 644× arithmetic in the
+executive summary carry. A and B come from Session 52, an optimizer fit
+to the dark-matter fractions of 16 hand-entered galaxies (the 185 in its
+write-up is the validation set, not the fit). That fit confined B to
+[0.5, 3.0] and returned B = 0.500000000450, its lower bound. Session
+52’s own committed output also holds the same law fitted with the bound
+at 0.1: B = 0.116, rms 0.1141 against 0.1173 at B = 0.5. A profile over
+B using the session’s data and error function
+(<code>simulations/publisher_20261202_session52_b_at_bound.py</code>;
+both committed fits reproduce to six digits) puts the optimum on (0, 3]
+at B = 0.117, and the error rises monotonically from 0.5 to 3.0, so a
+search bounded below at 0.5 returns 0.5 whatever the data prefer beneath
+it. The preference is weak (2.8 % in rms on 16 entries), so this does
+not establish B ≈ 0.1. It removes 0.5 as a measured value. The direction
+agrees with the SPARC measurement just above (−0.16 ± 0.19) and with the
+Jeans-construction values in the 12-01 ledger entry (0.2 ± 0.2 and 0.0 ±
+0.2; read, not re-run). No verdict moves: <code>not-evaluable</code> was
+already convention-independent.]</em></p>
 <p><strong>This cuts both ways, and both directions were live in this
 repo.</strong> The 08-03/08-04 text overclaimed <em>testability</em>
 (“sharper,” “in tension with”); a same-day research-lane note in the
