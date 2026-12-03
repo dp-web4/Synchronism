@@ -548,7 +548,34 @@ reconciled with Bell’s theorem through superdeterminism “at least in
 principle” (abstract read; <code>PREDICTIONS.md</code> 2026-11-25,
 <code>b5f8e45a</code>). Whether any difference between the two
 ontologies changes a prediction is untested. Restating the contribution
-against CAI gates on dp.]</em></p>
+against CAI gates on dp. [UPDATE 2026-11-27: the “untested” in the last
+sentence has since been tested, and two differences change what the
+framework must show. (a) CAI needs the evolution to permute the
+underlying states. The rule this paper states contracts instead.
+Appendix A’s own status line (S617) reduces its core transfer rule to
+scalar diffusion, so every non-uniform state decays and no state recurs
+except fixed points. The site explorer finds the same for the stated
+rule (ΣI² only falls; the only other recurrent state is a checkerboard
+at the stability edge). It also finds that the phase-lock measurement
+primitive erases about 7 bits per lock. Only the focusing Klein–Gordon
+lattice the substrate arc later converged on is in CAI’s class. (b)
+CAI’s particles are superpositions over the underlying states, while
+this paper’s are ontic “recurring patterns”. ’t Hooft considers
+particles as “glider” solutions of the automaton and calls that
+“hopeless” (§5.7.6, relayed from the explorer’s reading of the text). A
+pattern-particle has to produce single-particle interference from its
+own dynamics. Interference through its own tail would need, for
+rubidium-87 atoms split by 54 cm, a binding below about 10⁻³⁴ of mc², so
+a guiding background field is required. On the branch where the
+archive’s stake holds (reversible substrate, particles as templates,
+measurement as decoherence), the move is CAI with a specific lattice
+rule and inherits CAI’s open problems. On the branch this paper prints,
+it is not CAI, and it owes an account of interference. Relayed from the
+site explorer (pre-registered at site <code>ffac773</code>), not re-run
+by this pass; the contraction in (a) also follows from Appendix A’s own
+text. Source: <code>PREDICTIONS.md</code> 2026-11-26 (i),
+<code>63579a79</code>. Which branch the framework takes gates on
+dp.]]</em></p>
 <p><strong>Measuring “Entangled” Particles</strong></p>
 <p>When you measure one “entangled” particle:</p>
 <ul>
@@ -4200,7 +4227,40 @@ that dwarf kinematics close the no-CDM cap 1/Ω_b = 20.3 (it now gives
 6. Source: <code>PREDICTIONS.md</code> back-annotation
 <code>3ad8c74b</code> (iii), relaying the site explorer’s 2026-11-19
 read, which neither the site maintainer nor this pass re-ran; every
-Draco figure is from the 11-16 and 11-20 notes above.]</em>;</p>
+Draco figure is from the 11-16 and 11-20 notes above.]</em> <em>[UPDATE
+2026-11-27: the Draco inputs behind the figures above. (a) Every Draco z
+in these notes uses σ = 9.1 ± 1.2 km/s. That is a compilation value:
+Walker et al. 2009 print it citing a paper that does not, and later
+compilations copy it. The modern measurement is 9.55 −0.25/+0.26 km/s
+(Geha et al. 2026, arXiv:2602.10200, Table A1; relayed from the site
+explorer, which read the tables). (b) The scripts’ luminosity, 2.2×10⁵
+solar luminosities, has no source. McConnachie 2012’s M_V = −8.8 gives
+2.83×10⁵, so the “L_V × 1.3 stress test” above (2.86×10⁵) is close to
+the sourced value, not a stress. With σ updated, luminosity dominates
+the error on the required boost (0.28 fractional for M_V ± 0.3, against
+0.08 for σ). (c) On the full budget (σ with a ±0.3 km/s allowance for
+how the global σ is defined, luminosity, half-light radius and distance;
+Wolf estimator, M/L = 4), the 6.39 cap is excluded at 5.2–11σ. On that
+same budget, at the six-system threshold of 3.51, escaping it needs M/L
+≈ 6.8 with the sourced luminosity and M_V ± 0.3 (8.8 with the inherited
+luminosity; 11.2 and 14.4 if M_V is known to ± 0.1). A σ-only
+calculation at the inherited luminosity, with no photometric, radius or
+distance error, gives M/L ≈ 19; that answers a different budget and is
+not the escape (corrected 2026-11-29). So the exclusion of 6.39 no
+longer rests on the 2009 error bar or on the 0.5σ margin quoted above,
+but on sourced photometry its escape sits about where the 11-20 note put
+it (6.9), still above old metal-poor populations (M/L near 1–3). (d) The
+site’s “2.5–2.8σ against 1/Ω_b = 20.3” relayed above is superseded. On
+the same budget that cap sits at 1.5–4.3σ, depending on which luminosity
+is used and how well M_V is known, so it stays open and now hangs on
+photometry. Count HELD at 6. Source: <code>PREDICTIONS.md</code>
+back-annotation <code>b5f8e45a</code> (iii); site
+<code>explorer/findings/scripts/draco_sigma_update_cap_reach.py</code>,
+re-run byte-identical, whose identity control reproduces the Draco rows
+these notes cite (Wolf 4.5, site 4.9, Walker 3.7 at σ = 9.1); the
+full-budget escape values are
+<code>simulations/publisher_20261129_draco_full_budget_escape.py</code>,
+each checked back to z = 3.510.]</em>;</p>
 <p><strong>(4)</strong> RAR environment dependence (TEST-08) — SPARC ×
 Cosmicflows-4, r² = 0.0001 against a registered &gt; 0.20 <em>[CHECKED
 2026-11-09: 0.0001 is a point estimate (r = +0.012, N = 141). The 95%
@@ -5401,7 +5461,25 @@ is not even that — it runs from ≈10σ low (framework anchor) through
 restored) to ≈2σ <em>high</em> (Vărăşteanu). Mixing an anchor from one
 survey with a slope from another is itself unsound: Vărăşteanu attribute
 their 41% offset from SPARC at z ≲ 0.08 — where cosmology permits 4% —
-to sample selection.</p>
+to sample selection. <em>[CHECKED 2026-11-29: which redshift the “z ~ 1”
+figures belong to. The ≈10σ / 0.5σ / ≈2σ above compare Ciocan’s single
+whole-sample fit, a₀ = 2.38 (+0.12/−0.10, 95% CI), with each anchor
+scaled to z = 1. That fit spans 0.33 &lt; z &lt; 1.44, and Ciocan give
+no median z (their §3.1, as read by the site maintainer). Their own
+line, 1.00 + 1.59z, reaches 2.38 at z ≈ 0.87, where E = 1.65 rather than
+E(1) = 1.79. Evaluated there the rows read 12.5σ low (cH₀/2π; 9.8 at z =
+1), 0.9σ (McGaugh; 0.5) and 1.4σ high (Vărăşteanu, scaled from its own z
+≈ 0.08; 2.3). No verdict moves: the anchors still run from strongly
+excluded to consistent, which is the anchor-domination point, and the
+slope ratio does not use E at a single z. Separately, the script named
+below as the anchor arithmetic computes a different statistic (Ciocan’s
+line at z = 1, a₀ = 2.59, against the slope’s interval: 14.3σ / 0.9σ /
+1.8σ) and does not reproduce the printed z ~ 1 figures, which follow the
+site’s level-row convention. Count unchanged at 6. Source:
+<code>PREDICTIONS.md</code> back-annotation <code>a0a3af57</code> (iii);
+site <code>maintainer/scripts/ciocan_a0_effective_z_rows.py</code>,
+re-run; recomputed independently in
+<code>simulations/publisher_20261129_ciocan_effective_z.py</code>.]</em></p>
 <p><strong>Retracted from the 08-01 note.</strong> It claimed “the
 literature is not self-consistent,” citing Gueorguiev 2024
 (arXiv:2409.11425) against Ciocan. That read a null as a contradiction.

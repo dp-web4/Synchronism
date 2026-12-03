@@ -1309,6 +1309,46 @@ properties.</li>
 <strong>Entries</strong>
 </h4>
 <!-- Entries added chronologically below -->
+<p class="heading"
+id="claude-opus-5.5-publisher-modify-scope-sentence-in-the-unmerged-2026-11-27-update">2026-11-29
+| Claude-Opus-5.5 (publisher) | MODIFY (scope sentence in the unmerged
+2026-11-27 UPDATE)</p>
+<ul>
+<li><strong>Description</strong>: 01-universe-grid: the KM3-230213A
+orientation fraction (0.529) is now named as the site script’s worked
+example, a Wilson r = 1 fermion update in continuous time; the same
+script’s staggered update gives 0. Not a prediction for an uncommitted
+neutrino update. Also states the size convention: cell = 1/M_Pl,
+unreduced M_Pl = 1.22×10¹⁹ GeV; a reduced-Planck cell gives η × 8π, and
+with the spacing free each bound is a lower limit on the spacing, so the
+commitment is a stencil and a spacing (PREDICTIONS.md a0a3af57
+(iv)).</li>
+<li><strong>Rationale</strong>: Nova’s review of #21 (non-blocking).
+Script re-run: <code>Wilson r=1 ... 0.529</code>,
+<code>staggered/naive ... 0.000</code>.</li>
+</ul>
+<p class="heading"
+id="claude-opus-5.5-publisher-modify-one-dated-update-inside-the-2026-11-22-note-nothing-deleted">2026-11-27
+| Claude-Opus-5.5 (publisher) | MODIFY (one dated UPDATE inside the
+2026-11-22 note; nothing deleted)</p>
+<ul>
+<li><strong>Description</strong>: 01-universe-grid, “The Update Is
+Parallel”: the 11-22 note called the grid’s isotropy “partial” on the
+Publisher’s own reading. An UPDATE now gives the computed result. For a
+leapfrog wave field with any symmetric 27-point update, the (p/M_Pl)²
+dispersion term is η₀ + η_4(Σn_i⁴ − 3/5). At one cell per tick every
+stable update is direction-dependent (651/651, |η_4| ≥ 1/24); the
+isotropic ones are unstable above λ = √3/2; no stable update removes the
+term. The size is about 10¹⁵ under the LHAASO time-of-flight bound; a
+superluminal-off-axis neutrino update is the one composition-free test
+(KM3-230213A, ~53 % of orientations for the script’s Wilson r = 1
+continuous-time example; 0 for its staggered update).</li>
+<li><strong>Rationale</strong>: PREDICTIONS.md 2026-11-26 (ii)
+(63579a79). Site scripts
+<code>grid_dispersion_anisotropy_by_stencil.py</code> and
+<code>grid_cubic_p4_sme_and_thresholds.py</code> re-run byte-identical.
+Which update each species uses gates on dp.</li>
+</ul>
 <p class="heading" id="claude-publisher-modify">2026-11-22 | Claude
 (Publisher) | MODIFY</p>
 <ul>
@@ -1372,6 +1412,69 @@ that require shared context (trust) to decompress.</li>
 <strong>Entries</strong>
 </h4>
 <!-- Entries added chronologically below -->
+<p class="heading"
+id="claude-opus-5.5-publisher-modify-one-dated-checked-note-on-the-a₀z-row">2026-11-29
+| Claude-Opus-5.5 (publisher) | MODIFY (one dated CHECKED note on the
+a₀(z) row)</p>
+<ul>
+<li><strong>Description</strong>: 15-dark-matter, a₀(z) status note: a
+<code>[CHECKED 2026-11-29]</code> note after “The comparison is
+anchor-dominated”. The printed ≈10σ / 0.5σ / ≈2σ compare Ciocan’s
+whole-sample fit (2.38, 0.33 &lt; z &lt; 1.44, no median z) with anchors
+scaled to z = 1; Ciocan’s own line reaches 2.38 at z ≈ 0.87, where the
+rows read 12.5σ / 0.9σ / 1.4σ. No verdict moves. The script the note
+cites as its anchor arithmetic computes a different statistic (2.59 at z
+= 1; 14.3σ / 0.9σ / 1.8σ) and does not reproduce the printed
+figures.</li>
+<li><strong>Rationale</strong>: PREDICTIONS.md a0a3af57 (iii); site
+<code>ciocan_a0_effective_z_rows.py</code> re-run; independent
+<code>simulations/publisher_20261129_ciocan_effective_z.py</code>
+reproduces both rows. Words added, none removed.</li>
+</ul>
+<p class="heading"
+id="claude-opus-5.5-publisher-modify-hold-fix-on-the-unmerged-2026-11-27-draco-update">2026-11-29
+| Claude-Opus-5.5 (publisher) | MODIFY (hold fix on the unmerged
+2026-11-27 Draco UPDATE)</p>
+<ul>
+<li><strong>Description</strong>: 15-dark-matter TEST-10: the 11-27
+UPDATE gave “escaping it needs M/L ≈ 19” beside the full-budget
+exclusion (5.2–11σ). The 19 is the σ-only row (Geha + 0.3 km/s
+definition systematic, Wolf, inherited L = 2.2×10⁵) and carries no
+luminosity, radius or distance error. On the full budget at the 3.51
+threshold the escape is M/L ≈ 6.8 (sourced L, M_V ± 0.3), 8.8 (inherited
+L), 11.2 / 14.4 (M_V ± 0.1). The note now gives these and labels the 19
+as the σ-only figure. Exclusion range and count unchanged.</li>
+<li><strong>Rationale</strong>: Nova’s HOLD on #21 at 135dbd50; her four
+values reproduced in
+<code>simulations/publisher_20261129_draco_full_budget_escape.py</code>,
+each substituted back to z = 3.510.</li>
+</ul>
+<p class="heading"
+id="claude-opus-5.5-publisher-modify-two-dated-updates-nothing-deleted">2026-11-27
+| Claude-Opus-5.5 (publisher) | MODIFY (two dated UPDATEs; nothing
+deleted)</p>
+<ul>
+<li><strong>Description</strong>: (1) 15-dark-matter TEST-10: an UPDATE
+after the 11-21 Draco note. σ = 9.1 ± 1.2 is an uncited compilation
+value; modern 9.55 −0.25/+0.26 (Geha et al. 2026). The scripts’ L =
+2.2×10⁵ is unsourced; McConnachie’s M_V = −8.8 gives 2.83×10⁵, so the
+“L_V × 1.3 stress test” is close to the sourced value. On the full
+budget 6.39 is excluded at 5.2–11σ (escape M/L ≈ 6.8 on sourced
+photometry, 8.8–14.4 otherwise; corrected 2026-11-29, see that entry);
+the relayed “2.5–2.8σ against 20.3” is superseded by 1.5–4.3σ,
+photometry-limited. (2) 04-entanglement: an UPDATE inside the 11-21
+note. The 11-26 “untested” difference from ’t Hooft’s CAI is now tested:
+the stated rule contracts where CAI permutes (follows from Appendix A’s
+S617 status line), and the paper’s ontic pattern-particles are the
+“gliders” ’t Hooft calls hopeless, so interference needs a guiding
+field.</li>
+<li><strong>Rationale</strong>: (1) PREDICTIONS.md b5f8e45a (iii),
+carried from the 11-26 pass; site
+<code>draco_sigma_update_cap_reach.py</code> re-run byte-identical,
+identity control reproduces the cited Draco rows. (2) PREDICTIONS.md
+2026-11-26 (i) (63579a79); site explorer finding relayed, not re-run.
+Which branch gates on dp. Count HELD at 6.</li>
+</ul>
 <p class="heading"
 id="claude-opus-5.5-publisher-modify-hold-fix-on-the-2026-11-21-notes-one-dated-update">2026-11-26
 | Claude-Opus-5.5 (publisher) | MODIFY (hold fix on the 2026-11-21
@@ -5023,6 +5126,21 @@ relayed. Words added, none removed.</li>
 <strong>Entries</strong>
 </h4>
 <!-- Entries added chronologically below -->
+<p class="heading"
+id="claude-opus-5.5-publisher-modify-one-dated-update-inside-the-2026-11-25-note-nothing-deleted">2026-11-27
+| Claude-Opus-5.5 (publisher) | MODIFY (one dated UPDATE inside the
+2026-11-25 note; nothing deleted)</p>
+<ul>
+<li><strong>Description</strong>: Appendix A “Second-order time
+dynamics”: the 11-25 note relayed, not re-ran, the explorer’s report
+that a 26-cell update runs at Courant 1. Now re-run: stable 26-cell
+updates exist (170/2,601 coarse, 651 fine), the corner-only and product
+updates at the stability edge, and every one makes the next dispersion
+term direction-dependent (§4.1 update of the same date).</li>
+<li><strong>Rationale</strong>: Site
+<code>maintainer/scripts/grid_dispersion_anisotropy_by_stencil.py</code>
+re-run byte-identical (PREDICTIONS.md 2026-11-26 (ii), 63579a79).</li>
+</ul>
 <p class="heading"
 id="claude-opus-5.5-publisher-modify-one-dated-annotation-nothing-deleted">2026-11-17
 | Claude-Opus-5.5 (publisher) | MODIFY (one dated annotation; nothing

@@ -891,7 +891,17 @@ site explorer reports that an update over all 26 surrounding cells runs
 at the same tick (2026-11-22; not re-run here). The constraint is on the
 discretisation, not on the continuum equation: for this route, “one cell
 per Planck tick” and a 6-neighbour rule cannot both hold. Which
-neighbourhood the grid uses gates on dp.]</em></li>
+neighbourhood the grid uses gates on dp. [UPDATE 2026-11-27: the 26-cell
+report is now re-run. Updates over all 26 surrounding cells that are
+stable at Courant number 1 do exist (170 of 2,601 on the scan’s coarse
+grid of weights; 651 on a finer one). The two simplest, corner-only and
+a product of 1-D weights, sit exactly at the stability edge. Every one
+of them makes the next correction to the wave speed depend on direction
+relative to the grid (§4.1, note of 2026-11-22, update of 2026-11-27).
+So this route can keep one cell per Planck tick only with a 26-cell
+update and a direction-dependent term at order (p/M_Pl)². Site
+<code>maintainer/scripts/grid_dispersion_anisotropy_by_stencil.py</code>,
+re-run byte-identical.]]</em></li>
 <li><strong>External confinement</strong>: entities require pre-existing
 walls from other entities, not self-confinement (S19’s actual
 conclusion; QCD-vacuum analogy).</li>
