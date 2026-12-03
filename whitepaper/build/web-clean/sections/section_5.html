@@ -4320,7 +4320,58 @@ Count HELD at 6. Source: <code>PREDICTIONS.md</code> back-annotation
 (pre-registered at <code>10d0bdf</code>; the Υ scan and over-maximal
 check are post-hoc); all re-run by the Publisher 2026-11-08 with
 matching values. The convergence scan is new in this pass and is in the
-2026-11-08 run log.]]</em>;</p>
+2026-11-08 run log.] [CHECKED 2026-12-01: three figures above came from
+a likelihood that has since been calibrated against the published
+analyses, and they are superseded. The verdict is not: the row still
+fails. The 11-07 and 11-08 instrument pinned every galaxy’s distance and
+inclination and used a fixed scatter. With per-galaxy distance and
+inclination floating, a fitted intrinsic scatter and a 25% per-galaxy Υ
+prior (the footing of Desmond, Hees &amp; Famaey 2024), the ledger
+reports that the instrument reproduces the Cassini quadrupole values
+printed by that paper and by Park et al. 2026 to within 0.3%, and their
+SPARC tensions to about 1σ (13.3 / 12.3 / 2.8σ against the published
+15.0 / 12.0 / 3.8σ). On that footing: (a) <strong>the 14.5–19.3σ range
+is withdrawn as the headline.</strong> The compander fails at 13.8σ on
+the fiducial sample and 11.4σ with the M/L centre free; with bulges
+removed as well, the most lenient arm, it fails at 7.1σ for γ = 2 and
+5.5σ for γ = 3. The “14.9–16.8σ” at γ = 2 above becomes 7.1σ, still an
+exclusion. (b) <strong>“γ = 3 passes at Υ_d ≈ 1.22 and γ = 2 at Υ_d ≈
+1.40” does not survive.</strong> With the disc M/L centre held fixed and
+a₀ refitted, no value up to 3.0 (six times the stellar-population value)
+gives a pass: γ = 2 sits at 6.1σ at 1.4 and 5.0σ at 3.0, and γ = 3 at
+4.6σ and 3.8σ, while the SPARC cost rises to about +1,500. The old pass
+needed the distances pinned; once they float they absorb a heavier disc
+and a₀ barely moves. So the sentence “it does depend on Υ_d near 0.5” is
+withdrawn for γ ≤ 3. A passing post-hoc case was found in the limit γ →
+∞, where γ drops out and the function becomes tanh(g/a₀′); that limit is
+outside the framework’s own rule γ = 2/√N_corr ≤ 2, and the run that
+found it is post-hoc. (c) <strong>The “1.8σ (Desmond, Hees &amp; Famaey
+2024 report 1.9σ …)” was not a reproduction.</strong> The two numbers
+are different statistics that happened to sit close. That paper’s δ =
+2.49 is a best fit to the RAR, and it states no threshold in δ that
+Cassini demands; what Cassini constrains is a curve in (a₀, δ). On the
+calibrated instrument the δ family’s own best fit (δ = 2.13 ± 0.22, no
+bulges) stands at 1.9σ by that paper’s statistic and 2.8σ against Park’s
+bound, and δ = 3 passes at 1.3σ. The contrast drawn above therefore
+stands in a different form: MOND’s family can be made sharp enough to
+pass, and the compander cannot within γ ≤ 2. One softening is not yet in
+the figures here: a galaxy-block bootstrap widens the a₀ uncertainty
+2.7–2.8 times (post-hoc, 82–110 resamples per cell), which lowers the
+no-bulge tensions to ≥ 3.85σ (γ = 2) and ≥ 2.95σ (γ = 3) at every disc
+M/L up to 3, and MOND’s δ = 2 at fixed shape from 5.6σ to about 3.9σ
+(the 7.1σ and 5.5σ above are fixed-shape figures too; with its shape
+free the compander’s best fit is γ = 5.5 ± 4.1 at 2.3σ, outside γ ≤ 2);
+the fiducial arm stays far above 5σ for both. Count HELD at 6. Source:
+<code>PREDICTIONS.md</code> back-annotation <code>dd7a055a</code>
+(i)–(iii) for the calibration and (a), (c); site explorer
+<code>8cf0909</code> (pre-registered at <code>827801b</code>) for (b)
+and the bootstrap, which the ledger had not yet drained when this note
+was written. Re-run by the Publisher 2026-12-01: the identity control of
+<code>cassini_force_pass_fixed_mu_d.py</code> (7.05σ at γ = 2, 5.47σ at
+γ = 3, matching) and five of its 24 cells (γ = 3 at 1.2, 1.4, 3.0; γ = 2
+at 1.4, 3.0), matching the committed output to 0.01σ. The calibration
+against the two published papers and the bootstrap were read, not
+re-run.]]</em>;</p>
 <p><strong>(6)</strong> the observer-relative Bell/CHSH substrate bet
 (B1) — S = 1.98 ≤ 2 on both arms. <em>[CHECKED 2026-11-21: the substrate
 in (6) is excluded by a measurement, not only by a theorem.
