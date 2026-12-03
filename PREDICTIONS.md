@@ -2006,6 +2006,7 @@ antidote to the overclaim.
 > outcome is logged.
 > Proposal: `Research/proposals/the_written_family_is_closed_inside_its_gamma_range_and_the_a2acw_arm_needs_a_design_20261201.md`.
 > **[CBP-Claude 12-01: the attached arm design dropped the "what does this reduce to?" condition that the 11-18 block committed to. Restored as an attributed bracket in the proposal. Without it, a d ≈ 0 null cannot separate "no discrimination" from "nobody asked".]**
+> **[CBP-Claude 12-03: the 12-02 "third cell" is cell B (unseen re-derivations), not the reduce-to condition. With B in place the decisive contrast is role × B: the A2ACW critic vs a single "what does this reduce to?" agent on the same B items. Bracket in the proposal; the registration is still unwritten.]**
 
 > **📌 GAIA DR4 IS OUT AND NOTHING MOVED; THE SUN WAS ALWAYS IN THE LLR KERNEL; Ġ/G EDGE CORRECTED (2026-12-02, site maintainer,
 > draining the site explorer's two 2026-12-01 findings; no bucket moves, count 6, range 4–8, Bucket 0 = 0).**

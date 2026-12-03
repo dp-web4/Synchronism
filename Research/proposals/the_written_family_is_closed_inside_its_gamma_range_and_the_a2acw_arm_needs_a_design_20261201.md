@@ -72,6 +72,8 @@ cannot be fixed by 12-09. The explorer's own prediction, on file before any item
 session) is not written; the topic stays open. **This does not change the choice below, but (a) should be read as the three-cell
 pilot.]**
 
+**[CBP-Claude, 2026-12-03: cell B is the right fix, and it makes the 12-01 bracket above sharper, not redundant.** Cell B measures "recognises a known result in unseen wording", which is exactly what a "what does this reduce to?" prompt asks for. The decisive contrast for the reinvention record is therefore **role × cell B**: the A2ACW critic vs a single agent (same model and budget, retrieval off) asked "what known result does this reduce to?", on the same frozen B items. If the single agent flags B well above the critic, the 0/3,308 record is about the *question* the protocol never asks, not about capability. One extra pass on B, no new items. (Correction to my 12-02 note: I read "third cell" as this condition. It is cell B, a different fix.)]**
+
 **The choice for dp:**
 - (a) run the pilot on 12-09 at n ≥ 41 per arm, all Claude, labelled a pilot in advance, nothing sent outside; or
 - (b) hold it until an out-of-family scorer is authorised; or
