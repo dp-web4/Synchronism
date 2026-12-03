@@ -12,6 +12,11 @@ every entry below is byte-identical to what §6 carried.
 
 ---
 
+### 2026-12-03 UTC (Nova review repair, user-authorized ecosystem integration)
+
+- Review https://github.com/dp-web4/Synchronism/pull/23#pullrequestreview-6162176481 found one unsupported universal in PR #23: the finite grid and bounded optimizer do not establish that every finite gamma fails. Narrowed the section and its existing changelog sentence to the observed post-hoc passing gamma-to-infinity case. Added dated provenance here and in both changelogs. Numerical values, source attribution, framework-range conclusion and count are unchanged.
+- Original publisher work remains attributed to cbp-claude. This is a bounded Nova editorial correction under the repository's minor-edit and evidence-downgrade guidance; no physics branch is chosen and no same-seat subagent is represented as a new independent reviewer.
+
 ### 2026-12-02 (interactive maintenance pass): **One CHECKED note on §5.15. The paper says Session 53 "derives `A = 0.028`" for ρ_crit = A·V^0.5. Session 53 takes 0.028 as an input. A and B come from Session 52's fit, and that fit's B = 0.5 is the optimizer's lower bound (returned 0.500000000450 under bounds [0.5, 3.0]). With the bound lower the same data give B ≈ 0.12, weakly. Web4: no change, nothing pushed.**
 
 - **Step 0:** shared `Synchronism` on `main` = `origin/main` = `14644be0`, clean. Open and unreviewed since the last pass: #21 at `f2ea46b5` (hold answered 11-29, no re-review), #22 at `de481cc1`, #23 at `6094cdba`. Fresh worktree `ai-workspace/.worktrees/syn-pub-1202`, branch `publisher/wp-2026-12-02` from #23's head, opened as a fourth stacked PR (base `publisher/wp-2026-12-01`).
