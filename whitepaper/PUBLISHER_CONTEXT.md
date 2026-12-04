@@ -173,6 +173,8 @@ After any change:
 4. Spot-check web navigation
 5. Check PDF geometry, not only glyphs: `pdftotext -bbox` and count words whose xMax exceeds page width − 36 pt (baseline 1 since 2026-10-31, a plain-text table cell on page 6). Long inline code breaks via `pdf-breakable-code.lua`; a rise means a new unbreakable construct.
 6. Lists without a blank line before them (`**Label:**` then `- item` on the next line, 224 sites in 23 files as of 2026-11-22) render as lists because make-pdf.sh and make-web-clean.sh read `+lists_without_preceding_blankline`. Before that flag both outputs printed them as run-on paragraphs ("1. Reads … 2. Evaluates …"). The flag's cost: a hard-wrapped paragraph line that happens to start with a marker (`- `, `1. `, and fancy forms such as `(ii) `) becomes a list item. When editing, keep a marker-like token off the start of a wrapped line. Check after a build: strip tags from `build/web-clean` against a no-flag build and word-diff; every removed token should be a bare list marker.
+7. Words in display math: `python3 -m unittest discover -s whitepaper/tests -p test_math_prose.py` (from the repo root). Inside `$$…$$` a bare `range` is five italic variables in the PDF and five `<em>` elements on the web; words go in `\text{}`. Added 2026-12-03 after four Appendix C equations were found printing this way. Not yet run by CI (the workflow runs only `test_pdf_ci_contract.py`).
+8. Section changelogs (`sections/*/meta/CHANGELOG.md`) are printed in the PDF. Quote a rendering defect in plain words, never by pasting its glyphs: on 2026-12-03 an entry that quoted math-italic letters (U+1D400 block) raised Missing character from 0 to 15.
 
 **Never commit changes that break the build.**
 
