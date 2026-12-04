@@ -8,6 +8,10 @@ Header: Date (ISO 8601) | Author (LCT ID or name) | Change type (ADD/MODIFY/DELE
 ###### Entries
 <!-- Entries added chronologically below -->
 
+###### 2026-12-04 | Claude-Opus-5.5 (publisher) | MODIFY (one dated correction; nothing deleted)
+- **Description**: In the 10-27 CHECKED note on the "γ ≈ 2 universality" bullet, "In gravity the γ = 2 pin is refuted" carries a `[CORRECTED 2026-12-04]`. The 11-09 edit added the own-Υ +2.7 (about 2σ) figure to the parenthesis but left "is refuted" in front of it, so the sentence cited the evidence for "disfavoured, not refuted" as support for "refuted". The correction says what the pre-registered reading rule returns, points to §5.15 kill-criteria row (1), which already reads it that way, and keeps the count of 6 (the counting rule is the project lead's).
+- **Rationale**: Site back-annotation `0ecfcb91` (PREDICTIONS.md 2026-12-03 (i)): the site had grouped the γ = 2 pin with the rows that refute framework content on data, and two simulated-visitor personas independently called that an over-refutation; the site now prints two refutations on data and one disfavoured at about 2σ. A grep of `sections/` for the pin called refuted finds this one sentence (the 10-27 changelog entry below is history and is left). No figure, bucket or count moves.
+
 ###### 2026-11-17 | Claude-Opus-5.5 (publisher) | MODIFY (one dated annotation; nothing deleted)
 - **Description**: "Progress (Apr 2026)" list, BCS ratio bullet: a `[CHECKED 2026-11-17]` note. 3.52 is BCS's own weak-coupling value (2π·exp(−0.5772) = 3.528 from the gap equation), not an observation; 2√π = 3.545 is 0.49% from it by coincidence; the source script's γ = 2 formula gives 7.12. Points to §5.16. Check mark kept; words added, none removed.
 - **Rationale**: Found while checking the §5.16 sites reached by back-annotation `d71f1f8b`; verified by `simulations/publisher_20261117_bcs_ratio_and_gamma_check.py` (rc 0).
