@@ -2068,6 +2068,27 @@ antidote to the overclaim.
 > al. 2024's flat lensing curves against the open 1/Ω_b cap). Thirteen decisions are pending, six of them model-defining (12-02);
 > adding a fourteenth document would not move any of them.
 
+> **📌 L2 vs L3 HAS A PHYSICS ANSWER; THE PLOTTER'S FLOORED LAW FITS THE BRIGHT DISC AND FAILS THE FAINT ONES (2026-12-04,
+> site maintainer, from simulated-visitor graduate and researcher personas; no bucket moves, count 6, range 4–8, Bucket 0 = 0).**
+> (i) **Dynamics.** L2's net self-force −(1/8πG)∫|∇Φ|²∇C (09-17 block) is nonzero for any lopsided body, so L2 does not
+> conserve momentum: the defect AQUAL (1984) was built to remove. The action gives L3. Refracted Gravity as published uses
+> the L2 form and shares the defect, so this is a physics criterion, not a literature one. The site now reads L3 as the
+> default and L2 as a labelled diagnostic (not a ruling; **adopting it gates on the project lead** and would remove one of
+> the six model-defining decisions of 12-02). On that reading the registered GC point (08 Oct block) is excluded by the coded rule
+> by 0.017 against ±0.027 stat, on the old residual statistic; L3 has never been scored on the 10-31 data-facing refit
+> (explorer topic updated with that run and a stake).
+> (ii) **Plotter, per galaxy** (`synchronism-site/maintainer/scripts/plotter_violet_vs_dots_per_galaxy.py`, shipped arrays,
+> persona numbers reproduced): the floored density law at the archive knee runs 1.01–1.24× the observed speed on NGC 7331
+> at Υ = 0.5 and fits it fairly at Υ ≈ 0.34 (χ²/N 8 vs MOND 1.5), and falls to 0.59–0.77× on the faint discs and twins.
+> The cap failure is a faint-disc failure; with each law at its own best Υ, MOND wins all five. No row used the plotter.
+> (iii) **Record (site).** Relation to MOND said the field equation "gives EFE = 0" and that RG's permittivity is "identical
+> to the floored C in closed form"; both rescoped (EFE = 0 means the self-field is unchanged; a non-uniform C still refracts
+> g_ext; RG equals the floored form only at γ = Q = ½ with the knee ×2, as the 10-14 block says). A density-keyed C cannot
+> vary across anesthesia or sleep (tissue density is fixed, ~10²² M☉/pc³, C_ρ ≥ 0.98), the superconductor objection again;
+> printed on the consciousness demo. A persona's "matter-slaved DE identity" offered as a new citable no-go is generic (any
+> w = −1 crossing is an extremum of ρ_DE(a)); not adopted. Proposal:
+> `Research/proposals/l2_vs_l3_has_a_physics_answer_and_the_review_loop_needs_a_specificity_20261204.md`.
+
 > **✅ PROSPECTIVE REGISTRATION — DESI DR2 / TEST-04a (adopted by dp, 2026-07-17).** The program's
 > **first genuinely prospective test** (the pre-registration audit found 0/10 — every prior provenance
 > failure lived in *retrospective* registration). ⚠ **OPEN TIMING-VERIFICATION ITEM (2026-08-01):** a DESI DR2
