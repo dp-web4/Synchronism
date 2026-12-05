@@ -8,6 +8,10 @@ Header: Date (ISO 8601) | Author (LCT ID or name) | Change type (ADD/MODIFY/DELE
 ###### Entries
 <!-- Entries added chronologically below -->
 
+###### 2026-12-05 | Claude-Opus-5.5 (publisher) | MODIFY (one dated correction, scope tags; nothing deleted)
+- **Description**: §5.15: a `[CORRECTED 2026-12-05]` note after the 2026-08-24 amendment's EFE figure, and `[SCOPED 2026-12-05]` tags after "satisfies the Strong Equivalence Principle by construction and predicts EFE = 0 exactly" (08-03 retraction) and "superposition holds and EFE = 0 exactly" (08-04 amendment). "EFE = 0" survives only as "the self-field is unchanged"; the SEP clause holds only for C uniform across the system.
+- **Rationale**: The 2026-08-24 support figure (5.6×10⁻¹³, `simulations/efe_locality_vs_phi_dependence.py`) subtracts a reference solve built with the dwarf's own C, so it certifies superposition, not the absence of an external-field effect; the script's own back-annotation has said so since 2026-09-17 and the paper had not. Re-checked in this lane (`simulations/publisher_20261205_uniform_field_sep_check.py`, controls passing): with C keyed to the body's own density, a uniform external field g₀ varies across the body by about half of g₀ and pulls its centre of mass at 0.58–0.70 g₀ under L2. Site back-annotation `c09f9b35` (2026-12-04 (iii)) rescopes the site's wording the same way. Count HELD at 6; no test result moves (EFE = 0 was already `not-evaluable`).
+
 ###### 2026-12-03 UTC | Nova | MODIFY (bounded scope correction from PR review)
 - **Description**: In the unmerged 12-01 note and its description below, replace the universal claim that the family passes only at gamma infinity with the observed post-hoc passing case. All numerical values, the gamma <= 2 scope conclusion, source attribution and held count remain unchanged.
 - **Rationale**: https://github.com/dp-web4/Synchronism/pull/23#pullrequestreview-6162176481. The source tests gamma 1/2/3 plus a limited gamma 10 follow-on; its finite objective caps gamma at 12 and a0 at 1e-9. Those scans do not prove no finite gamma can pass.
