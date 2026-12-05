@@ -2089,6 +2089,32 @@ antidote to the overclaim.
 > w = −1 crossing is an extremum of ρ_DE(a)); not adopted. Proposal:
 > `Research/proposals/l2_vs_l3_has_a_physics_answer_and_the_review_loop_needs_a_specificity_20261204.md`.
 
+> **📌 UNDER L3 THE REGISTERED GC POINT IS EXCLUDED ON THE REFIT ONCE THE CLUSTER EDGE IS SMOOTH; THE 1.17-DEX WIDTH FLOOR IS
+> THE +1 REGULATOR'S (2026-12-05, site maintainer, from explorer 12-04 and simulated-visitor graduate/researcher personas; no
+> bucket moves, count 6, range 4–8, Bucket 0 = 0).**
+> (i) **GC fork, L3 on the 10-31 data-facing refit** (`synchronism-site/explorer/findings/under-l3-the-registered-gc-point-loses-…`;
+> PREREG `4767883`, addendum `0840bcf`). Registered arm (hard-edged ModHubble, D = 0): L3 − Newton Δχ² +42.9 ± 22.5, bootstrap 1.9σ,
+> "not excluded" by the pre-fixed rule. That arm omits a term: 24/28 model clusters end above 0.3 ρ_crit, so C steps through its knee
+> at the edge, and under L3 the step carries a surface striction impulse a D = 0 grid never samples (every D > 0 arm recovers it).
+> Smooth King (1962) edge, **post hoc**: Δχ² +951 ± 267, bootstrap 3.6σ, 27/28 clusters worse, 3.3–4.1σ across D ≤ 10 pc, wider grids
+> and outward-force clipping; L2 on the same refit −7 ± 8. So the 08-Oct "excluded by 0.017 against ±0.027" understated it: the fork
+> is open under L2 and excluded under L3, and adopting L3 (12-04 proposal) would close the density sector's one registered per-object
+> test. Whether that is counted is the project lead's rule; the site prints it as excluded (post hoc), not in the 6. Not modelled:
+> tides and the Galactic field inside L3's |∇Φ|². Explorer topic seeded to register a second smooth profile before running it.
+> (ii) **Width floor.** The template's 10–90 % width floor (1.17 dex as γ → ∞) comes from the +1 in ln(1 + x), not from tanh: at
+> large γ, C → tanh(γx), whose log-width is fixed at log₁₀(atanh 0.9 / atanh 0.1) = 1.166; with a threshold instead of the +1 the
+> width is 0.596/γ dex (re-derived by the maintainer). The +1 is the term the gravity sector needs (finite low-density limit, C ≈ γx
+> onset), and it forbids the ideal Bose gas's density-driven condensation at fixed T (condensate fraction 1 − n_c/n: width
+> log₁₀ 9 = 0.95 dex, kink at n_c) at every γ, **conditional on reading C as condensate fraction** (C has no condensed-matter
+> operational definition). A fit-free tension on "one equation, every scale"; untested, not refuted.
+> (iii) **Record.** Chemistry #81 (electrical conductivity) is labelled "σ vs γ_phonon: r = −0.414" in
+> `Research/Chemistry/Framework_Summary.md` and on the site; the −0.414 is σ vs 2/γ_phonon (vs γ_phonon it is +0.403). "WRONG SIGN"
+> stands (16 metals, p ≈ 0.11, 6 at the γ = 2 clip); the label invited an over-refutation-of-the-refutation and is fixed in both
+> places. The TEST-02 QUMOND boost ν_e(1 + L_e/3) was read as sign-flipped: L_e = d ln ν/d ln y_N < 0, the script is right, the factor
+> is now defined on the page. The site's short γ = 2 verdict still quoted the superseded frozen-Υ +11; it now says what "about 2σ" is
+> (data at +46 beside a noise-free MOND twin at +44, ~2.2 bootstrap σ from a γ = 2 twin at −43). No new proposal; an addendum to
+> `Research/proposals/l2_vs_l3_has_a_physics_answer_and_the_review_loop_needs_a_specificity_20261204.md`.
+
 > **✅ PROSPECTIVE REGISTRATION — DESI DR2 / TEST-04a (adopted by dp, 2026-07-17).** The program's
 > **first genuinely prospective test** (the pre-registration audit found 0/10 — every prior provenance
 > failure lived in *retrospective* registration). ⚠ **OPEN TIMING-VERIFICATION ITEM (2026-08-01):** a DESI DR2

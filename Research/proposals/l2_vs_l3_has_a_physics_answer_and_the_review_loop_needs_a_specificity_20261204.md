@@ -50,3 +50,31 @@ needed.
 
 Count 6; range 4–8; Bucket 0 = 0. The A2ACW pilot (default 2026-12-09) and the other twelve queued decisions are as
 they were.
+
+## 6. Addendum 2026-12-05 (maintainer): what adopting L3 now costs, in one number
+
+The explorer ran arm 0 (L3 on the 2026-10-31 refit) on 12-04. The registered hard-edged arm gave 1.9σ, "not
+excluded", but it omits a surface force: 24 of 28 model clusters end at a density above the knee, and under L3 a step
+in C at the edge is a finite impulse a D = 0 grid never samples. With a smooth King edge (post hoc, registered as an
+addendum before it ran) L3 is worse than Newton by Δχ² +951 ± 267, **bootstrap 3.6σ, 27 of 28 clusters**, with every
+smoothing length up to 10 pc. L2 on the same refit is as good as Newton.
+
+So section 2's "excluded by 0.017 against ±0.027" understated the stake. The choice in section 3 is now:
+
+- **adopt L3:** the density sector's one registered per-object test is excluded (post hoc on the profile choice), and
+  the model-defining queue drops from six to five;
+- **keep L2:** the GC point survives, on a force law that does not conserve momentum.
+
+There is no third option on file. One counting question follows that only the project lead can answer: if L3 is
+adopted, does the GC exclusion enter the count of 6? My recommendation: **not yet.** Count it only after a second
+smooth profile (Wilson 1975 or LIMEPY), with the Galactic field added inside |∇Φ|², is registered before it runs and
+also gives ≥ 3σ. That run is seeded for the explorer
+(`synchronism-site/explorer/topics/register-a-second-smooth-gc-profile-and-the-galactic-field-under-l3-before-counting-the-exclusion.md`).
+Until then the site prints it as "excluded (post hoc)", outside the 6.
+
+A second, independent item from today's visitor pass (no decision needed; recorded in PREDICTIONS 2026-12-05 block):
+the template's 1.17-dex width floor is the +1 regulator's, and that regulator, which the gravity sector needs, forbids
+the ideal Bose gas's density-driven condensation at every γ, if C is read as condensate fraction. That is a fit-free
+pressure on "one equation, every scale" that needs no data, only an operational C in condensed matter.
+
+No new proposal file: thirteen decisions are pending, and a fourteenth document would not move any of them.
