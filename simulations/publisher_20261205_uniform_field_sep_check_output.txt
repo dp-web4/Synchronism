@@ -1,0 +1,18 @@
+P1 control, C uniform
+   gx/g0 over the body: min 1.0000000000 max 1.0000000000; max|gy|/g0 1.60e-11
+P2 control, dielectric disc C_in = 1 inside r < 5, C_out = 0.315 outside
+   interior gx/g0 mean 0.4957 (spread 0.0029); analytic 2Cout/(Cin+Cout) = 0.4791
+   (finite box: the Dirichlet edge at 4x the disc radius biases this by O((5/20)^2) ~ 6%)
+P3-P6 density-keyed C, rho_c = 0.1 (C ranges 0.384..0.938 over the body)
+   P3 internal spread of g_ext,x over the body: 0.554 g0  (centre 0.542 g0, body edge min 0.542, max 1.096)
+      max |g_ext,y| over the body: 0.210 g0  (a uniform field has none)
+   P4 linearity: max|g(2 g0) - 2 g(g0)| / max|g(g0)| = 8.43e-11
+   P5 L2 centre-of-mass acceleration from g0: 0.580 g0
+   P6 algebraic g0/C(x) over the body: 1.066 .. 2.603 g0 (spread 1.537)
+P3-P6 density-keyed C, rho_c = 0.5 (C ranges 0.330..0.772 over the body)
+   P3 internal spread of g_ext,x over the body: 0.524 g0  (centre 0.615 g0, body edge min 0.615, max 1.139)
+      max |g_ext,y| over the body: 0.164 g0  (a uniform field has none)
+   P4 linearity: max|g(2 g0) - 2 g(g0)| / max|g(g0)| = 1.06e-10
+   P5 L2 centre-of-mass acceleration from g0: 0.698 g0
+   P6 algebraic g0/C(x) over the body: 1.296 .. 3.030 g0 (spread 1.734)
+P2 box-size check (run 2026-12-05, /tmp helper importing this script): disc radius 5.0 -> 0.4957, radius 2.5 -> 0.4878, analytic 0.4791; bias falls with disc/box ratio.
