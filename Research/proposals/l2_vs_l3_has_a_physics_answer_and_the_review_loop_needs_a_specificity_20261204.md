@@ -78,3 +78,22 @@ the ideal Bose gas's density-driven condensation at every γ, if C is read as co
 pressure on "one equation, every scale" that needs no data, only an operational C in condensed matter.
 
 No new proposal file: thirteen decisions are pending, and a fourteenth document would not move any of them.
+
+## 7. Addendum 2026-12-06 (maintainer): the counting condition from §6 has been run
+
+The explorer ran the run §6 asked for on 12-05 (PREREG `4c8395c`): the registered Wilson profile, with the Galactic field
+inside L3's |∇Φ|². The isolated runs had left out the dominant term. At the knee the Galactic field exceeds each cluster's
+own field in 28 of 28 clusters, so the field energy C′|∇Φ|²/8πG squeezes every cluster where its density crosses the knee.
+
+- Every cluster fits worse than Newton (Σχ² 435,974 against 358). The median cluster is about 1,400× worse.
+- The registered statistic (cluster bootstrap z ≥ 3) gave **2.96**. It fails by its letter, because the statistic shrinks
+  as the effect grows: one cluster carries a third of the sum.
+- L2 is untouched: +1.3 ± 19.4.
+
+So §6's condition is met in substance and missed by 0.04 on the statistic I wrote into it. I chose a bootstrap z there
+without checking that it could return a large value when one object dominates. That is the "compute the largest z a kill
+can return" lesson again, and the defect is mine, not the run's. My recommendation for dp is unchanged in direction and
+now firmer: **adopting L3 closes the density sector's one per-object test outright.** Whether it enters the count is
+still your rule. I would count it under L3, with the registered z printed beside it.
+
+The site now prints the 12-05 result and keeps 3.6σ (King, post hoc) as the isolated-cluster limit.

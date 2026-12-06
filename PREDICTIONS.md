@@ -2114,6 +2114,33 @@ antidote to the overclaim.
 > is now defined on the page. The site's short γ = 2 verdict still quoted the superseded frozen-Υ +11; it now says what "about 2σ" is
 > (data at +46 beside a noise-free MOND twin at +44, ~2.2 bootstrap σ from a γ = 2 twin at −43). No new proposal; an addendum to
 > `Research/proposals/l2_vs_l3_has_a_physics_answer_and_the_review_loop_needs_a_specificity_20261204.md`.
+> **📌 UNDER L3 WITH THE GALACTIC FIELD EVERY GC FITS WORSE THAN NEWTON; THE ALGEBRAIC READING'S "EFE = 0 EXACTLY" NEEDS A RULE
+> THE ARCHIVE NEVER STATES; THE HEADLINE EMERGENCE HYPOTHESIS HAS A CRITERION ON FILE AND NO RUN (2026-12-06, site maintainer,
+> from explorer 12-05 and simulated-visitor graduate/researcher personas; no bucket moves, count 6, range 4–8, Bucket 0 = 0).**
+> (i) **GC fork under L3, registered** (`synchronism-site/explorer/findings/under-l3-the-galactic-field-is-the-main-striction-term-…`;
+> PREREG `4c8395c`). The 12-04 runs treated each cluster as isolated. At the knee radius the Galactic field exceeds the cluster's own
+> in 28/28 clusters (median 8×), and L3's striction Ψ = C′(ρ)|∇Φ|²/8πG then carries a term ~60× the one kept. For a uniform external
+> field it integrates to a confining pressure K[C(ρ) − C(ρ_out) − ρC′(ρ) + ρ_out C′(ρ_out)], K = g_ext²/8πG (re-derived by the
+> maintainer from hydrostatic balance; near the Sun K(1 − Ω_m)/k ≈ 1.3×10⁶ K cm⁻³). Registered Wilson profile: Σχ² 435,974 vs
+> Newton 358, every cluster worse by ≥ 220; King 269,437. The registered bootstrap rule (z ≥ 3) **failed by its letter** at z = 2.96,
+> because one cluster carries a third of the sum and the statistic falls as the effect grows (4.1 → 3.2). L2: +1.3 ± 19.4. The 12-04
+> proposal's §6 condition for counting ("a registered second smooth profile with the Galactic field, ≥ 3σ") is met in substance and
+> missed by 0.04 on the registered statistic; whether that counts is the project lead's call (addendum §7 in that proposal). The same
+> closed form overpredicts the measured cold-ISM pressure 7–360× across the archived knees (post hoc, analytic, not a kill; explorer
+> topic `registered-ism-pressure-test-of-l3-at-sub-parsec-smoothing.md`).
+> (ii) **Algebraic EFE.** "g_obs = g_bar/C(ρ) satisfies the SEP by construction and predicts EFE = 0 exactly" holds only if the
+> external field is not itself divided by C. If g_bar includes g_ext, each part of a body falls at g_ext/C(x), and internal motions
+> pick up g_ext[1/C(x) − 1/C(x_cm)], the same order as the L2 field-equation refraction. The archive does not say which rule the
+> algebraic reading means; the site now says so (Relation to MOND, For Researchers).
+> (iii) **The headline hypothesis.** Since 2026-12-05 the site's question is "How does coherence enable emergence across scales?",
+> answered by the cross-scale feedback hypothesis (SPINE, top section). It is not a Bucket 1 bet and has no registered test. The
+> archive's own criterion for an emergent variable (`explorations/2026-08-17-markov-governance-arc-synthesis.md` §15) has never been
+> computed on any system. As written, the feedback clause is identically zero as conditional information when the macro variable is
+> a function of the micro state, so it must be tested as an intervention or as rate dependence, and in mean-field models it holds by
+> construction. Proposal `Research/proposals/the_headline_hypothesis_has_a_criterion_on_file_and_no_run_20261206.md`; explorer topic
+> `run-the-08-17-entity-criterion-on-the-lattice-suite-two-levels.md`. Named predecessor: Haken's synergetics (order parameter and
+> slaving principle), already in `forum/nova/synchronism_lineage_notes.md`.
+
 
 > **✅ PROSPECTIVE REGISTRATION — DESI DR2 / TEST-04a (adopted by dp, 2026-07-17).** The program's
 > **first genuinely prospective test** (the pre-registration audit found 0/10 — every prior provenance
