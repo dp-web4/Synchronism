@@ -19,6 +19,18 @@
 ---
 
 
+## Emergence through coherence — the cross-scale hypothesis
+
+**Foundational research framing; not a validated universal physical law.** Synchronism investigates emergence as a recursive process of coherence formation. At any scale, constituent elements respond to local context through available behaviors that are not equally favored: physical constraints, interactions, and accumulated history bias which transitions can occur and persist. Here **preference** means this behavioral weighting, *not* necessarily intention, cognition, or subjective desire.
+
+Where those local preferences support sustained, mutually compatible interactions, collective coherence can emerge. When an organization persists sufficiently to have recognizable dynamics and relevant bulk properties, it can be treated as an entity at the next scale. That higher-scale organization can then alter its constituents' environments — boundaries, signals, opportunities, costs, and other constraints — changing which local behaviors are favored. Thus **coherence enables emergence, and emergence feeds back into the conditions supporting coherence**. Neither a central designer nor awareness of the higher-order organization by its constituents is required.
+
+This is a **cross-scale feedback hypothesis**, not a claim that every coherent aggregate becomes an entity, that all such feedback is beneficial, or that the same equation governs all scales. Persistence, predictive closure, and the causal effect of macro-organization on local transitions must be investigated separately. The particular discrete substrate, saturation mechanism, and density-derived coherence equations in this repository are attempts to instantiate or test parts of the broader framing; their negative experimental outcomes remain negative. Likewise, successful use of coherence and MRH concepts in Web4/SAGE does not validate an underlying physics theory.
+
+**Research trail:** [Environment and Emergence](simulations/ENVIRONMENT_AND_EMERGENCE.md) (2025: an emerged pattern becomes an element at a coarser scale and part of the environment at a finer scale); [Whitepaper §4.10, Coherence and Feedback](whitepaper/sections/04-fundamental-concepts/10-coherence/coherence.md) (recursive feedback across MRHs); [Coherence Backpropagation](Research/Open_Questions/Coherence_Backpropagation.md) (open hypothesis: how prior outcomes bias future transitions); and the [Markov Coherence / Governance synthesis](explorations/2026-08-17-markov-governance-arc-synthesis.md) (provisional criteria for persistence, predictive closure, and higher-scale identity).
+
+---
+
 **Synchronism is a single-observer, CFD-like model of the physical universe.** Reality is
 modeled as a discrete Planck-grid computational-fluid substrate where a *reified* field
 ("Intent" — a useful fiction, not a force) flows, **saturation** forms the walls that let
