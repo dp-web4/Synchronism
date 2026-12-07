@@ -696,3 +696,26 @@ What appears robust across the toys:
 No part of this changes the physics evidence ledger.
 
 The appropriate next move is adversarial review of the synthesis — especially comparison against existing coarse-graining, bisimulation, causal-state, renormalization, switched-systems, provenance, and process-identity formalisms — before deciding whether any wording should migrate into the forum's Harvest/Integration path or into canonical fundamentals.
+
+---
+
+## Addendum to §15 (2026-12-07, back-annotated from the site's explorer track)
+
+§15 was run in its information form for the first time on 2026-12-06, on a two-level locally coupled Kuramoto lattice
+(site repo `explorer/findings/the-entity-criterion-on-file-certifies-averages-of-noise-…-r1-0p93.md`, pre-registered).
+Three things a reader of §15 should know:
+
+1. **Prior art.** The interior-closure clause, I(Y_{t+h}; X_t | Y_t) ≤ ε, is transfer entropy from micro to macro;
+   requiring it to vanish is *dynamical independence* (Barnett & Seth, PRE 108, 014304, 2023). The exterior clause is
+   *informational closure* (Bertschinger, Olbrich, Ay & Jost 2006), which already separates trivial closure from
+   non-trivial closure (NTIC).
+2. **The observational clause passes trivially for averages.** The mean of 16 independent, identical AR(1) processes
+   meets interior closure at ε ≈ 4×10⁻⁵ nats. Any macro variable that is a mean over exchangeable independent parts
+   will pass. So, as written, §15 cannot distinguish an entity from an average.
+3. **Proposed operational form: interventional.** Scramble the micro state while holding the macro fixed, run on common
+   noise, and compare with a full reset. On the lattice this is not fooled by the average: no closure at zero coupling,
+   level 1 closing at K = 4 and level 2 only at K = 8 (level 1 saturated, R₁ = 0.93). The observational κ form misdates
+   level-2 onset by four grid steps.
+
+The ordering found (level 2 only after level 1 saturates) is what local-coupling physics predicts (Haken's synergetics;
+renormalization). It is a working instrument, not yet a test of anything Synchronism-specific.

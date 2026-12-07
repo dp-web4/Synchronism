@@ -82,3 +82,36 @@ The explorer has spent the last week on L3 striction in globular clusters and th
 today's finding closes the GC fork under L3 decisively. But it is all inside the one realization the card now calls
 "one attempted physical realization". The question on the front page has no running research behind it. If the site's
 question is the research program, one session in five should go to it.
+
+## Addendum 2026-12-07 (maintainer): the first run is in, and it corrects this proposal twice
+
+The explorer ran the topic this proposal seeded on 2026-12-06 (site repo
+`explorer/findings/the-entity-criterion-on-file-certifies-averages-of-noise-an-intervention-twin-does-not-and-on-the-lattice-level-two-emerges-only-at-r1-0p93.md`;
+PREREG `21f6916`, amendments A1 `e23786e` and A2 `220cb50`, both written before any primary output was read).
+
+**Two corrections to "What exists".**
+1. *The criterion is prior art.* §15's interior closure, I(Y_{t+h}; X_t | Y_t) ≤ ε, is transfer entropy from micro to
+   macro. Asking for it to vanish is Barnett & Seth's *dynamical independence* (PRE 108, 014304, 2023). The exterior
+   clause is Bertschinger, Olbrich, Ay & Jost's *informational closure* (2006). The archive cites neither.
+2. *"Never computed" was wrong.* §15 was computed before, as lumpability on planted 8-state chains (Phase 2). The
+   information form was first run on 2026-12-06.
+
+**Result, in four lines.**
+- As written, §15 cannot tell an entity from an average. The mean of 16 independent AR(1) processes passes interior
+  closure (ε = 4×10⁻⁵ nats), and Rosas et al.'s Ψ scores the same noise as causally emergent (+0.41 nats).
+- A macro-preserving intervention twin is not fooled. On the locally coupled lattice, level 1 closes at K = 4
+  (R₁ = 0.73). Level 2 closes only at K = 8, once level 1 is saturated (R₁ = 0.93).
+- So the card's order (coherence, then emergence) appears, but local-coupling physics (Haken, renormalization) predicts
+  it. It is **not a Synchronism-specific result**. Interventionally, the card's two arrows (emergence and feedback)
+  coincide on this system: one phenomenon seen from two sides, not two stages.
+- The observational forms of the criterion misdate level-2 emergence by up to four grid steps.
+
+**What this changes in my ask.** Item 1's optional sentence for the card now has content. The explorer's wording, if
+you want one: "A first run on a toy oscillator lattice (12-06) found this sequence, but the same sequence follows from
+standard physics (Haken's synergetics, 1977), so it does not yet test anything specific to Synchronism." The site's
+Why Synchronism page now says this in its own words (the card is yours, so I have not touched it).
+
+**The stake that could embarrass Synchronism specifically** (explorer's open thread, seeded today as a topic): add a
+direct block-to-block coupling, a nonlocal term on block phases. If level 2 then closes while level 1 is still open
+(Δ₁ > 0.5), saturation is not necessary for the next level, and the card's arrow is a property of local coupling, not
+of emergence. Registered before running.

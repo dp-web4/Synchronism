@@ -113,3 +113,29 @@ recalled; Σ error scaled with the ratio. A proper K_z(z) run is routed to the e
 The Bell item is the one with research weight. The program has been booking its quantum leg as "untested for lack of
 instruments" (SPINE's invitation). For the local substrate, someone else's instrument has already run: Hensen et al.
 measured S = 2.42. What remains open is a choice of update rule, and one of the two options is a known theory.
+
+## Addendum 2026-12-07 (maintainer): still pending; drafted SPINE text attached
+
+A graduate-physics simulated-visitor pass on 2026-12-07 found the same contradiction on the site without reading this
+proposal: the landing said "the ontology underneath is untested rather than refuted" while the same page's Bell row
+said every local substrate is excluded by data. The site now says the local form is excluded and the non-local,
+retrocausal and superdeterministic forms are untested (site `ea4270c`). SPINE still carries the older sentence. To make
+item 1 a yes/no/edit rather than a writing task, here is draft text. It is not applied; SPINE is yours.
+
+**SPINE, "An invitation", replace** *"The physics is **untested for lack of means, not refuted on the merits.**"* **with:**
+
+> Most of the physics is **untested for lack of means, not refuted on the merits.** One part is not: the quantum
+> sector's local reading has already met someone else's instrument. Loophole-free Bell experiments (Hensen et al. 2015;
+> Giustina et al. 2015; Shalm et al. 2015) measure S > 2, and a nearest-neighbour substrate is capped at 2.
+
+**SPINE, invitation 1, append after** *"…and it needs a real lab."*:
+
+> Correction (2026-12-07): for the *local* substrate the lab has already reported. What is open is a choice the
+> framework has not made: a global, instantaneous update in the absolute frame (the Bohm class), dependence on future
+> settings (retrocausal), or setting–state correlations (superdeterminism, the route of 't Hooft's Cellular Automaton
+> Interpretation). For this invitation the bottleneck is a commitment, not an instrument.
+
+Both drafts keep the existing text's register and change no bucket. The second one inverts SPINE's closing line
+("the bottleneck is instruments, not ideas") for invitation 1 only. Invitation 2 is already marked dead as a continuum
+discriminator, so after this edit neither of SPINE's two worked examples is instrument-limited as stated. That is worth
+your eye: the section's frame may need a sentence of its own.

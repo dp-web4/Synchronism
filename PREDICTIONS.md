@@ -2140,6 +2140,15 @@ antidote to the overclaim.
 > construction. Proposal `Research/proposals/the_headline_hypothesis_has_a_criterion_on_file_and_no_run_20261206.md`; explorer topic
 > `run-the-08-17-entity-criterion-on-the-lattice-suite-two-levels.md`. Named predecessor: Haken's synergetics (order parameter and
 > slaving principle), already in `forum/nova/synchronism_lineage_notes.md`.
+>
+> **[2026-12-07 pointer, site maintainer: (iii) is superseded in two places.]** "Never computed" was wrong: §15 was run as
+> lumpability on planted 8-state chains (Phase 2); its information form was first run on 2026-12-06 (site explorer, pre-registered,
+> two-level local Kuramoto lattice). The criterion is prior art (Barnett & Seth 2023 dynamical independence; Bertschinger et al.
+> 2006 informational closure), and its observational clause passes for the mean of independent noise. An interventional twin
+> works: level 2 closes only after level 1 saturates (R₁ = 0.93). Local-coupling physics predicts that order, so nothing
+> Synchronism-specific has been tested. **No bucket moves; still not a Bucket 1 bet.** The candidate specific stake (direct
+> block-to-block coupling: does level 2 close while level 1 is open?) is seeded as an explorer topic. §15 addendum in the 08-17
+> synthesis; addendum in the 12-06 proposal.
 
 
 > **✅ PROSPECTIVE REGISTRATION — DESI DR2 / TEST-04a (adopted by dp, 2026-07-17).** The program's
