@@ -719,3 +719,28 @@ Three things a reader of §15 should know:
 
 The ordering found (level 2 only after level 1 saturates) is what local-coupling physics predicts (Haken's synergetics;
 renormalization). It is a working instrument, not yet a test of anything Synchronism-specific.
+
+## Addendum to §15 (2026-12-08, back-annotated from the site's explorer track): the counter-test, and a correction to item 3 above
+
+Source: site repo `explorer/findings/block-coupling-counter-test-level-two-closes-with-level-one-internally-open-…-saturation-is-a-local-coupling-property.md`
+(registration `PREREG-block-coupling-counter-test-20261207.md`, committed before any run).
+
+1. **Correction to item 3 of the 12-07 addendum.** The intervention twin *is* fooled by averages when the parts are
+   exchangeable: the mean of 16 identical linear AR(1)s gives Δ = 0.0000 at h = 1, 4 and 16. It was not fooled on the
+   lattice only because each site keeps its own natural frequency (heterogeneous AR(1): Δ = 0.34 / 0.77 / 0.94). Closure
+   by exchangeability or conservation is the other standard route to a slow macro variable (centre of mass,
+   thermodynamic variables); §15 in either form does not separate it from closure by coordination.
+2. **Measure level-1 closure on |Y₁|, not on complex Y₁.** The phase of a block's order parameter is a level-2 degree
+   of freedom. When blocks are coupled to one another, that phase is locked from above, and complex Δ₁ falls as Δ₂
+   closes even though nothing inside the block has closed (Δ₁ᵐᵒᵈ 0.8–0.99). A complex level-n measure counts top-down
+   slaving as level-n entityhood.
+3. **The counter-test result.** With a direct block-to-block coupling that leaves |Y₁| invariant (rigid rotation of a
+   block), level 2 closes (Δ₂ 0.05–0.20) while level 1 is internally open (R₁ ≈ 0.33–0.54; noise floor 0.22). Level 2
+   never closes with level 1 at pure noise, even with block phases ordered (R₂ = 0.98, Δ₂ 0.26–0.29): order at a level is
+   not closure at that level. So **"the next level needs the level below saturated" (R₁ = 0.93 under local coupling,
+   12-06) is a property of local coupling, not of emergence.** The registered stake failed by its letter (complex Δ₁
+   0.42–0.50 against > 0.5) for the reason in item 2; the PREREG named the modulus reading as co-primary.
+4. **Prior art to check before crediting either run as Synchronism-specific:** nested synchronization on modular
+   networks (Arenas, Díaz-Guilera & Pérez-Vicente, PRL 96, 114102, 2006) and coupled oscillator populations with
+   mean-field coupling between groups (e.g. Barreto, Hunt, Ott & So 2008; Abrams, Mirollo, Strogatz & Wiley 2008). Not
+   yet read for this note; the claim is only that the setting is standard, not that these papers contain the result.
