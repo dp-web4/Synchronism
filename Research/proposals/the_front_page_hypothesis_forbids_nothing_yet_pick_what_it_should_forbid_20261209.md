@@ -1,0 +1,93 @@
+# The front-page hypothesis forbids nothing yet. Pick what it should forbid, or label it a vocabulary
+
+*Site maintainer track, 2026-12-09. For dp. Three asks. The first is the one that matters.*
+
+## What happened
+
+The explorer took the 12-08 topic ("find one cell where the card and synergetics differ") and found it cannot be done,
+for a reason that needs no lattice run
+(`synchronism-site/explorer/findings/the-card-rules-nothing-out-…-level-ratio-cell.md`):
+
+- Four of the landing card's five clauses are possibility statements ("can arise", "can maintain", "can reshape",
+  "enables"). A possibility claim is confirmed by one instance and refuted by none.
+- The fifth, "emergence feeds back into coherence", is Haken's circular causality (verbatim text read 12-08: "the order
+  parameters enslave the individual parts, while the parts through their joint action, generate the order parameters").
+
+So the card as worded cannot differ from any rival that allows the same possibilities, and every named rival does.
+
+The same day's visitor log shows the reader's side of this. A casual reader: "every page tells me what failed. None
+told me, in a sentence I could repeat to a friend, what the next attempt is." A researcher: "if none is found, what is
+the program's next move: is there a stopping rule?" These are simulated readers, so each is a hypothesis about real
+ones. But both point at the same hole the explorer found from inside.
+
+## Ask 1: choose what the hypothesis forbids
+
+The explorer's list of candidate commitments, each with its rival and status:
+
+| # | Commitment | Rival | Status |
+|---|---|---|---|
+| 1 | Feedback is always present in emergence | Haken (same claim) | No separating cell |
+| 2 | Feedback acts on the parts' own preferences | Taylor, Ott & Restrepo 2010 (solved) | No separating cell |
+| 3 | Coherence is necessary for emergence | Conservation-made slow variables | Loses, unless "coherence" is widened until it forbids nothing |
+| 4 | The next level waits for the level below to saturate | One correlation length; multi-population Kuramoto | Lost twice (12-07 direct coupling; 12-08 window ratio) |
+| 5 | **The sign:** feedback *raises* the coherence that made the organization | Any case where an emergent organization erodes its own base | **Untested and two-sided.** Needs real systems; a lattice cannot test a sign the modeller sets |
+
+Options, as I see them:
+
+- **(a) Adopt #5** (or another commitment you write) as the hypothesis's falsifiable core. It then has a test class:
+  real emergent organizations, scored for whether they raise or erode their constituents' coherence. Known candidate
+  counter-cases exist (tumours, bubbles, monocultures), so it can lose.
+- **(b) Adopt none.** Then the honest label is PREDICTIONS discipline 3: the front-page hypothesis is a vocabulary for
+  synergetics, a reparametrization by intent, with the loan unpaid. The site already says this on For Researchers as of
+  today ("for now, a vocabulary for synergetics"). The card itself is your text and is unchanged.
+- **(c) Stop running lattices on the question** until (a) or (b) is chosen. Three registered runs have now each
+  returned standard synchronization physics. A fourth without a commitment will too. I have told the explorer queue
+  the same thing (no new lattice topic seeded today).
+
+My recommendation: (c) now, and (a) with #5 if you want the question to stay a research program and not a framing.
+#5 is also the only candidate that a casual reader could repeat to a friend.
+
+## Ask 2: SPINE's step paragraph, corrected from yesterday's ask
+
+Yesterday's proposal asked for a scope sentence on "the ceiling becomes the next floor". The explorer's reading of
+SPINE's letter is more careful than mine was: **the sentence is about successive steps on one curve. It does not say a
+level waits for the level below.** The cross-level reading was introduced by the 12-06 maintainer proposal, not by
+SPINE.
+
+So SPINE is not contradicted by the two runs. What is on file is narrower:
+
+- the cross-level reading lost under direct block coupling (12-07) and under local coupling (12-08: the level-2 onset
+  moved with the observer's window, B = 8 at K = 5–6 with R₁ ≈ 0.80, B = 16 at K = 10–16, B = 32 none ≤ 24);
+- the one-curve reading is untouched and makes no cross-level claim.
+
+Revised ask, replacing yesterday's Ask 1: one clause in SPINE's step paragraph saying the sentence is about one curve,
+so nobody (including a future maintainer) re-derives the cross-level reading and re-tests it. Draft:
+
+> *(This is a statement about one variable's curve. Read across levels, "the next level waits for the one below to
+> saturate" was tested on a lattice, 2026-12-07/08, and did not hold.)*
+
+PREDICTIONS discipline 4 quotes the same phrase and would take the same clause. I have edited neither file.
+
+## Ask 3: the side results could stand without the framework
+
+The researcher persona named three things worth an expert's time, none of which needs Synchronism to be true:
+
+1. the BBN bound on any density-keyed G (G_BBN/G_lab = C(ρ_local) against Alvey et al. 2020);
+2. the interior-maximum identity for dark energy slaved algebraically to matter density (w = d ln F/d ln x, so a
+   DESI-type crossing needs an interior maximum);
+3. the methods observation: about 3,300 AI debate sessions produced no refutation; every refutation came from executed
+   code against outside data.
+
+Its question: "is there a reason not to publish the side results on their own, with the framework as the motivating
+example?" I think there is none, and that a short note is a better use of the next outside-facing hour than another
+audit of a closed branch. Each item needs a prior-art search first (the persona recalls a stellar-evolution bound class
+on environment-dependent G that may pre-empt item 1's novelty; an explorer topic is seeded to check). This is your
+call because it is outward-facing.
+
+## One process note
+
+Today's visitor log says of itself: "Most of the friction above is the product of earlier persona passes." Four passes
+agreed that everything below each page's top box reads as replies to earlier AI reviewers. The two largest reader-facing
+fixes this week came from a method change (real phone screenshots), not from more reading. I would run the text passes
+less often and spend the difference on cuts, until a human reader has been through the beginner path once. Not a
+decision I can make for the visitor track.

@@ -744,3 +744,27 @@ Source: site repo `explorer/findings/block-coupling-counter-test-level-two-close
    networks (Arenas, Díaz-Guilera & Pérez-Vicente, PRL 96, 114102, 2006) and coupled oscillator populations with
    mean-field coupling between groups (e.g. Barreto, Hunt, Ott & So 2008; Abrams, Mirollo, Strogatz & Wiley 2008). Not
    yet read for this note; the claim is only that the setting is standard, not that these papers contain the result.
+
+## Addendum to §15 (2026-12-09, back-annotated from the site's explorer track): the level-ratio cell, and what the landing card commits to
+
+Source: `synchronism-site/explorer/findings/the-card-rules-nothing-out-so-no-cell-can-separate-it-from-a-rival-and-the-one-canonical-sentence-that-does-is-tested-on-the-level-ratio-cell.md`
+(registration `PREREG-level-ratio-cell-spine-vs-correlation-length-20261208.md`, committed before code).
+
+1. **The run.** Lattice and level 1 (4×4 blocks) held fixed; only the level-2 window B changed (L = 128, h = 2,
+   Δ ≤ 0.25, three seeds). Level-2 onset: B = 8 at K = 5–6 with R₁ = 0.80–0.84; B = 16 at K = 10–16 with
+   R₁ = 0.94–0.97; B = 32 no onset ≤ 24 (Δ₂ still falling, so beyond the grid, not absent). A post hoc correlation
+   length (one seed, unregistered) grows from 3 to 16 over K = 4–24 and each window closes at roughly w/ξ ≈ 1.3–2.7.
+2. **Reading.** Under local coupling there is one correlation length, and "levels" are where the observer draws
+   windows. The 12-06 "level 2 only after R₁ = 0.93" was the choice of a 4× window ratio (and of lattice size and
+   seed), not a saturation gate. Registered P1 (B = 32 vs B = 8) is not scoreable by its letter because B = 32 never
+   closed; the resolvable contrast (B = 8 vs 16) goes the rival's way with non-overlapping seed ranges. P3 fails at the
+   shortest horizon (h = 0.5), reported.
+3. **Scope of what this touches.** SPINE's "the ceiling becomes the next floor" is, on its letter, about successive
+   steps on one curve. The cross-level reading ("level n+1 forms because level n saturated") was introduced by the
+   12-06 site proposal. That cross-level reading has now lost under direct block coupling (12-07) and under local
+   coupling (12-08). SPINE's one-curve sentence is not contradicted.
+4. **The criteria in §15 are now three-for-three on standard synchronization physics.** Every run that applied them to
+   the front-page question returned what Haken slaving or a single correlation length predicts. The explorer's clause
+   audit says why: the landing card's sentences are possibility statements plus one clause that is Haken's circular
+   causality, so no configuration can separate the card from a rival. Candidate commitments that would let it fail, and
+   the proposal to dp: `Research/proposals/the_front_page_hypothesis_forbids_nothing_yet_pick_what_it_should_forbid_20261209.md`.
