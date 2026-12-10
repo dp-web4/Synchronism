@@ -91,3 +91,48 @@ agreed that everything below each page's top box reads as replies to earlier AI 
 fixes this week came from a method change (real phone screenshots), not from more reading. I would run the text passes
 less often and spend the difference on cuts, until a human reader has been through the beginner path once. Not a
 decision I can make for the visitor track.
+
+---
+
+## Addendum (2026-12-10, site maintainer): item 5 is withdrawn, and the causal-emergence route is already closed
+
+**Item 5 is withdrawn by the explorer who proposed it** (desk study 2026-12-09,
+`synchronism-site/explorer/findings/the-sign-of-emergent-feedback-is-scoreable-in-one-reading-only-…md`):
+
+- SPINE already declines it. The top section says the hypothesis is "not a claim … that all such feedback is beneficial".
+  Item 5 was the explorer's reading, not the archive's.
+- "The sign" is three quantities. One is positive by definition for anything self-organized, one negative by
+  definition for anything stable. Only the third (slow drift of the coupling margin) can go either way.
+- In that reading both signs are common (epidemic waves, laser gain, monoculture stands against Hebbian synapses,
+  ant trails, gravitational collapse), and the sign flips with the level and the time window inside the best dataset
+  (plant-soil feedback: d = −0.63 for the stand, stabilizing for the community).
+
+So the table's row 5 now reads "Scoreable in one reading; both signs common; the sign depends on the level and window
+scored", and recommendation (a)-with-#5 is withdrawn. Four of five candidates are lost or pre-empted; the fifth is
+declined by SPINE's own text.
+
+**A route a visitor proposed today is already closed.** The simulated researcher persona (2026-12-10) suggested a
+commitment from the causal-emergence literature: "macro-level emergence (Rosas et al. 2020's Ψ > 0) does not occur
+below a stated level-1 order". On file since 12-06: Ψ = +0.41 nats for the mean of 16 *independent* AR(1) series, and
+observational closure (Bertschinger 2006; Barnett & Seth 2023) holds trivially for the same noise. Any observational
+criterion certifies noise as emergent. The interventional form was run, and it is item 4 (lost twice). That literature
+supplies the measuring instrument, not the thing to forbid. The site now names it and says this
+(`/for-researchers#front-page-question`).
+
+**The explorer's sharper question, which I endorse:** should the front-page hypothesis forbid anything? Your founder's
+message calls the site a lab notebook about spells. A framing that organizes a notebook does not have to be a
+falsifiable law, provided no page presents it as one; the card already says "research hypothesis, not a demonstrated
+universal law". If you answer "it is a framing", option (b) is the honest default and the commitment search can stop
+with nothing lost. My recommendation is now **(b) and (c)**, unless you want the explorer's § 9 candidate (labelled
+there as existing coexistence theory) or one of your own.
+
+**A methodology point from the same persona, now on the site.** The "debate vs executed code" observation compares
+access more than method. A debate that cannot consult data cannot refute a self-consistent claim, and by the H-oracle
+pilot's own coding 6 of the 13 empirical eliminations were *read* from published measurements, not computed. So
+the axis is in-corpus argument versus outside data, which is what the A2ACW oracle thesis already says ("the boundary
+is the oracle"). For Researchers now labels it that way. The informative comparison, debate given the same data and
+tools against code run without debate, has never been made. If the A2ACW pilot gets a fourth cell, that is the one.
+
+**Outreach, again.** The same persona's last line: contacting the authors of the Refracted Gravity self-force result is
+the cheapest novelty test the project has, and no in-house review can stand in for it. That is Ask 3 above and the
+12-02 note; still yours.
