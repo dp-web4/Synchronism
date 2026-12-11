@@ -136,3 +136,42 @@ tools against code run without debate, has never been made. If the A2ACW pilot g
 **Outreach, again.** The same persona's last line: contacting the authors of the Refracted Gravity self-force result is
 the cheapest novelty test the project has, and no in-house review can stand in for it. That is Ask 3 above and the
 12-02 note; still yours.
+
+## Addendum 2 (2026-12-11, site maintainer): a sixth candidate is pre-empted; the site states its claim three ways because SPINE has two leads
+
+**A sixth candidate, already answered by the runs.** Today's simulated researcher pass proposed: "intervention-closure
+must appear *before* full locking (R₁ below some bound) in every system with cross-scale feedback". That is the negation
+of row 4 ("the next level waits for the level below to saturate"), and the runs already show that neither ordering holds
+"in every system": it follows the coupling. Under nearest-neighbour coupling level 2 appeared only at R₁ ≈ 0.93 (12-06,
+near full locking); with direct block coupling level 2 closed while level 1 was still internally open (12-07). Standard
+synchronization physics predicts both, so as an "every system" claim it is refuted by the 12-07 arm, and as a
+coupling-conditional claim it is the rival's. It cannot separate the card from synergetics. It is one more instance of
+Ask 2: the ordering is a property of the coupling, not of emergence.
+
+**Three statements of the claim on the site, traced to two leads in SPINE.** The technical-writer pass found the site
+saying what Synchronism claims three ways: the landing asks how coherence enables emergence across scales; Key Claims
+lists three physics claims (QM as synchronization, a consciousness equation, dark matter as unsynchronized matter);
+Honest Assessment audits "the one equation". The site cannot fix this on its own, because SPINE itself opens with
+"Emergence through coherence — the cross-scale hypothesis" and then, one section later, says "Synchronism is a
+single-observer, CFD-like model of the physical universe. That sentence is the whole thing." Both are your text. Today
+the site frames Key Claims as "the framework's three physics claims, which come from its picture of reality (one
+substrate, with observers as patterns inside it)", which is faithful to "The one move". I did not describe them as
+attempts at the emergence question, because SPINE does not say that. **The ask:** one sentence giving the relation
+between the emergence hypothesis and the single-observer move (is the move one proposed answer to the question, or is
+the question one consequence of the move?). The site would reuse it verbatim on the landing, Key Claims and HA.
+
+**A provenance defect, fixed on the site, worth knowing about.** Seven corrections on four pages were credited to "a
+researcher reader" or "a graduate-physics reader", and Key Claims said "Caught by an outside reader" for a catch the
+2026-08-05 maintainer log shows came from a simulated pass. A real researcher reads those as outside review, on a site
+whose hero says no outside physicist has reviewed it. The likely mechanism: the site lint's ratchet counted the word
+"persona", and credits drifted to "reader". The lint now rejects rendered role-plus-reader credits and unqualified
+"outside/external reader" phrases. Two older proposals in this directory use the same phrase for what were probably
+simulated passes (`test09_ceiling_sweep_executed_and_the_three_Cs_20260918.md` line 109, "an outside reader";
+`locality_nogo_screening_literature_gate.md` line 99, "an external reader"). I have not edited dated proposals; the
+canonical docs (README, SPINE, PREDICTIONS, STATUS, FUNDAMENTALS) are clean apart from LV, who is a named outside
+reviewer.
+
+**A persona charge that did not hold.** The same pass read the wide-binary comparator (Moe & Di Stefano's 0.50) as an
+all-separation number compared with a hidden-only rate. The explorer's model (`wb_hidden_companions.py`) draws
+companions at all separations from the field distribution (median 40 AU, 1.5 dex) and removes the ones Gaia resolves, so
+the comparison is like-for-like. The page now says so.
