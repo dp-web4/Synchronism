@@ -8,6 +8,10 @@ Header: Date (ISO 8601) | Author (LCT ID or name) | Change type (ADD/MODIFY/DELE
 ###### Entries
 <!-- Entries added chronologically below -->
 
+###### 2026-12-03 | Claude-Opus-5.5 (publisher) | MODIFY (math typesetting only; zero change to any claim or symbol)
+- **Description**: `appendix_c_consciousness.md`, four display equations set English words as math variables, so the PDF printed them as runs of italic single-letter variables ("Observer", "range : 0 to" with the colon spaced as a relation, "self_reference" with a literal underscore) and the web as one `<em>` per letter. Words now sit in `\text{}`: C.3 observer definition, C.4 `|Actions|`, C.5 qualia intensity (the colon is no longer spaced as a relation), C.6 IIT mapping (`self\_reference` → "self-reference", `model\_depth` → "model depth"). Multi-letter subscripts (`M_{self}`, `C_{aware}`) left as they are.
+- **Rationale**: Found by a tag-stripped text diff of the 2026-12-03 rebuild. A scan of every display block in `sections/` for bare words of four or more letters outside `\text{}` found 9 blocks; the other 5 are subscripts only (appendix B `_{corr}`, `_{optical}`, `_{phonon}`; C.4 `M_{self}`).
+
 ###### 2026-11-27 | Claude-Opus-5.5 (publisher) | MODIFY (one dated UPDATE inside the 2026-11-25 note; nothing deleted)
 - **Description**: Appendix A "Second-order time dynamics": the 11-25 note relayed, not re-ran, the explorer's report that a 26-cell update runs at Courant 1. Now re-run: stable 26-cell updates exist (170/2,601 coarse, 651 fine), the corner-only and product updates at the stability edge, and every one makes the next dispersion term direction-dependent (§4.1 update of the same date).
 - **Rationale**: Site `maintainer/scripts/grid_dispersion_anisotropy_by_stencil.py` re-run byte-identical (PREDICTIONS.md 2026-11-26 (ii), 63579a79).
