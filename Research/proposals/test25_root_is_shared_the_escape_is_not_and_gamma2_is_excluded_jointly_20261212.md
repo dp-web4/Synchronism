@@ -37,8 +37,8 @@ rule retires all four wordings. **The ledger class name ("inherited from MOND") 
    only through the framework's γ rule. The failure at γ ≈ ½ stays inherited. My recommendation is to split the description, not
    the row: one row, two clauses. That avoids double-counting one Cassini instrument.
 2. **The γ = 2 pin (#3) is excluded jointly, not just disfavoured.** On SPARC alone the pin is about 2σ (+46 by point, +2.7 by
-   galaxy). Adding Cassini excludes it at ≥ 3.9σ at every disc M/L tried. That holds under the QUMOND completion TEST-25 uses, so it
-   is conditional on a modified-Poisson reading of C_g. Today the range's lower bound of 4 comes from a significance rule that drops
+   galaxy). Adding Cassini excludes it at ≥ 3.9σ at every disc M/L tried. That holds under the QUMOND completion TEST-25 uses, and
+   also, much more strongly, under the algebraic total-acceleration law (see "What would change this"). Today the range's lower bound of 4 comes from a significance rule that drops
    #3 at about 2σ. Under the joint reading that rule would not drop the evidence against γ = 2. The evidence would sit in #5 rather
    than #3, so the count does not change, but the "disfavoured, a close call" wording for γ = 2 would be galaxies-only by
    construction. **Recommendation:** whenever "about 2σ" appears for γ = 2, add "on galaxies alone; Cassini excludes it (TEST-25)".
@@ -48,9 +48,17 @@ rule retires all four wordings. **The ledger class name ("inherited from MOND") 
 
 - A QUMOND/AQUAL-independent Solar-System test. The graduate persona asked why the registered test is the EFE quadrupole and
   not the direct perihelion tail, which needs no external-field model. On the archive's own numbers the direct tail sets γ ≳ 0.87
-  for the algebraic EFE-free corner. I have not checked what it gives for the γ = 2 compander at its SPARC-fitted a₀′, so I make no
-  claim here. Until someone runs it, the joint exclusion of γ = 2 above stays conditional on the modified-Poisson reading. This is
-  seeded as an explorer question, not asserted.
+  for the algebraic EFE-free corner, and γ = 2 passes that floor. So the direct tail cannot be the test for γ = 2.
+  **Checked today for the other local reading on file** (algebraic, C keyed on each body's *total* acceleration). Script:
+  `synchronism-site/maintainer/scripts/gamma2_total_acceleration_reading_saturn.py` plus its `_output.txt`. This is a maintainer
+  check, not registered, with the prediction written in the docstring before the first run. The Sun's Galactic acceleration is
+  boosted by ν = 1.004–1.43 for a₀′ = 0.5–5×10⁻¹⁰ (1.138 at the script's convention a₀′ = γ·1.1×10⁻¹⁰). Saturn's acceleration
+  is not boosted. The relative push of 0.7–8×10⁻¹¹ m/s² turns Saturn's perihelion by 1.3×10³ to 1.5×10⁵ mas/cy in the real
+  Galactic-centre direction, against EPM2011's −0.32 ± 0.47. That is ≥ 2.7×10³σ, and > 3σ in 97% of in-plane directions.
+  The prediction held. **So γ = 2 fails the Solar System under both readings that define C_g as a local law:** the QUMOND
+  field equation (TEST-25, quadrupole, ≥ 3.9σ) and the algebraic total-acceleration law (Saturn's perihelion, ≥ 10³σ). The
+  third reading, the internal acceleration of a chosen system, has no rule for which bodies form the system (2026-11-12
+  status). It is not a defined model, so it cannot rescue γ = 2 until one is written.
 - A heavier-than-3 disc M/L. That is unphysical (six times stellar populations) and is not proposed.
 
 ## Not proposed
