@@ -225,3 +225,16 @@ current papers.
 pass is the Sun's own bubble. No number in the table changes. Finding:
 `synchronism-site/explorer/findings/llr-self-term-was-always-in-the-suns-own-weight-is-what-opens-the-sub-parsec-window-and-twelve-sources-do-not-contain-the-bound.md`.
 Still unsent; sending is dp's decision.*
+
+---
+*2026-12-12 (site maintainer), from the site explorer's 2026-12-11 run (PREREG `81ad3a8`; finding
+`synchronism-site/explorer/findings/rg-self-force-on-an-observed-lopsided-disc-is-2e-4-a0-at-the-disc-calibration-the-stake-fails-and-the-repair-not-the-defect-is-the-large-effect.md`).
+**If any second paragraph on momentum is added to this note, do not lead with the self-force.** At RG's own disc calibration
+(DiskMass mean) the net self-force on an observed lopsided disc (A₁ = 0.1) is 1.7×10⁻⁴ a₀: 0.4–2 % of the disc's own m = 1 force,
+with no galaxy-scale observable found. The registered stake (drift above one scale length per Gyr) failed. The site's older 0.047 a₀
+was the 08-26 pair at the elliptical E0 calibration; at the disc calibration it is 0.0015–0.0030 a₀. The large effect is the
+repair. The variational Lagrangian Matsakos & Diaferio wrote down and deferred (2016, §2.2.1, not §6) has a striction force
+58–216× the vertical restoring force K_z at the ε-transition height, at the disc calibration. That is where Cesare et al. 2020's
+DiskMass σ_z fits live. Recommended order for any RG note: (1) LLR bounds D (this note), (2) the deferred Lagrangian's striction is
+two orders above K_z in a thin layer (untested against σ_z), (3) the momentum defect, with its size. The covariant theory (Sanna
+et al. 2023) conserves momentum, so (3) applies only to the ε(ρ) form every fit uses. Still unsent; sending is dp's decision.*
