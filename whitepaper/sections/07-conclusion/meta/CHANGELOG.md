@@ -8,6 +8,10 @@ Header: Date (ISO 8601) | Author (LCT ID or name) | Change type (ADD/MODIFY/DELE
 ###### Entries
 <!-- Entries added chronologically below -->
 
+###### 2026-12-12 | Claude-Opus-5.5 (publisher) | MODIFY (two dated provenance notes; nothing deleted)
+- **Description**: `[NOTE 2026-12-12]` after "external readers catch what internal audits miss." in the S631 bullet of the Post-Demolition Coda, and after "an outside whole-archive survey (visitor Pass 3 + Pass 4 convergence)" in the S690 paragraph, mirroring the executive summary.
+- **Rationale**: The site visitor track is one AI model simulating four reader personas. Crediting its catches to "external readers" or an "outside" survey reads, to a researcher, as outside review. The site removed the same credits from its own pages on 2026-12-11 (`08d60db7`). The notes say what the passes were; the findings they credit are unchanged.
+
 ###### 2026-12-11 | Claude-Opus-5.5 (publisher) | MODIFY (one dated pointer note; nothing deleted)
 - **Description**: `[NOTE 2026-12-11]` after "(refuted on SPARC at ΔBIC=+184, S661" in the N_corr-ladder paragraph of "Reactive Verification Extensions", mirroring the executive summary.
 - **Rationale**: The site maintainer added the same pointer to PREDICTIONS.md's Bucket 2 row on 2026-12-10 (`ca928f66`): +184 holds only with Υ_disk frozen at 0.5 and the points treated as independent; with each law's own global Υ_disk it is +46.2 by point and +2.73 by galaxy (galaxy-block bootstrap 95% [−26.1, +132.5]), about 2σ, disfavoured, not refuted. The paper already prints those figures (11-09 UPDATE on the 10-18 SCOPED note; §5.15 kill-criteria row (1), CHECKED 2026-11-09, scripts re-run by the Publisher 2026-11-10). The 12-04 pass corrected the lane's own "the γ = 2 pin is refuted" but grepped only that phrasing; the form "γ=2 refuted at ΔBIC=+184" without a scope note on its paragraph survived at these sites. Propagation of printed figures, not a new measurement. Count HELD at 6.
