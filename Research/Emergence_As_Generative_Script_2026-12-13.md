@@ -17,6 +17,19 @@ Dennis's analogy (2026-12-13): **“asking synchronism to explain conventional p
 
 **Practical research test:** clearly define the mapping from lower-level state transitions to MRH-level observables, specify assumptions and domain of application, reconstruct selected empirical relationships where the model claims applicability, then seek differentiated predictions or improved conceptual/computational leverage. Do not demand proof that the old ontology is “true,” and do not exempt the new model from observational accountability.
 
+## Temperature, tension, and MRH-dependent thermodynamics (exploratory analogy, December 2026)
+
+Dennis noted the historical name **thermodynamics** (Greek *thermē*, heat; *dynamis*, power) and suggested that temperature-related observations might, within Synchronism, be understood in the language of **intent tension**. He also proposed exploring an analogy to **LLM generation temperature**.
+
+Keep three levels distinct:
+- **Physical thermodynamic temperature:** an operational statistical state variable (in suitable equilibrium settings, related to entropy variation with internal energy), not merely the everyday sensation of heat. Thermodynamics extends beyond heat phenomena. A proposed Synchronism mapping would have to account for thermal equilibrium, gradients, heat flow, fluctuations, and measured temperature-dependent behavior.
+- **Synchronism intent/tension:** theoretical terms for local potential for transition and influence across nearby cells, whose emergent collective behavior might be modeled as observed thermal activity. No one-to-one mapping is established; in particular a gradient of cell “tension” is not automatically thermodynamic temperature.
+- **LLM sampling temperature:** a mathematical control of token-selection probabilities, typically `p_i ∝ exp(logit_i / T)` in a softmax sampler; lower `T` sharpens the distribution, higher `T` flattens it. The term is borrowed from statistical mechanics, not evidence that decoding operates via physical heat or Synchronism's underlying intent transfer.
+
+**Worth testing conceptually:** the same statistical family of abstractions could describe how locally constrained configurations yield different population distributions at different MRHs. Compare probability concentration, exploration, effective uncertainty and emergent order across systems; identify both useful parallels and where the analogy breaks. Do not infer identity of physical, software-sampling, and hypothetical substrate mechanisms from shared terminology.
+
+Terminology/history references: [Cambridge thermodynamics introduction](https://assets.cambridge.org/9781107179714/excerpt/9781107179714_excerpt.pdf), [Hugging Face generation temperature documentation](https://huggingface.co/docs/transformers/main_classes/text_generation).
+
 ## The correction: a script is not a screenplay
 
 The word **script** was initially challenged as suggesting that every actor and outcome is predetermined. Dennis clarified it using DNA and embryonic development: an inherited encoding does not specify a frame-by-frame movie of an organism's future. It establishes **generative constraints** under which a highly variable sequence of local, sequential, timed, and environment-sensitive interactions can *reliably* produce recognizable outcomes.
