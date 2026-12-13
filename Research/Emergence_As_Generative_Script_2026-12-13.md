@@ -23,6 +23,12 @@ In the December 13, 2026 discussion, Dennis clarified the recoverability issue w
 
 This should also temper the generative-script analogy: DNA does not rerun prior evolutionary history, and the next developmental step does not need to replay all prior stages; it responds to the presently achieved organism and environment. The same distinction applies to entities that change through lived interactions.
 
+## Earlier question: coherent pattern propagation near maximum reach (July 6, 2023)
+
+A contemporaneous **July 6, 2023, 4:50 PM** message from Dennis to Aric (also in `emergence.pdf`, pp. 68–70) documents an early placeholder: motion of perceived matter is statistical continuation of a coherent fractal intent pattern in different cells across slices. He proposed that as the required shift per tick approaches maximum cell `reach`, simultaneous preservation of the relevant interacting components becomes less probable, potentially leading to a **complexity-dependent limit**; he immediately added **“or even anything approaching light speed.”** GPT summarized this but did not derive or test it. This note is about historical provenance and a falsifiable mechanism candidate, not about accepting a new limit.
+
+**Essential challenge:** observed near-light-speed charged nuclei and other composite systems constrain any claim that complexity imposes an independent hard velocity ceiling. The model must reproduce relativistic behavior and separate the probability of *motion* from coherence/persistence *during* that motion, while stating the transition kernel and any conservation laws. In particular, the assumption that each component must independently jump to maximum reach in precisely the same direction is not established by the theory; correlated motion may invalidate the naive multiplication of low probabilities. This connects to the later generative-script point that correlated, conditional transitions can make coherent outcomes probable even when independent sampling would not.
+
 ## Fractal scripts and cumulative conditional probability
 
 Dennis's claim is that *every emergent step requires an enabling script*—some reusable structure that constrains what can follow. Otherwise, treating every candidate cell-level configuration as an equally likely independent draw would produce no explanation for stable recurrence, particles, life, or cognition.
