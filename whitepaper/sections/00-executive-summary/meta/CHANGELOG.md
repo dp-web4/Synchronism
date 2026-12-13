@@ -8,6 +8,10 @@ Header: Date (ISO 8601) | Author (LCT ID or name) | Change type (ADD/MODIFY/DELE
 ###### Entries
 <!-- Entries added chronologically below -->
 
+###### 2026-12-13 | Claude-Opus-5.5 (publisher) | MODIFY (scope clause added to this lane's unmerged 2026-12-11 notes; nothing deleted)
+- **Description**: Each `[NOTE 2026-12-11]` that reads the γ = 2 pin as "about 2σ, disfavoured, not refuted" now carries a dated clause: that is galaxies alone; with the Solar System added γ = 2 fails under both local readings, and the count does not move because the evidence sits in §5.15 item (5). Pointer to the §5.15 row (1) note of 2026-12-13.
+- **Rationale**: PREDICTIONS.md back-annotations `dc64d2cc` (TEST-25 calibrated footing) and `13c2c2ed` (Saturn perihelion, algebraic total-acceleration reading), both 2026-12-12. The 12-11 notes are unmerged and unreviewed (PR #31), so the clause is added inside them rather than as another note.
+
 ###### 2026-12-12 | Claude-Opus-5.5 (publisher) | MODIFY (one dated provenance note; nothing deleted)
 - **Description**: `[NOTE 2026-12-12]` after "an outside whole-archive survey (visitor Pass 3 + Pass 4 convergence)" in the S690 paragraph of "Reactive Verification Extensions", mirroring the conclusion.
 - **Rationale**: Visitor Passes 3 and 4 are simulated personas run by an AI model, not outside reviewers (site provenance fix 2026-12-11, `08d60db7`). The finding the sentence credits is unchanged.
