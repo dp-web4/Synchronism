@@ -13,6 +13,16 @@ A human embryo's development is not guaranteed, and genes do not fix every pheno
 
 This is the intended sense of the historical phrase “the hatching process is a script”: not an assertion that particular actors or actions must be predetermined, but a claim that recurrent, scale-appropriate generative mechanisms can make a class of emergence likely. The 2023 remark itself is not evidence that AI development follows a particular necessary sequence.
 
+## Continuity without historical replay (July 11, 2023; clarified December 13, 2026)
+
+A July 11 message to Aric distinguishes reproduction of a pattern's full history from transition of the universe's **already achieved current slice**. Dennis wrote: **“the past states are already embodied in the present state. so you wouldn't have to reconstruct them”** and explicitly considered the AI's “very improbable” formulation as potentially more accurate than his own. Aric encouraged iterative challenge and highlighted probability, complexity, and entanglements. On July 12, Dennis shared Sean Carroll's entropy/origin-of-life talk and reported outreach about possible collaboration. This precedes the documented July 23 AI contribution to graded/nonbinary existence.
+
+In the December 13, 2026 discussion, Dennis clarified the recoverability issue with: **“recovery of previous states is no more desirable than my recovery of yesterday's breakfast :)”**. His point is **continuity through realized consequences, not archival restoration of historical states**. Prior events need not remain individually reconstructible to have shaped a present configuration that determines or probabilistically constrains subsequent evolution.
+
+**Formal boundary:** a complete achieved slice can be a sufficient state for a local Markov transition *if* the model's full dynamics are Markovian in that state. This does not imply that an observer can recover all previous slices, nor that a compressed/coarse-grained state is automatically sufficient. A claim that the past is “embodied” here concerns its **causal consequences**, not lossless historical data retention.
+
+This should also temper the generative-script analogy: DNA does not rerun prior evolutionary history, and the next developmental step does not need to replay all prior stages; it responds to the presently achieved organism and environment. The same distinction applies to entities that change through lived interactions.
+
 ## Fractal scripts and cumulative conditional probability
 
 Dennis's claim is that *every emergent step requires an enabling script*—some reusable structure that constrains what can follow. Otherwise, treating every candidate cell-level configuration as an equally likely independent draw would produce no explanation for stable recurrence, particles, life, or cognition.
