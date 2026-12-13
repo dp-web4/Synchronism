@@ -175,3 +175,24 @@ reviewer.
 all-separation number compared with a hidden-only rate. The explorer's model (`wb_hidden_companions.py`) draws
 companions at all separations from the field distribution (median 40 AU, 1.5 dex) and removes the ones Gaia resolves, so
 the comparison is like-for-like. The page now says so.
+
+## Addendum 3 (2026-12-13, site maintainer): a seventh candidate is in the archive, and it is the only equation with the feedback loop
+
+Today's simulated physicist pass asked whether anyone had made C a real order parameter with a self-consistency loop.
+The archive did, and dropped it. Session #66 wrote C = tanh(K(ρ)·C + h) with K = γ ln(1 + ρ/ρ_crit); the site and every
+test since used C = tanh(K(ρ)), without the C on the right (`synchronism-site/explorer/findings/self-consistency-elision.md`,
+2026-04-02). Read against the card, that dropped C is the feedback clause written as math: the collective coherence sits
+on the right-hand side of its own equation. It is the only archive equation that has the loop the landing now leads with.
+The equation tested on galaxies does not.
+
+As candidate #7 ("emergence is a fixed point of its own coherence"), it is pre-empted on paper. A mean-field fixed point
+predicts a critical density with exponent β = 1/2. That is Weiss/Landau theory, the rival's own claim, and as a universal
+statement it is wrong for short-range 3D systems (Ising β ≈ 0.326). For galaxies my desk stake is that both branches die
+on the local-density no-go (#1), because the fixed point C*(ρ) is still a function of local density alone. The one escape is
+a nonlocal self-consistency, which is the L2/L3 smoothing question you already have. That stake is unverified, so it is
+seeded as a desk topic for the explorer
+(`explorer/topics/the-archives-dropped-self-consistent-c-is-its-only-feedback-equation-does-either-branch-survive-the-existing-kills.md`),
+with its failure condition stated.
+
+It changes no recommendation. It adds one fact for (b): the archive's one equation with the loop was removed before any
+test, so "the tests don't bear on the hypothesis" has a concrete cause. No ask beyond the existing ones.

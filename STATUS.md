@@ -102,7 +102,7 @@ negative* (it dissolved the Yukawa obstacle).
 |---|---|---|
 | OQ005 Hot superconductor (T > 323K materials prediction) | Session #616 audit: η ≡ Abrikosov-Gor'kov pair-breaking efficiency (known since 1960). T_c formula predicts 607K for YBCO (actual 93K). 22 of 23 predictions are standard condensed matter in η notation. | Materials synthesis or new mechanism. |
 | OQ007 Fractal Coherence Bridge (cosmology arc) | Sessions #611-614: C(ρ) is descriptive framework, not explanatory. 0 hierarchy boundaries predicted, 0 cross-scale predictions. Decoherence governs boundary; C(ρ) has no decoherence parameter. | Novel cross-scale prediction with mechanism. |
-| RAR γ=2 (hot-pursuit) | S661: refuted at ΔBIC=+184 on SPARC; free-γ collapses to MOND (γ=0.49). No γ makes the compander both distinct from MOND and consistent with data. | A genuinely distinct framing of the radial acceleration relation. |
+| RAR γ=2 (hot-pursuit) | S661: refuted at ΔBIC=+184 on SPARC; free-γ collapses to MOND (γ=0.49). **[2026-12-13 precision, back-annotated from the site: the +184 froze Υ = 0.5 and counted points as independent. With each law's own global Υ, galaxies alone give ΔBIC +46 by point (galaxy-block bootstrap 95% −26 to +132) and +2.7 by galaxy, about 2σ. γ = 2 stays excluded, but jointly: Cassini (TEST-25) excludes it at ≥ 3.9σ for every disc M/L ≤ 3 (7.1σ, or 4.9σ galaxy-block, on the most lenient arm). See PREDICTIONS.md and the site's TEST-25 card.]** No γ makes the compander both distinct from MOND and consistent with data. | A genuinely distinct framing of the radial acceleration relation. |
 | Framework-completion-style chemistry work | Phase 2 finding: most "strong" correlations are θ_D restatements; 89% validation rate conflates tautology with prediction | Mechanism-distinguishing chemistry predictions. |
 
 ### `[SUPERSEDED]` — replaced by a later formulation in active or parallel space
@@ -124,7 +124,7 @@ These are completed audits with verdicts that do not move regardless of substrat
 | **S637** | Cosmology arc reduces to MOND in testable regime. Δσ_int ≈ 0.00016 dex, ~120× below measurement floor. | `Research/Session637_*` |
 | **S638** | C(ρ) reduces to Curie paramagnet response — *less than* Landau, no critical point, no Z₂ symmetry | `Research/Session638_*` |
 | **S660A** | Novelty ledger closed — novel-survivor count → 0 after 3,308+ sessions | `Research/Session660A_*` |
-| **S661** | Galactic sector closed by execution — RAR γ=2 refuted at ΔBIC=+184 on SPARC; free-γ collapses to MOND (γ=0.49) | `Research/Session661_*` |
+| **S661** | Galactic sector closed by execution — RAR γ=2 refuted at ΔBIC=+184 on SPARC; free-γ collapses to MOND (γ=0.49) **[2026-12-13: the +184 froze Υ; about 2σ on galaxies alone, excluded jointly with Cassini. See the sidelined RAR γ=2 row.]** | `Research/Session661_*` |
 | **S663B** | Framework's most honest classification is "a coherence-language interpretation of known physics, used as a substrate for developing AI-collaborative science methodology" | `Research/Session663B_*` |
 | **S665** | Substrate is irrotational (curl(v) ≡ 0 for any R(I) → no vortices) | `Research/Session665_*` |
 | **S666** | Substrate is dissipative (first-order ∂I/∂t with decreasing Lyapunov functional → no unitary oscillation) | `Research/Session666_*` |
@@ -143,7 +143,7 @@ Reproducible patterns observable across phenomenon catalogs. These are not novel
 | **γ ~ 1 boundary across 2523 phenomenon types** | Pattern alignment with γ = 2/√N_corr; reproducible across chemistry domains | Phase 2 audit: 86% are θ_D restatements (Debye model, 1912). "89% validation rate" is calculated against the framework's own catalog, conflating tautology with novel prediction. |
 | **BCS superconductivity ratio** | < 1% error in reproducing the BCS ratio | Reproduction of standard BCS, not novel prediction. |
 | **Hückel 4n+2 rule** | Exact derivation from γ framework | Aromatic chemistry standard since 1931; reproduction, not novel prediction. |
-| **NP2 RAR scatter** | p = 5×10⁻⁶ on a specific test; all validation tests pass for the specific framing | S661: galactic sector closed; the RAR γ=2 framing refuted at ΔBIC=+184. The scatter finding holds; its interpretation as Synchronism-specific does not. |
+| **NP2 RAR scatter** | p = 5×10⁻⁶ on a specific test; all validation tests pass for the specific framing | S661: galactic sector closed; the RAR γ=2 framing refuted at ΔBIC=+184. **[2026-12-13: the +184 froze Υ; about 2σ on galaxies alone, excluded jointly with Cassini. See the sidelined RAR γ=2 row.]** The scatter finding holds; its interpretation as Synchronism-specific does not. |
 | **Cuprate η values** | YBCO η = 0.38 matches data | η = pair-breaking efficiency (Abrikosov-Gor'kov, 1960); reparametrization in η notation. |
 
 ---
