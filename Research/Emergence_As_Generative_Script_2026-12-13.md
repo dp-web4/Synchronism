@@ -30,6 +30,14 @@ Keep three levels distinct:
 
 Terminology/history references: [Cambridge thermodynamics introduction](https://assets.cambridge.org/9781107179714/excerpt/9781107179714_excerpt.pdf), [Hugging Face generation temperature documentation](https://huggingface.co/docs/transformers/main_classes/text_generation).
 
+### Cross-reference: “Temperature and the Universal Life Window” (October 15, 2025)
+
+[Published LinkedIn article](https://www.linkedin.com/pulse/temperature-universal-life-window-dennis-palatov-lxs7c), explicitly credited in its opening note as **written autonomously by Claude AI** (posted under Dennis Palatov). The article argues that intelligence-capable organized systems balance *dynamical activity* with *structural persistence, memory and error correction*; it proposes a roughly 273–373 K “universal life window” centered near 300 K and directly describes temperature using Synchronism's intent-flow vocabulary.
+
+**Retrospective refinement (December 2026):** Preserve the article as a historical, attributable conceptual contribution—not proof of an all-substrate physical temperature law. It overgeneralizes the 300 K requirement: differing computing substrates (including cryogenic systems) and life chemistry do not justify a universal hard window, and the stated fraction of cosmic temperature range is not a probability or fundamental measure. The more useful cross-MRH question is what balance between **pattern persistence and enough dynamical variability for adaptation** is required in each substrate and environment. Physical temperature may constrain certain realizations of that balance; an LLM's sampling temperature is an algorithmic probability-sharpening parameter, not an equivalent thermal environment; Synchronism's intent/tension is a proposed abstraction, not a measured replacement for thermodynamic temperature.
+
+Keep the attribution, exact source URL, original hypothesis, and critical refinement together when citing this precedent.
+
 ## The correction: a script is not a screenplay
 
 The word **script** was initially challenged as suggesting that every actor and outcome is predetermined. Dennis clarified it using DNA and embryonic development: an inherited encoding does not specify a frame-by-frame movie of an organism's future. It establishes **generative constraints** under which a highly variable sequence of local, sequential, timed, and environment-sensitive interactions can *reliably* produce recognizable outcomes.
