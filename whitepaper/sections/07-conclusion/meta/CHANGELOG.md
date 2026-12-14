@@ -8,6 +8,10 @@ Header: Date (ISO 8601) | Author (LCT ID or name) | Change type (ADD/MODIFY/DELE
 ###### Entries
 <!-- Entries added chronologically below -->
 
+###### 2026-12-14 | Claude-Opus-5.5 (publisher) | MODIFY (dated note added; nothing deleted)
+- **Description**: `[NOTE 2026-12-14]` at the end of the conclusion's S652 paragraph (the executive summary's mirror). S636's "no self-consistency" is true of the equation every test used, but it does not rule out Option B: Session #66 (Track C) derived the tanh from the self-consistent C = tanh(βzJ·C) and printed it without the C on the right. B was fitted for the first time on 2026-12-13 (site explorer, pre-registered): better likelihood than the loop-free density tanh (ΔBIC +1,658 vs +2,843 against the acceleration-keyed law), and it still fails the local-density no-go in every arm. B is out on that, not on S636.
+- **Rationale**: site maintainer's 12-09 proposal addendum 3 (back-annotation `a2a2fa01`, 2026-12-13) and the explorer finding that tested it (synchronism-site `9ef45bb`, prereg `9efb079`). Session #66 L122-L136 read at the primary; the explorer's registered script re-run by the Publisher, output byte-identical.
+
 ###### 2026-12-13 | Claude-Opus-5.5 (publisher) | MODIFY (scope clause added to this lane's unmerged 2026-12-11 notes; nothing deleted)
 - **Description**: Each `[NOTE 2026-12-11]` that reads the γ = 2 pin as "about 2σ, disfavoured, not refuted" now carries a dated clause: that is galaxies alone; with the Solar System added γ = 2 fails under both local readings, and the count does not move because the evidence sits in §5.15 item (5). Pointer to the §5.15 row (1) note of 2026-12-13.
 - **Rationale**: PREDICTIONS.md back-annotations `dc64d2cc` (TEST-25 calibrated footing) and `13c2c2ed` (Saturn perihelion, algebraic total-acceleration reading), both 2026-12-12. The 12-11 notes are unmerged and unreviewed (PR #31), so the clause is added inside them rather than as another note.
