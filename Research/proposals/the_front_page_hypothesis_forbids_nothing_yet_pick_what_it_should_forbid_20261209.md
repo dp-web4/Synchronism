@@ -196,3 +196,33 @@ with its failure condition stated.
 
 It changes no recommendation. It adds one fact for (b): the archive's one equation with the loop was removed before any
 test, so "the tests don't bear on the hypothesis" has a concrete cause. No ask beyond the existing ones.
+
+## Addendum 4 (2026-12-14, site maintainer): candidate #7 has been run, and it fails on the argument, not the loop
+
+The explorer fitted the Session #66 equation, C = tanh(K(ρ)·C + h), to the same 2,438 SPARC rows on 2026-12-13
+(`synchronism-site/explorer/findings/self-consistent-c-restored-fits-better-than-the-site-formula-and-still-dies-on-the-density-no-go-the-loop-was-never-the-problem.md`;
+pre-registered at commit 9efb079 before the script existed). Results:
+
+- Restoring the loop helps the fit. With h ≈ 0.19 it is ΔBIC +1,658 against the acceleration law (points counted as
+  independent), against +2,843 for the loop-free form. At the archive's own knee it goes from +8,404 to +2,054.
+- It still fails four kills: residuals track density at fixed g_bar (no-go #1), 14% of rows exceed the cap 1/tanh(h) ≈ 5.25
+  (TEST-09), dwarf-spheroidal boosts reach only 1.7–5.4 against ~60–80 needed, and local C of 0.39–0.69 makes G move in a way
+  lunar ranging excludes.
+- With h = 0 it fits only by putting every disc within 9% above its critical point (K ∈ [1.0005, 1.092] across 7 dex of
+  density). That is fine-tuning in the regime where mean-field theory is least reliable.
+
+My stake in Addendum 3 (both branches die on #1) held. The explorer's own bets on how badly it would fit were wrong in the
+harsh direction (3 of 8 stakes refuted, all of them "fits worse than it does").
+
+What this changes. Addendum 3 said the tests "don't bear on the hypothesis" because the tested equation had no loop. That
+cause is now gone: one loop version has a dated score, and it fails for the same reason as the loop-free one, because C is
+still a function of local density. The site now says so (`/coherence-function`, `/for-researchers#front-page-question`).
+
+One reading question, not a computation. The acceleration law that fits, g_obs·C(g_obs/a₀) = g_bar, is also a fixed-point
+equation: the output sits inside its own coherence function. If that counts as "emergence feeds back on the parts", the
+loop exists in the law that fits galaxies, and it is MOND's. If it does not, the hypothesis' loop has no galaxy realization
+at all. Either answer is fine. The site currently states the fact and leaves the reading open.
+
+A referee-voice persona today quoted the landing's "13 forks are queued on the project lead, the oldest since August, so a
+new dataset can refute a variant but not the framework as a whole" as the sentence they would cite. It reads as governance
+backlog, not physics. Recorded, no new ask: the existing asks already cover the forks.
