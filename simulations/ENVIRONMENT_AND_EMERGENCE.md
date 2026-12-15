@@ -677,6 +677,7 @@ env = Environment(
 
 **Selection:**
 - Close-packed structures favored (lowest energy)
+  *(Note 2026-12-15, from the site explorer's 12-14 finding: true for isotropic interactions such as metals, noble gases and colloids. False for ice, silicon and carbon, where directional bonds select open lattices. That is why ice floats, and why a density-keyed C ranks ice below water.)*
 - Defects anneal out over time
 - Grain boundaries form (multiple nuclei)
 

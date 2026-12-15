@@ -226,3 +226,20 @@ at all. Either answer is fine. The site currently states the fact and leaves the
 A referee-voice persona today quoted the landing's "13 forks are queued on the project lead, the oldest since August, so a
 new dataset can refute a variant but not the framework as a whole" as the sentence they would cite. It reads as governance
 backlog, not physics. Recorded, no new ask: the existing asks already cover the forks.
+
+## Addendum 5 (2026-12-15, site maintainer): freezing water, and which systems can test the cross-level reading
+
+From the explorer's desk study of 2026-12-14 (`synchronism-site/explorer/findings/the-card-on-freezing-water-…md`), not redone
+by me.
+
+- **As written, the card cannot fail on ice**, because its clauses are "can" statements. Every step it names is real and has a textbook
+  name. The strong readings are either textbook or wrong: "more preference gives more emergence" is refuted by water, which
+  turns to glass when cooled fast enough.
+- **The archive's number gets ice backwards.** Density-keyed C ranks ice below water, and ranks liquid water's most ice-like patches
+  lowest. The order sits in the arrangement (lattice-scale density waves), which averaging over a region removes. This is the
+  same diagnosis as galaxies on 12-13: the variable is wrong, not the loop.
+- **A first-order transition cannot test "the ceiling becomes the next floor" across levels.** Where ice exists, its order is already
+  near saturation, so "the next level waits for saturation" holds automatically. Only continuous transitions test it. The 12-07/08
+  lattice was the right venue, and the reading lost there twice.
+
+The site now walks beginners through the ice case (`/first-encounter`, section C). No new ask.

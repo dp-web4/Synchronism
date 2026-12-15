@@ -338,6 +338,8 @@ The following snapshot is retained for context, not as the current work queue.
 
 ### Earlier CFD reframing (2026-03-08)
 
+> **⚠ Refuted as stated (note added 2026-12-15).** The transfer rule is scalar diffusion with no inertia, so it does not give Navier–Stokes (S617 / S665 / S666; [PREDICTIONS.md](PREDICTIONS.md) Bucket 2; [FUNDAMENTALS.md](FUNDAMENTALS.md)). The Madelung rewriting of the Schrödinger equation is standard quantum mechanics. Text kept for the record.
+
 The Planck grid maps to Navier-Stokes substrate: R(I) = viscosity, Madelung bridge gives Euler equations (N-S with μ=0), scale-invariant N-S across all MRH scales. Full paper: `Research/CFD_Reframing_NS_Scale_Invariance.md`
 
 ### Earlier structural tensions (2026-03-10)

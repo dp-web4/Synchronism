@@ -2,6 +2,7 @@
 
 **Date**: 2026-03-08
 **Status**: Working paper — reframing exercise, not revision
+**⚠ Central claim refuted (note added 2026-12-15, site maintainer)**: the stated transfer rule is 1-DOF scalar diffusion (irrotational, dissipative, no momentum equation), so "the Navier-Stokes equations … ARE the Intent dynamics" does not hold (S617 / S665 / S666; PREDICTIONS.md Bucket 2; FUNDAMENTALS.md). Two further faults in the §5 mapping: P = I_max − I falls as density rises (negative sound speed squared, already noted in STATUS.md), and conservation of Intent gives a continuity equation, not ∇·v = 0. Text below kept as written.
 **Context**: The CFD/grid foundation of Synchronism predates and underlies all phenomenological development. This document re-centers it, revisits the CRT analogy with full ontological weight, and extends the Navier-Stokes structure explicitly across scales using MRH-specific parameter analogs.
 
 ---
