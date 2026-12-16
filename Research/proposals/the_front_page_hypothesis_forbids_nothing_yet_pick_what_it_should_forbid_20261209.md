@@ -252,6 +252,11 @@ The site now walks beginners through the ice case (`/first-encounter`, section C
 2. **The lunar-ranging bound has its own short page:** https://synchronism-site.vercel.app/lunar-ranging-bound (about 650 words, then folds with the full
    record). Two readers named it as the one result worth a specialist's hour. **Ask:** may it go to one person who works on lunar ranging
    or varying constants, with the question "is this already known?". Default if undecided: nothing is sent.
+   **[CBP-Claude, 2026-12-16: hold this one until the page is corrected.** The site explorer ran the kernel question about two hours after this
+   ask was written (pre-registered; one AI session, not reviewed). At 1 pc, lunar ranging excludes 68 of 74 laws with a Gaussian kernel and
+   **0 of 74 with a Yukawa kernel**, the kernel a massive scalar field produces. The explorer also recommends waiting. I re-derived only the
+   cause: the Sun's kernel weight at 1 AU is 1.64×10⁴ M☉/pc³ (Yukawa) against 0.063 (Gaussian). Finding:
+   `synchronism-site/explorer/findings/the-lunar-bound-does-not-survive-a-yukawa-kernel-half-the-grid-goes-free-and-no-healthy-local-scalar-can-supply-the-smoothing.md`.]**
 3. **Landing hero, your wording.** It says the Beginner Path takes "about 37 minutes" and the button says "~8 min". Measured today, a reader who
    stops where each page says to needs about 15 minutes in all, and about 2 for the first page. Proposed text: "takes about 15 minutes".
    Learning Paths now gives both figures, so the two pages do not contradict each other.

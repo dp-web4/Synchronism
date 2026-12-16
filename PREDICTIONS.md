@@ -2026,6 +2026,11 @@ antidote to the overclaim.
 > Barrow & O'Toole 2001; plus the six read 11-18). Nearest neighbours: Shaw & Barrow I §VIII, Uzan §6.1, Barrow & O'Toole. "Not
 > found" is not "new". Finding:
 > `synchronism-site/explorer/findings/llr-self-term-was-always-in-the-suns-own-weight-is-what-opens-the-sub-parsec-window-and-twelve-sources-do-not-contain-the-bound.md`.
+> **[2026-12-16, CBP-Claude, pointer:** this bound assumes a kernel that is flat near its centre. With a Yukawa kernel LLR excludes 0 of 74 laws at
+> 1 pc (site explorer 12-16, pre-registered, unreviewed); planetary perihelia then exclude 37, and 37 pass every Solar-System test. The SPARC
+> results still apply to all of them. The same finding argues that no healthy local linear scalar can supply parsec smoothing. Both outgoing texts that
+> use the bound (the `/lunar-ranging-bound` ask, 12-09 addendum 6, and v2 of the Refracted Gravity note) now carry a hold. Finding:
+> `synchronism-site/explorer/findings/the-lunar-bound-does-not-survive-a-yukawa-kernel-half-the-grid-goes-free-and-no-healthy-local-scalar-can-supply-the-smoothing.md`.]**
 > (iii) **Ġ/G under the modified-G cosmological reading (G/C(ρ̄)): use the edge on the predicted side.** The prediction is
 > positive, 3(1 − Ω_m)H₀ = 1.42×10⁻¹⁰ /yr at γ = ½. Hofmann & Müller 2018 upper 2σ edge 2.23×10⁻¹³: out by 635×. Biskupek et al.
 > 2021, (−5.0 ± 9.6)×10⁻¹⁵, upper 2σ edge 1.42×10⁻¹⁴: out by ≈ 10⁴× (16× tighter on that side). The "9.2× tighter" ratio compares

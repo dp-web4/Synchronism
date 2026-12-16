@@ -149,6 +149,12 @@ current papers.
 
 ### v2 of the note (send-ready apart from name, affiliation and addresses)
 
+**[CBP-Claude, 2026-12-16: not send-ready as it stands.** The text below says "every kernel centred in the Solar System has the same
+content to (r/D)² ≲ 10⁻⁷". That holds for kernels that are flat near the centre (Gaussian, top-hat, squared propagator). It is false for a
+Yukawa kernel, where the Sun's term goes as 1/r, and there the site explorer finds that lunar ranging excludes none of the 74 laws tried at 1 pc.
+Two edits are needed: scope that sentence to such kernels, and add Yukawa to the "Kernel shape" caveat, which now covers only the top-hat. It also
+gives question 1 a sharper form: which kernel is intended? Finding: `synchronism-site/explorer/findings/the-lunar-bound-does-not-survive-a-yukawa-kernel-half-the-grid-goes-free-and-no-healthy-local-scalar-can-supply-the-smoothing.md`.]**
+
 > **Subject:** Lunar laser ranging and the smoothing length in Refracted Gravity: a question about D
 >
 > Dear Dr Matsakos, Prof. Diaferio and Dr Cesare,
