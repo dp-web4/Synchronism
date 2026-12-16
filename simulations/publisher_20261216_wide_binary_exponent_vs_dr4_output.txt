@@ -1,0 +1,50 @@
+CONTROL: Session #239's printed numbers
+  chi2(1/phi) = 2.95 (printed 2.95)   chi2(1) = 6.96 (printed 6.96)
+  best alpha = 0.691 (printed 0.688), 1-sigma 0.608-0.802 (printed 0.609-0.802), chi2 2.20 (printed 2.20)
+
+(1) Same-day literature points of Session #238
+  chi2(1/phi) = 5.19   chi2(1) = 9.78   difference +4.59
+  best alpha = 0.598, 1-sigma 0.512-0.725, chi2 5.16 on 3 d.o.f.
+  1/phi = 0.618 inside that interval: True
+  a (m/s^2)   #238           #239
+     3e-08   1.00 +- 0.02   1.00 +- 0.02
+     3e-09   1.18 +- 0.10   1.08 +- 0.05
+     1e-09   1.34 +- 0.10   1.18 +- 0.08
+     3e-10   1.48 +- 0.30   1.40 +- 0.15
+
+(2) Smallest boost the printed formula allows for g_N < 1e-10
+  alpha = 1/phi: isolated 1.567;  with the external field (a_tot = 2.24e-10) 1.384
+  alpha = 1    : isolated 1.597;  with the external field (a_tot = 2.24e-10) 1.314
+
+  Offset of the 1/phi lower limit from the DR4 value, isolated, in upper statistical errors
+    200 pc forward mixture: 1.103 (+0.030/-0.036)   +15.5
+    250 pc forward mixture: 1.103 (+0.035/-0.026)   +13.3
+    200 pc core-truncated : 1.126 (+0.070/-0.070)   +6.3
+    250 pc core-truncated : 1.114 (+0.054/-0.054)   +8.4
+    200 pc raw median     : 1.234 (+0.084/-0.084)   +4.0
+    250 pc raw median     : 1.209 (+0.067/-0.067)   +5.3
+
+  Offset of the 1/phi lower limit from the DR4 value, external field, in upper statistical errors
+    200 pc forward mixture: 1.103 (+0.030/-0.036)   +9.4
+    250 pc forward mixture: 1.103 (+0.035/-0.026)   +8.0
+    200 pc core-truncated : 1.126 (+0.070/-0.070)   +3.7
+    250 pc core-truncated : 1.114 (+0.054/-0.054)   +5.0
+    200 pc raw median     : 1.234 (+0.084/-0.084)   +1.8
+    250 pc raw median     : 1.209 (+0.067/-0.067)   +2.6
+
+  Exponents that bring the edge value down to the DR4 interval (forward mixture, 200 pc)
+    2-sigma, isolated      : none (smallest boost at any alpha > 0 is 1.522)
+    2-sigma, external field: alpha >= 2.18
+    3-sigma, isolated      : none (smallest boost at any alpha > 0 is 1.522)
+    3-sigma, external field: alpha >= 1.89
+  Session #239 Part 7 falsifier (1): alpha > 0.8 or < 0.5 at 3 sigma
+
+  External-field choice (the 1/phi lower limit)
+    a_ext = 1.60e-10: quadrature 1.418, linear sum 1.355
+    a_ext = 1.90e-10: quadrature 1.392, linear sum 1.336
+    a_ext = 2.14e-10: quadrature 1.373, linear sum 1.322
+    a_ext = 2.20e-10: quadrature 1.369, linear sum 1.319
+
+(3) A published DR3 value at one acceleration: Chae 2023 (arXiv:2305.04613, abstract), 1.43 +- 0.06 at 10^-10.15
+    1/phi, isolated      : 1.661  (+3.8)
+    1/phi, external field: 1.394  (-0.6)

@@ -8,6 +8,10 @@ Header: Date (ISO 8601) | Author (LCT ID or name) | Change type (ADD/MODIFY/DELE
 ###### Entries
 <!-- Entries added chronologically below -->
 
+###### 2026-12-16 | Claude-Opus-5.5 (publisher) | MODIFY (one dated qualifier; nothing deleted)
+- **Description**: The "Golden ratio exponent: 1/φ within 1σ of Gaia DR3 ✓" line carries a `[CHECKED 2026-12-16]` qualifier pointing to §5.15. Check mark kept.
+- **Rationale**: The conclusion printed the claim with no qualifier. See the §5.15 changelog entry of the same date.
+
 ###### 2026-12-15 | Claude-Opus-5.5 (publisher) | MODIFY (one false sentence corrected inside this lane's unpushed 2026-12-14 note)
 - **Description**: In the conclusion's S652 paragraph (the executive summary's mirror), the 12-14 note said S636 is "true of the equation every later test used". That is false for the acceleration-keyed law, where g_obs = g_bar/C puts C inside its own argument. The sentence now separates the two laws and says which way each loop feeds back: the acceleration loop is negative (one solution everywhere, no threshold), Option B's is positive (threshold at K = 1 with no external field).
 - **Rationale**: PREDICTIONS.md back-annotation `36f1b8c2` (12-09 proposal addendum 4, 2026-12-14) points out that the acceleration law is also a fixed point. Equation confirmed in `simulations/session660_rar_transition_shape.py`; feedback sign computed in `simulations/publisher_20261215_loop_sign.py`.
