@@ -132,5 +132,8 @@ have to come from the observer constraint alone.
 **If nothing is decided**, the site keeps saying what it has said since today: the stated rule does not make the patterns the framework needs,
 and until a rule is chosen there is no substrate theory to test.
 
-One more question for whoever takes option 1: a local, regular grid has trouble hosting left-handed neutrinos (Nielsen–Ninomiya).
-The site's register discusses Wilson and staggered fermions but does not name the theorem. Seeded for the explorer today.
+One more question for whoever takes option 1. A strict-neighbour, unitary, free rule **cannot** host a lone left-handed neutrino, in
+continuous or discrete time (Nielsen–Ninomiya; site explorer 2026-12-15). Interaction is the open route, and it is unsolved for everyone.
+Option 1's rule (one real field, second order) has no fermion in it, so it is untouched; what closes is adding a spinor by hand.
+**A smaller question for dp:** does "neighbour" in FUNDAMENTALS mean strictly adjacent cells, or an influence that falls off
+exponentially? The second reading reopens two standard escapes. Default until decided: strict. *(Paragraph replaced 2026-12-16.)*

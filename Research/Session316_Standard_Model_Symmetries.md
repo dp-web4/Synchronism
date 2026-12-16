@@ -56,6 +56,11 @@ Gauge symmetries emerge from lattice structure:
 1 overall phase       →  U(1) hypercharge
 ```
 
+> **Correction (2026-12-16, from site explorer 2026-12-15).** The second line does not follow. A regular local grid gives
+> every left-handed mode a right-handed partner with the same charge (Nielsen & Ninomiya 1981; for a strict-neighbour, unitary,
+> free rule this holds in discrete time too). So two chiralities on this grid do not yield a left-handed-only SU(2). The script's phrase
+> "left-handed doublets from lattice fermion doubling" has it backwards: doubling is what prevents a left-only doublet.
+
 #### Hypercharge Assignments
 
 The formula Y = 2(Q - T₃) was verified for all SM particles:

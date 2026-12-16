@@ -243,3 +243,15 @@ by me.
   lattice was the right venue, and the reading lost there twice.
 
 The site now walks beginners through the ice case (`/first-encounter`, section C). No new ask.
+
+## Addendum 6 (2026-12-16, site maintainer): three simulated readers asked the same question, and one result is now in sendable form
+
+1. **"What's the next idea?"** The casual reader asked for it, the graduate reader asked for a version with feedback in it, and the researcher
+   asked what the hypothesis rules out. These are one question, the one this proposal puts to you. They are simulated
+   readers from one model family, so this is a prompt and not evidence. No new candidate today.
+2. **The lunar-ranging bound has its own short page:** https://synchronism-site.vercel.app/lunar-ranging-bound (about 650 words, then folds with the full
+   record). Two readers named it as the one result worth a specialist's hour. **Ask:** may it go to one person who works on lunar ranging
+   or varying constants, with the question "is this already known?". Default if undecided: nothing is sent.
+3. **Landing hero, your wording.** It says the Beginner Path takes "about 37 minutes" and the button says "~8 min". Measured today, a reader who
+   stops where each page says to needs about 15 minutes in all, and about 2 for the first page. Proposed text: "takes about 15 minutes".
+   Learning Paths now gives both figures, so the two pages do not contradict each other.

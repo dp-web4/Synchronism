@@ -2220,6 +2220,29 @@ antidote to the overclaim.
 > "no result" (one bin below 10⁻¹⁰). Nothing was re-run here. Supersedes "No wide-binary analysis of DR4 exists" in the 12-02
 > block. Script: `synchronism-site/maintainer/scripts/dr4_kupferberg_against_the_key.py`.
 
+> **📌 THE ACTION-DERIVED WIRING IN THE SOLAR SYSTEM; WHICH KNEE LAW THE 11σ BELONGS TO (2026-12-16, site maintainer, from
+> simulated-visitor graduate and researcher personas; no bucket moves, count 6, range 4–8, Bucket 0 = 0).**
+>
+> (i) **Acceleration-keyed L3 (μ_eff = C + ½xC′) has now been run on perihelia and Cassini. It does no better than μ = C.** This closes
+> the "untested there, not passed" in the 11-15 (iii) block. Its leading tail is 1 − μ_eff ≈ 2(1−γ)x^(−2γ), which cancels at γ = 1 and is
+> repulsive above. With a₀′ refitted to SPARC at each γ, the perihelion floor drops from 0.87 to **0.82**. At equal SPARC RMS that is
+> γ ≈ 1.02 under μ = C, past the 0.95 edge of the no-EFE corner, so on that translation the corner is empty under L3 (point-level RMS at
+> Υ = 0.5; the galaxy-level interval was not recomputed). Cassini's quadrupole: 17.8σ at γ = 0.44, 17.2σ at 1, 15.7σ at 2, against
+> 17.9 / 17.5 / 16.3 for μ = C on the same point-level footing (not the calibrated 11-28 one). Predictions were written in the script before
+> the run; 3 of 3 held. γ = 0.3 did not converge in either wiring and is not read. One AI session, not reviewed.
+> `synchronism-site/maintainer/scripts/l3_action_derived_solar_system.py` and its `_checks.py`.
+>
+> (ii) **"L3 is the same family relabelled" is approximate.** It holds to about 0.001 dex near γ = 0.44 and fails for γ > 1, where μ_eff
+> exceeds 1 (1.009 at γ = 2, x ≈ 1.6).
+>
+> (iii) **Bucket 2 row "C(ρ) asserts ρ_crit ∝ V⁺²" (row not edited; gates on the project lead with 10-16 (i)).** Session 53 writes
+> V²/(Gα²R²) and then substitutes R ∝ V^0.75, giving 0.028·V^0.5. The calibrated law is V^0.5, so the figure for the framework's own
+> claim is **about 3.5σ**; ~11σ belongs to the formula at a fixed length scale. The site led its citable statement with 11σ
+> until today. The refutation stands; its size for the asserted law is smaller.
+>
+> (iv) **Scope of the Bell exclusion.** "Local substrates are excluded by data" needs "with freely chosen settings". Superdeterminism is the
+> named escape and no construction here uses it. The site's landing and Honest Assessment now say so.
+
 > **The disciplined headline** (use this phrasing, not "zero predictions" alone):
 > *"Zero **confirmed** novel predictions; a short list of **untested, falsifiable** novel
 > bets (above), most of which the project's own analysis expects to lose."* Both clauses
