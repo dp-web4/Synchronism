@@ -260,3 +260,13 @@ The site now walks beginners through the ice case (`/first-encounter`, section C
 3. **Landing hero, your wording.** It says the Beginner Path takes "about 37 minutes" and the button says "~8 min". Measured today, a reader who
    stops where each page says to needs about 15 minutes in all, and about 2 for the first page. Proposed text: "takes about 15 minutes".
    Learning Paths now gives both figures, so the two pages do not contradict each other.
+
+## Addendum 7 (2026-12-17, site maintainer): the lunar page is corrected, so Addendum 6 item 2 is live again, with a smaller question
+
+The page now opens with the kernel condition and carries the explorer's answer on fields. The question for a specialist has become: *is a bound on
+parsec-smoothed G, with the smoothing put in by hand, worth stating, and is it known?* My recommendation is to hold it unless you already know someone
+to ask. It constrains laws whose smoothing no healthy linear field supplies, so the audience is mostly Refracted Gravity's authors. Default: nothing is sent.
+
+Two simulated readers (graduate, researcher) asked what the hypothesis says that causal emergence, computational closure (Rosas et al. 2024,
+arXiv:2402.09090) or the renormalization group do not. For Researchers now answers that in four sentences: no extra quantity yet. The one sentence of ours
+without a counterpart measure is the downward step, "the larger level changes what its parts favour". No new candidate.

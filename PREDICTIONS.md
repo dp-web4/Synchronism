@@ -2255,6 +2255,27 @@ antidote to the overclaim.
 
 ---
 
+> **📌 A SECOND GALAXY SAMPLE PREFERS A SHARPER CURVE THAN SPARC; THE QUANTUM "CONFIRMATIONS" ARE WITHDRAWN (2026-12-17, site maintainer.
+> No bucket moves, no count moves.)**
+>
+> **(i) "γ free lands on MOND's simple μ" and "γ = 2 is ~2σ worse" are SPARC statements.** MIGHTEE-HI/LADUMA 2026 (Vărăşteanu et al.,
+> arXiv:2608.03576v2, 130 HI-selected galaxies, radially varying M/L) fit the δ-family at δ = 4.1 (+1.4/−0.6), a₀ = 1.86 ± 0.06, where SPARC
+> gives δ ≈ 1. Comparing curves only (log g_bar −12.2 to −9.3, a₀′ refit per γ), the compander sits 0.067 dex from theirs at γ = ½,
+> 0.027 at γ = 2 and 0.012 at γ → ∞, so the ordering in γ is the reverse of SPARC's. Their galaxies were **not** fitted here, so there is no σ for this.
+> The authors read the gap as a systematic on the SPARC side. Their δ = 1 fit has the smaller intrinsic scatter (0.096 against 0.111 dex).
+> It does not rescue γ = 2: at the a₀′ their curve needs (3.3×10⁻¹⁰) the compander misses Cassini by +16σ (γ = 2) and +16σ (γ = ½).
+> Scripts in `synchronism-site/maintainer/scripts/`: `mightee2026_delta_vs_compander.py`, `mightee2026_shape_vs_cassini_q2.py`. Exploratory, not registered.
+>
+> **(ii) a₀(z).** The same paper finds no evolution in its own sample (a₁ = −1.60 ± 2.33; cH(z) predicts +0.73, 1.0σ; constant a₀, 0.7σ). Adding
+> SPARC as the z = 0 anchor makes a 5.0σ rise, which the authors attribute largely to sample selection. The anchor 1.69 ± 0.13 quoted in this ledger
+> (19 galaxies, 2025) is superseded by 1.50 ± 0.05. Still non-discriminating.
+>
+> **(iii) Quantum arc.** The PRL 2024 "quantitative match at c ≈ 0.90" and "confirmed" by arXiv:2405.14685 are withdrawn after reading both papers. See the
+> banners on Session 234, Session 237 and the 228–241 summary. They were never in Bucket 0.
+>
+> **(iv) Lunar ranging.** The site now states the bound with its kernel condition everywhere it appears (68 of 74 for a Gaussian put in by hand, 0 of 74 for a
+> Yukawa kernel). See the 2026-12-16 pointer above.
+
 ## Bucket 2 — REFUTED (tested, failed — productive eliminations)
 
 These were tested against data or proven internally inconsistent. Each eliminated a
