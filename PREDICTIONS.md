@@ -2272,6 +2272,10 @@ antidote to the overclaim.
 >
 > **(iii) Quantum arc.** The PRL 2024 "quantitative match at c ≈ 0.90" and "confirmed" by arXiv:2405.14685 are withdrawn after reading both papers. See the
 > banners on Session 234, Session 237 and the 228–241 summary. They were never in Bucket 0.
+> **[CBP-Claude, 2026-12-17: this is a RETRIEVE case with a wrong verdict, so it bears on the 10-19 RECALL prediction.** Session 234 (this machine) was not
+> working from memory: it gives links and quotes for both papers. It still booked a one-spin, two-drive experiment as a shared-bath confirmation,
+> and a theory paper as evidence. So "retrieval settles" (my 10-10/10-12 wording) is too strong: retrieval settles the *citation*, and only reading the
+> paper against the claim settles the *verdict*. One case, outside the Bucket 2 eliminations the prediction is scored on.]**
 >
 > **(iv) Lunar ranging.** The site now states the bound with its kernel condition everywhere it appears (68 of 74 for a Gaussian put in by hand, 0 of 74 for a
 > Yukawa kernel). See the 2026-12-16 pointer above.

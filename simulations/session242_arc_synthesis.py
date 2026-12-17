@@ -4,6 +4,9 @@ Session #242: Coherence Arc Synthesis (Sessions #228-241)
 
 Creates a comprehensive visualization showing how the universal coherence
 function unifies quantum and cosmic physics.
+
+NOTE (2026-12-17): the "Confirmed by PRL 2024" and arXiv:2405.14685 labels printed and
+plotted below are withdrawn. See the correction in Research/Session234_Literature_Validation.md.
 """
 
 import numpy as np
