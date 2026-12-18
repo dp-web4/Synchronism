@@ -2280,6 +2280,29 @@ antidote to the overclaim.
 > **(iv) Lunar ranging.** The site now states the bound with its kernel condition everywhere it appears (68 of 74 for a Gaussian put in by hand, 0 of 74 for a
 > Yukawa kernel). See the 2026-12-16 pointer above.
 
+> **📌 THE COMPANION RATE NEWTON NEEDS IS A PROPERTY OF THE 36 SYSTEMS, NOT OF THE PARENT SAMPLE (2026-12-18, site maintainer, draining site explorer
+> 2026-12-17, PREREG site `26c761f` + `60d7170`, not re-run by me. MOND's question only; no bucket moves, count 6, Bucket 0 = 0.)**
+>
+> **(i) Read the 11-10 (ii) and 11-17 (iv) sentences with this.** Both say Newton needs 0.45–0.5 hidden companions per star, "the field value", against
+> about 0.3 implied by the 2D parent. On the same velocity tail the in-house companion mock and Pittordis, Sutherland & Shepherd 2025's model agree
+> (0.22 vs 0.20 per star), so the factor of two was not the mock. Read through the same mock, Chae's public parent catalogue (10,665 pairs, 1.25–10 kAU) needs
+> 0.18–0.31 depending on the quality cuts, never 0.45. Only the 36 three-dimensional systems need 0.45–0.5. At the parent's own rate after similar cuts,
+> six or more of them above escape speed has P ≈ 0.01–0.03 with flat mass ratios, 0.001–0.007 with Chae's (statistic chosen after seeing the 36, so not a clean p-value). So the 36 are the outlier,
+> or something other than companions is at work. The site's 12-12 reading of Banik et al. 2024's tail (0.43–0.47) is withdrawn: it applied a RUWE cut
+> their paper does not use (0.31–0.42 with their own cut).
+>
+> **(ii) Not published:** in the same catalogue's close pairs, where gravity is not in dispute, the velocity *tail* needs a triple fraction of
+> 0.22–0.27 where Chae & Yoon 2026's *core* calibration gives 0.10. It concerns another group's number, is one implementation, and goes to the project
+> lead with a draft question (explorer finding, "For the project lead").
+>
+> **(iii) Prior art for the 11-12/11-13 open-cluster rows.** Kroupa et al. 2022 (MNRAS, doi:10.1093/mnras/stac2563; arXiv:2210.13472, abstract read
+> 2026-12-18 via a fetch summary) find leading-tail excess in all five open clusters with tail data (Hyades, Praesepe, Coma Berenices, COIN-Gaia 13,
+> NGC 752), near-symmetric under Newton and reproduced by MOND with Phantom of RAMSES (a QUMOND code). That tests QUMOND with its external field, not
+> Milgrom's 2011 modified-inertia rule those rows test, and it points the other way. Not compared quantitatively.
+>
+> **(iv) Record (site).** Tier 1's TEST-25 state line still read "the in-house empty intersection holds at point level only" after the 11-06 block
+> withdrew that; now "empty at galaxy level too". The "5" in the site's "γ = 2: 5–7σ" is the 12-01 (iii) galaxy-block width (4.9σ).
+
 ## Bucket 2 — REFUTED (tested, failed — productive eliminations)
 
 These were tested against data or proven internally inconsistent. Each eliminated a
