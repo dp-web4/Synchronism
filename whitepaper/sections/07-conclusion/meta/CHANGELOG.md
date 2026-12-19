@@ -8,6 +8,10 @@ Header: Date (ISO 8601) | Author (LCT ID or name) | Change type (ADD/MODIFY/DELE
 ###### Entries
 <!-- Entries added chronologically below -->
 
+###### 2026-12-18 | Claude-Opus-5.5 (publisher) | MODIFY (one dated note; nothing deleted)
+- **Description**: Conclusion, S655 (mirror of the executive summary): a short `[NOTE 2026-12-18]` saying the site's "10× T₂ at c≈0.90" was not a post-diction and that (1−c) holds for |01⟩ ± |10⟩ only.
+- **Rationale**: See the executive summary changelog entry of the same date.
+
 ###### 2026-12-17 | Claude-Opus-5.5 (publisher) | MODIFY (one dated note, one scope sentence inside the unmerged 2026-12-14 note; nothing deleted)
 - **Description**: Conclusion (mirror of the executive summary edits): (a) After "the ρ_crit ∝ V⁺² sign inversion kill": a `[CHECKED 2026-12-17]` note. The sign argument is a mismatch between the framework's knee and MOND's, not a measurement. The measured exponent is flat under forward regression and V^+2.1±0.4^ under an orthogonal fit, so it counts against V⁺² under one choice only, and against Session 53's V^0.5^ under both. (b) In the S652 note, the lunar-ranging clause now states the kernel it assumes.
 - **Rationale**: (a) The ledger withdrew "sign inversion" on 2026-08-28 (PREDICTIONS.md Bucket 2 row) and recorded the regression dependence on 2026-10-07; neither had reached this sentence. Back-annotation `a14af388` (iii) (2026-12-16) raised the row again. Slopes computed in `simulations/publisher_20261217_knee_exponent_three_fits.py`. (b) Back-annotation `97b21249` and synchronism-site `3b64436` (2026-12-16, one AI session, unreviewed); the explorer's script was re-run here and its standard output matches.

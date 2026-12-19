@@ -8,6 +8,10 @@ Header: Date (ISO 8601) | Author (LCT ID or name) | Change type (ADD/MODIFY/DELE
 ###### Entries
 <!-- Entries added chronologically below -->
 
+###### 2026-12-18 | Claude-Opus-5.5 (publisher) | MODIFY (one dated update; nothing deleted)
+- **Description**: §5.15, a₀(z) note: an `[UPDATE 2026-12-18]` after the 11-29 CHECKED note. The MIGHTEE-HI anchor 1.69 ± 0.13 (19 galaxies, 2025) is superseded by 1.50 ± 0.05 (130 galaxies, arXiv:2608.03576v2). The note gives every printed figure that used the anchor recomputed: span 69% → 50%, slope ratio 1.99–3.37× → 2.24–3.37×, SPARC offset 41% → 25%, MIGHTEE row at z ≈ 0.87 1.4σ high → 0.1–0.4σ, at z = 1 still about 2σ high. It also reports the paper's own-sample slope, a₁ = −1.60 ± 2.33 (branch (A) 1.0σ, constant 0.7σ, 0.3σ apart). No verdict moves.
+- **Rationale**: PREDICTIONS.md back-annotation `cedb3970` (ii) (2026-12-17) records the superseded anchor; the paper printed the old value and four figures derived from it. Numbers read at the source (abstract, Table 2, §4.5, Table 4, §4.6); recomputed in `simulations/publisher_20261218_mightee2026_anchor.py`, which reproduces the 11-29 rows for the old anchor.
+
 ###### 2026-12-16 | Claude-Opus-5.5 (publisher) | MODIFY (one dated update, two pointers; nothing deleted)
 - **Description**: §5.15: an `[UPDATE 2026-12-16]` on the 11-11 note about the 1/φ exponent, and pointers after "Status: VALIDATED against independent data" and at the closing list's "Golden ratio exponent validated". The fitted DR3 points carry no cited table and differ from Session #238's; the preference survives either set. The first Gaia DR4 wide-binary analysis reports a boost of 1.103 (+0.030/−0.036) below 10⁻¹⁰ m s⁻², where the formula gives at least 1.57 isolated or 1.38 with the Galaxy's field. Estimator spread printed. Not counted as a refutation.
 - **Rationale**: PREDICTIONS.md back-annotation `e1a90f7b` (2026-12-15) reads the same DR4 result against the γ key, not against this formula. DR4 numbers read at the source (Zenodo record, repository table). The 11-11 note had left the fitted points unchecked.
