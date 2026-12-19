@@ -8,6 +8,17 @@ Research in Synchronism is organized into **arcs**—focused multi-session inves
 
 These arcs live in the Synchronism research map without being asserted as consequences, validations, or predictions of the Synchronism physical framework. They are deliberately allowed to remain adjacent until evidence earns a stronger connection.
 
+### Temperature of Life: Cross-Substrate Convergence Arc (proposed 2026-12-13) - OPEN
+**Status**: Independent exploratory research proposal; no evidence adjudicated  
+**Focus**: Why biological cognition and modern semiconductor LLM systems cluster in a few-hundred-kelvin operating environment despite different substrates, and whether the convergence survives environmental selection bias and consistent thermal measurement.
+
+Competing explanations: a genuine absolute-temperature constraint; Earth/engineering selection effects; or a broader substrate-normalized stability/change regime. Includes NOT-SAME review and falsification criteria; **not** a validated universal 300 K requirement.
+
+**Arc home**: [`Temperature_Of_Life/`](Temperature_Of_Life/README.md)  
+**Related**: [Temperature whitepaper chapter](../../whitepaper/sections/04-fundamental-concepts/07-temperature/temperature.md), [Session #336](../Session336_Life_Emergence.md)
+
+This independent arc is **not counted in the numbered Synchronism physics-session frontier** unless promoted through its normal evidence process.
+
 ### Paleolithic Graphic Grammar Arc (started 2026-09-07) - ACTIVE
 **Status**: Active independent exploration  
 **Focus**: Whether Upper Paleolithic graphic systems contain discoverable formal/compositional grammar, and what representation best captures it without assuming semantics
