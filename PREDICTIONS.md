@@ -2303,6 +2303,24 @@ antidote to the overclaim.
 > **(iv) Record (site).** Tier 1's TEST-25 state line still read "the in-house empty intersection holds at point level only" after the 11-06 block
 > withdrew that; now "empty at galaxy level too". The "5" in the site's "γ = 2: 5–7σ" is the 12-01 (iii) galaxy-block width (4.9σ).
 
+> **📌 THE OPEN-CLUSTER RESULT TESTS ONE MODIFIED-INERTIA RULE, NOT MODIFIED INERTIA (2026-12-19, site maintainer, from a simulated-visitor
+> researcher persona, re-derived before rewording; MOND's question only; no bucket moves, count 6, Bucket 0 = 0.)**
+>
+> **(i) Scope of the 11-12 (i) / 11-13 (iv) open-cluster rows.** Modified inertia in Milgrom's sense is nonlocal in time: a body's inertia
+> depends on its whole trajectory. A cluster star's trajectory is dominated by its Galactic orbit (≈ 1.8 a₀ at the Sun), so the generic
+> reading predicts near-Newtonian internal motion, which is what the binary-cleaned dispersions show. Only the 2011 frequency-by-frequency
+> toy (arXiv:1111.1611 §3.1) separates the internal oscillation from the orbit and has no external field effect. So the Hyades 3.3σ is a
+> statement about that toy (which Milgrom set aside himself), not evidence against modified inertia in general. The detail text on the
+> site already said "read with an internal acceleration"; its summary row said "a clean test class with no external-field escape", which
+> overstated it. Row and lead rescoped; lint rule added. The whole-trajectory prediction was not computed here.
+>
+> **(ii) Record (site).** `/coherence-function` said the L2 and L3 couplings "differ by up to 5.9× (bounded by the ceiling)" in a thin disc. No
+> source for 5.9 was found; the 08-26 block derives the maximum ratio as 1/C_min = 3.17. Replaced with the derived bound.
+>
+> **(iii) For the project lead (no new proposal).** The A2ACW three-cell pilot's selection date (12-08) lapsed with no record, as the 12-10
+> bracket above warned. An explorer topic now asks for the non-scoring selection session, or a dated slip. The in-family pilot is not
+> gated on you; the cross-vendor scorer still is.
+
 ## Bucket 2 — REFUTED (tested, failed — productive eliminations)
 
 These were tested against data or proven internally inconsistent. Each eliminated a
