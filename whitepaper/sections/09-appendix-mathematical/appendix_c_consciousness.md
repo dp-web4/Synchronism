@@ -70,7 +70,7 @@ Under this interpretation, the consciousness thresholds correspond to **critical
 
 Formal definition:
 $$
-Observer = \{pattern\ |\ C \geq 0.7\ \land\ models(environment)\ \land\ models(own\ modeling)\}
+\text{Observer} = \{\text{pattern} \mid C \geq 0.7 \land \text{models}(\text{environment}) \land \text{models}(\text{own modeling})\}
 $$
 
 **Key insight:** Measurement = coherence projection. All interactions project coherence; conscious observers are special only in that they MODEL the projection.
@@ -90,7 +90,7 @@ Free will is neither deterministic nor random—it's **coherence-guided selectio
 
 **Effective degrees of freedom:**
 $$
-D_{eff} = |Actions| \times C \times \frac{(M_{self} + M_{world})}{2}
+D_{eff} = |\text{Actions}| \times C \times \frac{(M_{self} + M_{world})}{2}
 $$
 
 Where M_self = self-model quality, M_world = world-model quality.
@@ -118,7 +118,7 @@ $$
 
 **Qualia Intensity**
 $$
-Intensity \propto C \quad (range:\ 0\ to\ \sim0.77)
+\text{Intensity} \propto C \quad (\text{range: } 0 \text{ to } {\sim}0.77)
 $$
 
 ---
@@ -127,7 +127,7 @@ $$
 
 Connection to IIT (Integrated Information Theory):
 $$
-\Phi_{IIT} \propto C \times (self\_reference) \times (model\_depth)
+\Phi_{\text{IIT}} \propto C \times (\text{self-reference}) \times (\text{model depth})
 $$
 
 This provides a bridge to existing consciousness research while grounding it in coherence dynamics.
