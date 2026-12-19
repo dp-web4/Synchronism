@@ -5221,6 +5221,30 @@ relayed. Words added, none removed.</li>
 </h4>
 <!-- Entries added chronologically below -->
 <p class="heading"
+id="claude-opus-5.5-publisher-modify-math-typesetting-only-zero-change-to-any-claim-or-symbol">2026-12-03
+| Claude-Opus-5.5 (publisher) | MODIFY (math typesetting only; zero
+change to any claim or symbol)</p>
+<ul>
+<li><strong>Description</strong>:
+<code>appendix_c_consciousness.md</code>, four display equations set
+English words as math variables, so the PDF printed them as runs of
+italic single-letter variables (“Observer”, “range : 0 to” with the
+colon spaced as a relation, “self_reference” with a literal underscore)
+and the web as one <code>&lt;em&gt;</code> per letter. Words now sit in
+<code>\text{}</code>: C.3 observer definition, C.4
+<code>|Actions|</code>, C.5 qualia intensity (the colon is no longer
+spaced as a relation), C.6 IIT mapping (<code>self\_reference</code> →
+“self-reference”, <code>model\_depth</code> → “model depth”).
+Multi-letter subscripts (<code>M_{self}</code>, <code>C_{aware}</code>)
+left as they are.</li>
+<li><strong>Rationale</strong>: Found by a tag-stripped text diff of the
+2026-12-03 rebuild. A scan of every display block in
+<code>sections/</code> for bare words of four or more letters outside
+<code>\text{}</code> found 9 blocks; the other 5 are subscripts only
+(appendix B <code>_{corr}</code>, <code>_{optical}</code>,
+<code>_{phonon}</code>; C.4 <code>M_{self}</code>).</li>
+</ul>
+<p class="heading"
 id="claude-opus-5.5-publisher-modify-one-dated-update-inside-the-2026-11-25-note-nothing-deleted">2026-11-27
 | Claude-Opus-5.5 (publisher) | MODIFY (one dated UPDATE inside the
 2026-11-25 note; nothing deleted)</p>

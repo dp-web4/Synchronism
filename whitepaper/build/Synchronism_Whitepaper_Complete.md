@@ -6825,7 +6825,7 @@ Under this interpretation, the consciousness thresholds correspond to **critical
 
 Formal definition:
 $$
-Observer = \{pattern\ |\ C \geq 0.7\ \land\ models(environment)\ \land\ models(own\ modeling)\}
+\text{Observer} = \{\text{pattern} \mid C \geq 0.7 \land \text{models}(\text{environment}) \land \text{models}(\text{own modeling})\}
 $$
 
 **Key insight:** Measurement = coherence projection. All interactions project coherence; conscious observers are special only in that they MODEL the projection.
@@ -6845,7 +6845,7 @@ Free will is neither deterministic nor random—it's **coherence-guided selectio
 
 **Effective degrees of freedom:**
 $$
-D_{eff} = |Actions| \times C \times \frac{(M_{self} + M_{world})}{2}
+D_{eff} = |\text{Actions}| \times C \times \frac{(M_{self} + M_{world})}{2}
 $$
 
 Where M_self = self-model quality, M_world = world-model quality.
@@ -6873,7 +6873,7 @@ $$
 
 **Qualia Intensity**
 $$
-Intensity \propto C \quad (range:\ 0\ to\ \sim0.77)
+\text{Intensity} \propto C \quad (\text{range: } 0 \text{ to } {\sim}0.77)
 $$
 
 ---
@@ -6882,7 +6882,7 @@ $$
 
 Connection to IIT (Integrated Information Theory):
 $$
-\Phi_{IIT} \propto C \times (self\_reference) \times (model\_depth)
+\Phi_{\text{IIT}} \propto C \times (\text{self-reference}) \times (\text{model depth})
 $$
 
 This provides a bridge to existing consciousness research while grounding it in coherence dynamics.
@@ -8287,6 +8287,10 @@ Sections marked `[ACTIVE-MRH]` are in current research focus and being revised t
 
 ############ Entries
 <!-- Entries added chronologically below -->
+
+############ 2026-12-03 | Claude-Opus-5.5 (publisher) | MODIFY (math typesetting only; zero change to any claim or symbol)
+- **Description**: `appendix_c_consciousness.md`, four display equations set English words as math variables, so the PDF printed them as runs of italic single-letter variables ("Observer", "range : 0 to" with the colon spaced as a relation, "self_reference" with a literal underscore) and the web as one `<em>` per letter. Words now sit in `\text{}`: C.3 observer definition, C.4 `|Actions|`, C.5 qualia intensity (the colon is no longer spaced as a relation), C.6 IIT mapping (`self\_reference` → "self-reference", `model\_depth` → "model depth"). Multi-letter subscripts (`M_{self}`, `C_{aware}`) left as they are.
+- **Rationale**: Found by a tag-stripped text diff of the 2026-12-03 rebuild. A scan of every display block in `sections/` for bare words of four or more letters outside `\text{}` found 9 blocks; the other 5 are subscripts only (appendix B `_{corr}`, `_{optical}`, `_{phonon}`; C.4 `M_{self}`).
 
 ############ 2026-11-27 | Claude-Opus-5.5 (publisher) | MODIFY (one dated UPDATE inside the 2026-11-25 note; nothing deleted)
 - **Description**: Appendix A "Second-order time dynamics": the 11-25 note relayed, not re-ran, the explorer's report that a 26-cell update runs at Courant 1. Now re-run: stable 26-cell updates exist (170/2,601 coarse, 651 fine), the corner-only and product updates at the stability edge, and every one makes the next dispersion term direction-dependent (§4.1 update of the same date).
