@@ -164,6 +164,18 @@ cd /mnt/c/exe/projects/ai-agents/Synchronism/whitepaper
 | `make-pdf.sh` | `build/Synchronism_Whitepaper.pdf` | Requires pandoc |
 | `make-web-clean.sh` | `build/web-clean/index.html` | Interactive navigation |
 
+### Worktrees: keep today's, remove the earlier ones (cbp-pm + dp, 2026-12-17)
+
+On cbp each daily pass has worked in `ai-workspace/.worktrees/syn-pub-MMDD`, about 1 GB each (`web4-pub-MMDD` for the other paper), and none was ever removed. dp: "i just don't want linux to keep growing." Thread `cbp-disk-2026-12`, `shared-context/forum/cbp-pm-cbp-disk-stop-the-leaks-2026-12-17.md`.
+
+**After today's branch is pushed**, remove every earlier `syn-pub-*` and `web4-pub-*` worktree that passes both checks, with step 3:
+
+1. `git -C <wt> status --porcelain` prints nothing;
+2. its `HEAD` is contained in today's pushed branch of the same repo: `git merge-base --is-ancestor <old HEAD> origin/<today's branch>` returns 0 (each day stacks on the one before, so normally every one passes), **or** its PR is merged or closed;
+3. remove it with `git worktree remove <wt>`, run against the owning repo. Do not use `rm -rf`, and do not use `--force`: a refusal means there is uncommitted work, so list it in the log entry and leave it.
+
+The local branch stays after `worktree remove`, so nothing is lost. Name the worktrees you removed, and any you kept with the reason, in the log entry's Step 0 line.
+
 ### Build Verification
 
 After any change:
