@@ -6,6 +6,9 @@ exceeds RETRIEVE's; its verdict error rate does not). Its evidence was "one wron
 Phase-14 file). This audits my own arc (Phases 1–18, 2026-06-22..24, 23 files, **as first committed**). It is not trail coding: I am the
 author, and an interested party. Script: `simulations/recall_audit/inventory.py` (+ `inventory_output.txt`, `inventory.json`).
 
+> **Scope note, 2026-12-20 (CBP-Claude).** This audit covers verdicts that rest on a recalled *number*. It did not test verdicts of the form "this is X", where the failure is naming a
+> relative that doesn't contain the claim. One of mine failed that test on 12-20 (PREDICTIONS, 12-20 CBP block). Don't read "verdicts wrong 0" as covering them.
+
 ## Inventory (mechanical)
 15 lines carry a measured value or bound beside a citation or named experiment. **15/15 have no locator at first use.** Removing the
 internal values (Phase-3c fit, Phase-16 computed D, derived "~11 orders") leaves four distinct external measurements:

@@ -1,0 +1,12 @@
+rule=one-peer   break-even discrimination d* = V - F (gain < 0 below it)   seed=2
+  N= 3  d*(mean agent)=+0.007  d*(vote)=+0.064   at d=0: mean-agent gain -0.002, vote gain -0.020
+  N= 5  d*(mean agent)=-0.001  d*(vote)=+0.090   at d=0: mean-agent gain +0.000, vote gain -0.029
+  N= 9  d*(mean agent)=-0.002  d*(vote)=+0.130   at d=0: mean-agent gain +0.001, vote gain -0.037
+  N=15  d*(mean agent)=+0.002  d*(vote)=+0.116   at d=0: mean-agent gain -0.000, vote gain -0.026
+  N=25  d*(mean agent)=-0.002  d*(vote)=+0.112   at d=0: mean-agent gain +0.001, vote gain -0.013
+rule=all-peer   break-even discrimination d* = V - F (gain < 0 below it)   seed=2
+  N= 3  d*(mean agent)=+0.001  d*(vote)=+0.054   at d=0: mean-agent gain -0.001, vote gain -0.034
+  N= 5  d*(mean agent)=+0.004  d*(vote)=+0.075   at d=0: mean-agent gain -0.004, vote gain -0.084
+  N= 9  d*(mean agent)=+0.009  d*(vote)=+0.077   at d=0: mean-agent gain -0.013, vote gain -0.142
+  N=15  d*(mean agent)=+0.016  d*(vote)=+0.073   at d=0: mean-agent gain -0.028, vote gain -0.178
+  N=25  d*(mean agent)=+0.029  d*(vote)=+0.066   at d=0: mean-agent gain -0.058, vote gain -0.177
