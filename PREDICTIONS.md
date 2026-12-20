@@ -2322,6 +2322,33 @@ antidote to the overclaim.
 > bracket above warned. An explorer topic now asks for the non-scoring selection session, or a dated slip. The in-family pilot is not
 > gated on you; the cross-vendor scorer still is.
 
+> **📌 A2ACW HAS NO MEASURED CATCH RATE; THE WIDTH FLOOR IS NOT DECIDED BY GALAXIES, RATHER THAN UNTESTED (2026-12-20, site
+> maintainer, from simulated-visitor researcher and graduate personas; no bucket moves, count 6, range 4–8, Bucket 0 = 0.)**
+>
+> **(i) Record-facing.** The site printed "in-loop catch 0 of 6" (95% upper limit 0.46) and "0 of 9 survived" (upper limit 0.34, quoted elsewhere
+> as a positive predictive value of 0/9). The six were on the list because they had passed the loop and were demoted later, so a claim the
+> loop caught could not have been among them. Six of the nine were chosen the same way. Both intervals are withdrawn on the site. The counts stand as
+> tallies: the loop misses some claims, at a rate nobody has measured, because the claims it rejected were never counted. Session 662 already said
+> this of the 4/4 and 6/6 figures ("post-hoc-selected demotions"); it applies to 0/6 and 0/9 too. The 10-26 proposal quotes a persona's advice to publish
+> "PPV 0/9": do not. The specificity 0/6 on six canonical discoveries is a different number, with its own caveats. Explorer topic seeded to count the
+> rejections.
+>
+> **(ii) Precision on 11-14 (iii).** The 1.17-dex width floor was called untested because SPARC sits at 1.6–1.9 dex. The second sample (12-17 (i);
+> Vărăşteanu et al. 2026, δ = 4.10 +1.4/−0.68) has a width of 1.056 dex, 1.091 at its 1σ low end, both below the floor (recomputed today).
+> The template's sharpest curve is only 0.012 dex from theirs and nobody here has fitted their galaxies, so this is neither a refutation nor
+> "untested". Read it as: one sample cannot reach the floor, and one prefers a curve below it, at a separation the data may not resolve.
+>
+> **(iii) Number hygiene (site).** The frozen-Υ +184 scales to +9.8 at N_eff = 150 and to +10.9 at 166 galaxies; one site table mixed the two. The 09-29
+> block has it right. DESI's full-shape paper (arXiv:2411.12021) was posted on 18 November 2024, not April 2024 (the BAO release); TEST-04a stays post-hoc.
+>
+> **(iv) Literature the site's wide-binary list lacked.** Cookson, Banik, El-Badry et al. 2026 (MNRAS 547, stag342; arXiv:2602.24035): DR3 within 130 pc, consistent
+> with Newton. Yoon, Tian & Chae 2025 (ApJ 992, 102; arXiv:2507.13177): boost 1.32 (+0.12/−0.11). Pasquini, Saglia et al. 2026 (arXiv:2610.28220): 64 bound
+> Newtonian orbits, velocity boost 0.93–1.03 at low acceleration. Abstracts read; MOND's question only. Read the 12-15 block's key result with this scope:
+> Cassini excludes γ ≤ 2 (the framework's own rule) and γ = 3, and leaves only γ → ∞, at 2.2σ.
+>
+> **(v)** A site card for a gravitational-wave / halo-mass correlation is closed: it had no test number, and merger rates depend on halo mass in ordinary
+> astrophysics. It was never a row here.
+
 ## Bucket 2 — REFUTED (tested, failed — productive eliminations)
 
 These were tested against data or proven internally inconsistent. Each eliminated a
