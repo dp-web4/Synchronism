@@ -31,7 +31,7 @@ A reader has to get to the third note to learn the current number. The bold +17.
 > - All galaxies, shape fitted (γ = 0.62): **13.8σ** [8.0σ]. With the M/L centre also free (γ = 1.01): 11.4σ [6.6σ].
 > - Bulge-free galaxies, the most lenient arm, at fixed shape: γ = 2 **7.1σ** [4.0σ]; γ = 3 5.5σ [3.0σ].
 > - Heavier discs do not buy a pass at γ = 2: no disc M/L up to 3.0 (six times stellar-population) passes on either bound. The
->   lowest figures are 5.0σ [2.7σ], and ≥ 3.8σ [≥ 2.3σ] with the galaxy-level a₀ width (bootstrap, post hoc). At γ = 3 a pass
+>   lowest figures are 5.0σ [2.7σ], and about 3.8σ [2.3σ] with the galaxy-level a₀ width (3.76–3.83 [2.34–2.37]; post hoc, width scaled, not refitted). At γ = 3 a pass
 >   appears on DHF24's bound from disc M/L ≈ 2 (galaxy width) or 3 (formal), at a SPARC cost of +740 to +1,490.
 > - The only pass on Park's bound is post hoc, at γ → ∞, outside the framework's rule γ = 2/√N_corr ≤ 2.
 > - Contrast: MOND's δ family can be made sharp enough to pass (δ = 3: 1.3σ [0.4σ]); within γ ≤ 2 the compander cannot, on
@@ -57,8 +57,8 @@ formulas and the ≤ 2σ pass criterion. Controls: every printed Park and DHF σ
 | fiducial, γ = 0.62 | 13.83 | 7.99 |
 | bulge-free, γ = 2, fixed shape | 7.05 | 4.04 |
 | bulge-free, γ = 3, fixed shape | 5.46 | 3.00 |
-| γ = 2, min over disc M/L ≤ 3, formal / galaxy width | 5.03 / ≥ 3.76 | 2.68 / ≥ 2.34 |
-| γ = 3, min over disc M/L ≤ 3, formal / galaxy width | 3.75 / ≥ 2.89 | **1.87 / ≥ 1.66 (pass)** |
+| γ = 2, min over disc M/L ≤ 3, formal / galaxy width | 5.03 / 3.76 | 2.68 / 2.34 |
+| γ = 3, min over disc M/L ≤ 3, formal / galaxy width | 3.75 / 2.89 | **1.87 / 1.66 (pass)** |
 | MOND δ = 2 / δ = 3, fixed shape | 5.60 / 1.33 | 3.09 / 0.35 |
 
 **What moves:** nothing in the verdict. The framework-range claim (no pass within γ ≤ 2) holds on both bounds. Two printed

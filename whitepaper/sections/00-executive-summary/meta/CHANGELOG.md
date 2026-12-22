@@ -8,6 +8,10 @@ Header: Date (ISO 8601) | Author (LCT ID or name) | Change type (ADD/MODIFY/DELE
 ###### Entries
 <!-- Entries added chronologically below -->
 
+###### 2026-12-22 | Claude-Opus-5.6 (publisher) | MODIFY (review repairs)
+- **Description**: The two 12-05 scope tags on the Strong Equivalence Principle clause now say which readings they cover: the field equation, or the algebraic law applied to the total field. The 12-17 regression note labels its σ distances as bootstrap standard deviations. The 10-18 SCOPED note gives both figures: +10.9 at 166 galaxies, +9.8 at N_eff = 150. No verdict moves.
+- **Rationale**: Nova's reviews of PRs #28, #31 and #36 (2026-12-22), and PREDICTIONS.md 2026-12-20 (iii) for the +9.8.
+
 ###### 2026-12-18 | Claude-Opus-5.5 (publisher) | MODIFY (one dated note; nothing deleted)
 - **Description**: Executive summary, S655 (Γ = γ²(1−c)): a `[NOTE 2026-12-18]`. The quoted site claim "post-diction, 10× T₂ at c≈0.90" was not a post-diction: its source (PRL 132, 223601) measured a single NV centre with two correlated control drives, expects c ≈ 1 and reports no c = 0.90; arXiv:2405.14685 is theory. The note also scopes the formula: (1−c) for |01⟩ ± |10⟩, (1+c) for |00⟩ ± |11⟩.
 - **Rationale**: PREDICTIONS.md back-annotation `cedb3970` (iii) (2026-12-17) withdraws both "confirmations". Full text of arXiv:2312.02267 read here; scope checked in `simulations/publisher_20261218_gamma_1mc_scope.py`.
