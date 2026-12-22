@@ -253,7 +253,7 @@ k_ET ∝ (2/γ) × exp(-λ/4kT)
 24. **Specific heat transitions** (r = 0.965-0.998) - Universality classes validated, SC ΔC/Cn ∝ 1/γ_SC
 
 ### Coherence Type Insights (Sessions #81-82, #86-88)
-- **Electrical conductivity** (#81): σ vs γ_phonon: r = -0.414 (WRONG SIGN). Noble metal anomaly (Ag, Cu, Au have low θ_D but high σ). Reveals γ_electron ≠ γ_phonon.
+- **Electrical conductivity** (#81): σ vs 2/γ_phonon: r = -0.414 (WRONG SIGN; vs γ_phonon itself r = +0.403; 16 metals, p ≈ 0.11, 6 at the γ = 2.0 clip, unclipped −0.28. Label corrected 2026-12-05 from "σ vs γ_phonon", which read the −0.414 against γ and so made the failure look like the predicted sign; the verdict stands. Source: `simulations/chemistry/electrical_conductivity_coherence.py` l.158–163). Noble metal anomaly (Ag, Cu, Au have low θ_D but high σ). Reveals γ_electron ≠ γ_phonon.
 - **Magnetic susceptibility** (#82): χ vs γ_phonon: r = -0.077 (NO correlation). χ follows Curie law (r = 0.715). Reveals γ_spin ≠ γ_phonon.
 - **Electron-phonon coupling** (#86): γ_electron = 2λ_ep/(1+λ_ep). σ vs γ_electron: r = -0.664 (VALIDATES σ ∝ 1/γ). Transport model ρ ∝ λ_ep×T/(θ_D×E_F) gives r = 0.897. Noble metals have LOW λ_ep → LOW γ_el → HIGH σ. ANOMALY RESOLVED!
 - **Thermoelectricity** (#87): ZT ∝ S²×γ_phonon (r = 0.880). PGEC principle in coherence language: optimal ZT requires HIGH γ_phonon (phonon glass, disrupted) + LOW γ_electron (electron crystal, coherent). Top materials SnSe, BiCuSeO have γ_phonon ~ 8-9.

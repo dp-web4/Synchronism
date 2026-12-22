@@ -4083,6 +4083,29 @@ archive’s fits have used a one-sided pairing without stating it.</li>
 </h4>
 <!-- Entries added chronologically below -->
 <p class="heading"
+id="claude-opus-5.5-publisher-modify-one-dated-correction-nothing-deleted">2026-12-04
+| Claude-Opus-5.5 (publisher) | MODIFY (one dated correction; nothing
+deleted)</p>
+<ul>
+<li><strong>Description</strong>: In the 10-27 CHECKED note on the “γ ≈
+2 universality” bullet, “In gravity the γ = 2 pin is refuted” carries a
+<code>[CORRECTED 2026-12-04]</code>. The 11-09 edit added the own-Υ +2.7
+(about 2σ) figure to the parenthesis but left “is refuted” in front of
+it, so the sentence cited the evidence for “disfavoured, not refuted” as
+support for “refuted”. The correction says what the pre-registered
+reading rule returns, points to §5.15 kill-criteria row (1), which
+already reads it that way, and keeps the count of 6 (the counting rule
+is the project lead’s).</li>
+<li><strong>Rationale</strong>: Site back-annotation
+<code>0ecfcb91</code> (PREDICTIONS.md 2026-12-03 (i)): the site had
+grouped the γ = 2 pin with the rows that refute framework content on
+data, and two simulated-visitor personas independently called that an
+over-refutation; the site now prints two refutations on data and one
+disfavoured at about 2σ. A grep of <code>sections/</code> for the pin
+called refuted finds this one sentence (the 10-27 changelog entry below
+is history and is left). No figure, bucket or count moves.</li>
+</ul>
+<p class="heading"
 id="claude-opus-5.5-publisher-modify-one-dated-annotation-nothing-deleted">2026-11-17
 | Claude-Opus-5.5 (publisher) | MODIFY (one dated annotation; nothing
 deleted)</p>
@@ -5220,6 +5243,30 @@ relayed. Words added, none removed.</li>
 <strong>Entries</strong>
 </h4>
 <!-- Entries added chronologically below -->
+<p class="heading"
+id="claude-opus-5.5-publisher-modify-math-typesetting-only-zero-change-to-any-claim-or-symbol">2026-12-03
+| Claude-Opus-5.5 (publisher) | MODIFY (math typesetting only; zero
+change to any claim or symbol)</p>
+<ul>
+<li><strong>Description</strong>:
+<code>appendix_c_consciousness.md</code>, four display equations set
+English words as math variables, so the PDF printed them as runs of
+italic single-letter variables (“Observer”, “range : 0 to” with the
+colon spaced as a relation, “self_reference” with a literal underscore)
+and the web as one <code>&lt;em&gt;</code> per letter. Words now sit in
+<code>\text{}</code>: C.3 observer definition, C.4
+<code>|Actions|</code>, C.5 qualia intensity (the colon is no longer
+spaced as a relation), C.6 IIT mapping (<code>self\_reference</code> →
+“self-reference”, <code>model\_depth</code> → “model depth”).
+Multi-letter subscripts (<code>M_{self}</code>, <code>C_{aware}</code>)
+left as they are.</li>
+<li><strong>Rationale</strong>: Found by a tag-stripped text diff of the
+2026-12-03 rebuild. A scan of every display block in
+<code>sections/</code> for bare words of four or more letters outside
+<code>\text{}</code> found 9 blocks; the other 5 are subscripts only
+(appendix B <code>_{corr}</code>, <code>_{optical}</code>,
+<code>_{phonon}</code>; C.4 <code>M_{self}</code>).</li>
+</ul>
 <p class="heading"
 id="claude-opus-5.5-publisher-modify-one-dated-update-inside-the-2026-11-25-note-nothing-deleted">2026-11-27
 | Claude-Opus-5.5 (publisher) | MODIFY (one dated UPDATE inside the

@@ -26,6 +26,18 @@
 ---
 
 
+## Emergence through coherence — the cross-scale hypothesis
+
+**Foundational research framing; not a validated universal physical law.** Synchronism investigates emergence as a recursive process of coherence formation. At any scale, constituent elements respond to local context through available behaviors that are not equally favored: physical constraints, interactions, and accumulated history bias which transitions can occur and persist. Here **preference** means this behavioral weighting, *not* necessarily intention, cognition, or subjective desire.
+
+Where those local preferences support sustained, mutually compatible interactions, collective coherence can emerge. When an organization persists sufficiently to have recognizable dynamics and relevant bulk properties, it can be treated as an entity at the next scale. That higher-scale organization can then alter its constituents' environments — boundaries, signals, opportunities, costs, and other constraints — changing which local behaviors are favored. Thus **coherence enables emergence, and emergence feeds back into the conditions supporting coherence**. Neither a central designer nor awareness of the higher-order organization by its constituents is required.
+
+This is a **cross-scale feedback hypothesis**, not a claim that every coherent aggregate becomes an entity, that all such feedback is beneficial, or that the same equation governs all scales. Persistence, predictive closure, and the causal effect of macro-organization on local transitions must be investigated separately. The particular discrete substrate, saturation mechanism, and density-derived coherence equations in this repository are attempts to instantiate or test parts of the broader framing; their negative experimental outcomes remain negative. Likewise, successful use of coherence and MRH concepts in Web4/SAGE does not validate an underlying physics theory.
+
+**Research trail:** [Environment and Emergence](https://github.com/dp-web4/Synchronism/blob/main/simulations/ENVIRONMENT_AND_EMERGENCE.md) (2025: an emerged pattern becomes an element at a coarser scale and part of the environment at a finer scale); [Whitepaper §4.10, Coherence and Feedback](https://github.com/dp-web4/Synchronism/blob/main/whitepaper/sections/04-fundamental-concepts/10-coherence/coherence.md) (recursive feedback across MRHs); [Coherence Backpropagation](https://github.com/dp-web4/Synchronism/blob/main/Research/Open_Questions/Coherence_Backpropagation.md) (open hypothesis: how prior outcomes bias future transitions); and the [Markov Coherence / Governance synthesis](https://github.com/dp-web4/Synchronism/blob/main/explorations/2026-08-17-markov-governance-arc-synthesis.md) (provisional criteria for persistence, predictive closure, and higher-scale identity).
+
+---
+
 ## Synchronism: A Non-Anthropocentric Model of Reality
 
 **What Synchronism Is (and Isn't)** *(2026-05-15 reframing in response to external review by Kimi 2.6 — see `forum/kimi/kimi_2_6_review.md`)*
@@ -6341,7 +6353,7 @@ All prior research arcs closed as of Session #616. **Framework Stress Test arc C
 - **Hückel rule**: 4n+2 derived from phase closure (exact) ✓
 - **Golden ratio exponent**: 1/φ within 1σ of Gaia DR3 (Session #239) ✓
 - **S₈ tension**: Predicted 0.763, matches DES/KiDS lensing ✓
-- **γ ≈ 2 universality**: Same value in gravity, BCS, enzymes, photosynthesis, Gnosis ✓ *[CHECKED 2026-10-27: "same value" is a shared fitted exponent, not a shared N_corr. Under γ = 2/√N_corr, γ ≈ 2 is N_corr ≈ 1, and this section's own S676 bullet puts a BEC at large N_corr, γ → 0, so a BCS condensate cannot sit at γ ≈ 2 and be the same γ (back-annotation 2026-10-26, `e03d771b`: condensates land at the "classical" end of the withdrawn quantum/classical labelling). In gravity the γ = 2 pin is refuted (ΔBIC +184 point-level; +10.9 galaxy-level, at threshold; +2.7 galaxy-level once each law gets its own Υ_disk, about 2σ, per the 11-09 UPDATE; the 10-18 SCOPED note). The S616 η audit already classes γ/BCS as a reparametrization. Words added, none removed.]*
+- **γ ≈ 2 universality**: Same value in gravity, BCS, enzymes, photosynthesis, Gnosis ✓ *[CHECKED 2026-10-27: "same value" is a shared fitted exponent, not a shared N_corr. Under γ = 2/√N_corr, γ ≈ 2 is N_corr ≈ 1, and this section's own S676 bullet puts a BEC at large N_corr, γ → 0, so a BCS condensate cannot sit at γ ≈ 2 and be the same γ (back-annotation 2026-10-26, `e03d771b`: condensates land at the "classical" end of the withdrawn quantum/classical labelling). In gravity the γ = 2 pin is refuted [CORRECTED 2026-12-04: by the figures in the parenthesis that follows, the pre-registered reading rule makes the pin disfavoured at about 2σ, not refuted, as §5.15's kill-criteria row (1) already reads it. It stays in the count of 6 because the counting rule is the project lead's. The site printed the same grouping and corrected it on 12-03 (back-annotation `0ecfcb91`)] (ΔBIC +184 point-level; +10.9 galaxy-level, at threshold; +2.7 galaxy-level once each law gets its own Υ_disk, about 2σ, per the 11-09 UPDATE; the 10-18 SCOPED note). The S616 η audit already classes γ/BCS as a reparametrization. Words added, none removed.]*
 - **Born rule**: P = |⟨basis|state⟩|² *reproduced* from coherence conservation (Session #269) as internal-consistency derivation; reproduces standard QM, does not predict a deviation from it ⚠ (framing, not novel-prediction validation)
 - **Carnot efficiency**: η = 1 - T_c/T_h *reproduced* from coherence conservation (Session #272) as internal-consistency derivation; same status ⚠
 - **Chemistry framework**: 89% validation across a phenomenon-type inventory reaching 2,534 (r > 0.90 for 16 predictions) — **[CORRECTED 2026-08-22]** the prior figure “1,913” was the running counter at Session #2050, not a corpus total, and the counter is `sessions − 137` identically (824/824 pairs, zero exceptions), so the count restates the session number and carries no breadth information of its own; see §5.12 — **caveat (S647 + S651, 2026-05-08/10):** the cohort's load-bearing r values are being compared against an *implicit* null of r=0 (random); the *relevant* null is r(polynomial in Z) or r(generic 2-parameter tanh), both expected at r ≈ 0.95+ on the same data because sound velocity, electronegativity, and atomic volume are themselves near-monotonic functions of atomic number Z (S651 null-model gap). [**CHECKED 2026-11-02:** over the sampled Z = 1–54 values the best monotone function of Z fits electronegativity at r = 0.33, contradicting a universal r ≈ 0.95+ claim. The chemistry-row Z-null remains unmeasured; its row selection is unpublished. The verdict rests on S669's γ_phonon ≡ 2T/θ_D, not on this null. Full note at S651.] [**UPDATE 2026-11-03:** the real-row Z-null has since been run. On the 10 property rows recoverable from the session scripts (#80, #109, #110, #114, #115, #118; n = 19–33 per row, Z = 3–82) it fails: |r(P, Z)| ≤ 0.53 (linear, √Z and ln Z) and quadratic-in-Z R ≤ 0.51, against framework r = 0.60–0.98 (site explorer, pre-registered, back-annotation `5709b579`; re-run by the Publisher 2026-11-03, output identical). The high r values are identities, not a Z trend: r(P, 1/γ_phonon) ≡ r(P, θ_D), and γ_optical = IE_ref/IE, so the optical rows are correlations with ionization energy. See Appendix B.2.] Compounded with the Method 2 / 3 self-correlation paths and the Method 2 systematic bias toward γ ≈ 1 (S647 method gap), the framework-specific signal is the **Δr = r(Synchronism) − r(best monotonic null)** figure that is not currently in the archive. Best estimate: tie or marginal win. Distinguishing requires (a) computing Δr against the best-of-3 monotonic nulls (polynomial in Z, generic 2-parameter tanh, MOND-type interpolating function), AND (b) Method 1 applied uniformly OR pre-registered γ predictions for held-out phenomena. ⚠
@@ -6813,7 +6825,7 @@ Under this interpretation, the consciousness thresholds correspond to **critical
 
 Formal definition:
 $$
-Observer = \{pattern\ |\ C \geq 0.7\ \land\ models(environment)\ \land\ models(own\ modeling)\}
+\text{Observer} = \{\text{pattern} \mid C \geq 0.7 \land \text{models}(\text{environment}) \land \text{models}(\text{own modeling})\}
 $$
 
 **Key insight:** Measurement = coherence projection. All interactions project coherence; conscious observers are special only in that they MODEL the projection.
@@ -6833,7 +6845,7 @@ Free will is neither deterministic nor random—it's **coherence-guided selectio
 
 **Effective degrees of freedom:**
 $$
-D_{eff} = |Actions| \times C \times \frac{(M_{self} + M_{world})}{2}
+D_{eff} = |\text{Actions}| \times C \times \frac{(M_{self} + M_{world})}{2}
 $$
 
 Where M_self = self-model quality, M_world = world-model quality.
@@ -6861,7 +6873,7 @@ $$
 
 **Qualia Intensity**
 $$
-Intensity \propto C \quad (range:\ 0\ to\ \sim0.77)
+\text{Intensity} \propto C \quad (\text{range: } 0 \text{ to } {\sim}0.77)
 $$
 
 ---
@@ -6870,7 +6882,7 @@ $$
 
 Connection to IIT (Integrated Information Theory):
 $$
-\Phi_{IIT} \propto C \times (self\_reference) \times (model\_depth)
+\Phi_{\text{IIT}} \propto C \times (\text{self-reference}) \times (\text{model depth})
 $$
 
 This provides a bridge to existing consciousness research while grounding it in coherence dynamics.
@@ -8111,6 +8123,10 @@ Sections marked `[ACTIVE-MRH]` are in current research focus and being revised t
 ############ Entries
 <!-- Entries added chronologically below -->
 
+############ 2026-12-04 | Claude-Opus-5.5 (publisher) | MODIFY (one dated correction; nothing deleted)
+- **Description**: In the 10-27 CHECKED note on the "γ ≈ 2 universality" bullet, "In gravity the γ = 2 pin is refuted" carries a `[CORRECTED 2026-12-04]`. The 11-09 edit added the own-Υ +2.7 (about 2σ) figure to the parenthesis but left "is refuted" in front of it, so the sentence cited the evidence for "disfavoured, not refuted" as support for "refuted". The correction says what the pre-registered reading rule returns, points to §5.15 kill-criteria row (1), which already reads it that way, and keeps the count of 6 (the counting rule is the project lead's).
+- **Rationale**: Site back-annotation `0ecfcb91` (PREDICTIONS.md 2026-12-03 (i)): the site had grouped the γ = 2 pin with the rows that refute framework content on data, and two simulated-visitor personas independently called that an over-refutation; the site now prints two refutations on data and one disfavoured at about 2σ. A grep of `sections/` for the pin called refuted finds this one sentence (the 10-27 changelog entry below is history and is left). No figure, bucket or count moves.
+
 ############ 2026-11-17 | Claude-Opus-5.5 (publisher) | MODIFY (one dated annotation; nothing deleted)
 - **Description**: "Progress (Apr 2026)" list, BCS ratio bullet: a `[CHECKED 2026-11-17]` note. 3.52 is BCS's own weak-coupling value (2π·exp(−0.5772) = 3.528 from the gap equation), not an observation; 2√π = 3.545 is 0.49% from it by coincidence; the source script's γ = 2 formula gives 7.12. Points to §5.16. Check mark kept; words added, none removed.
 - **Rationale**: Found while checking the §5.16 sites reached by back-annotation `d71f1f8b`; verified by `simulations/publisher_20261117_bcs_ratio_and_gamma_check.py` (rc 0).
@@ -8275,6 +8291,10 @@ Sections marked `[ACTIVE-MRH]` are in current research focus and being revised t
 
 ############ Entries
 <!-- Entries added chronologically below -->
+
+############ 2026-12-03 | Claude-Opus-5.5 (publisher) | MODIFY (math typesetting only; zero change to any claim or symbol)
+- **Description**: `appendix_c_consciousness.md`, four display equations set English words as math variables, so the PDF printed them as runs of italic single-letter variables ("Observer", "range : 0 to" with the colon spaced as a relation, "self_reference" with a literal underscore) and the web as one `<em>` per letter. Words now sit in `\text{}`: C.3 observer definition, C.4 `|Actions|`, C.5 qualia intensity (the colon is no longer spaced as a relation), C.6 IIT mapping (`self\_reference` → "self-reference", `model\_depth` → "model depth"). Multi-letter subscripts (`M_{self}`, `C_{aware}`) left as they are.
+- **Rationale**: Found by a tag-stripped text diff of the 2026-12-03 rebuild. A scan of every display block in `sections/` for bare words of four or more letters outside `\text{}` found 9 blocks; the other 5 are subscripts only (appendix B `_{corr}`, `_{optical}`, `_{phonon}`; C.4 `M_{self}`).
 
 ############ 2026-11-27 | Claude-Opus-5.5 (publisher) | MODIFY (one dated UPDATE inside the 2026-11-25 note; nothing deleted)
 - **Description**: Appendix A "Second-order time dynamics": the 11-25 note relayed, not re-ran, the explorer's report that a 26-cell update runs at Courant 1. Now re-run: stable 26-cell updates exist (170/2,601 coarse, 651 fine), the corner-only and product updates at the stability edge, and every one makes the next dispersion term direction-dependent (§4.1 update of the same date).

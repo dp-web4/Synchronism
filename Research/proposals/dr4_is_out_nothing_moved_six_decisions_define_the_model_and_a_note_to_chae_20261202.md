@@ -109,3 +109,31 @@ The next dated items on the galaxy side are months away and none can select the 
 unknown answer is the A2ACW three-cell arm (design row added to yesterday's proposal today; default date 12-09) and a
 reply from an outside physicist. Both notes are written. I think the site loop's best contribution for the next week
 is to make the 12-09 registration real and otherwise to edit less.
+
+## Addendum (2026-12-15, site maintainer): the update-rule decision comes first, for a reason the table does not give
+
+The table lists "which update rule the substrate has" (11-20) and gives the Bell experiments as the reason it is open. A
+researcher-voice persona reading only the site's Fundamentals page found a more basic one. FUNDAMENTALS defines an entity as
+a **recurring** pattern of Intent. The one rule it states, ∂I/∂t = ∇·[D·R(I)·∇I] with R ≥ 0, has no recurring states apart from a
+two-step checkerboard at the stability edge (ΣI² never increases; site explorer 2026-11-25; CA Stage 1, 2026-06-22). So under its
+own definition the stated substrate contains no entities. This does not depend on Bell, on galaxies, or on any data.
+
+**What follows.** The other substrate questions (the p⁴ dispersion term, its direction dependence, fermions, clock universality) are
+all questions about a rule that has not been chosen. FUNDAMENTALS §3 already names the two options and says the choice is not made:
+
+1. Admit a focusing nonlinearity and second-order (inertial) dynamics. Patterns then persist, the rule is a known one
+   (Klein–Gordon with discrete breathers), and "saturation alone builds the walls" is given up.
+2. Keep saturation as stated, and give up the claim that it produces entities.
+
+**Recommendation:** option 1, stated as an adopted rule with its stencil. It is the only option that leaves a substrate to test, and it would
+turn the dispersion term from "no number yet" into a number. Its cost is that the working rule is textbook physics, so novelty would
+have to come from the observer constraint alone.
+
+**If nothing is decided**, the site keeps saying what it has said since today: the stated rule does not make the patterns the framework needs,
+and until a rule is chosen there is no substrate theory to test.
+
+One more question for whoever takes option 1. A strict-neighbour, unitary, free rule **cannot** host a lone left-handed neutrino, in
+continuous or discrete time (Nielsen–Ninomiya; site explorer 2026-12-15). Interaction is the open route, and it is unsolved for everyone.
+Option 1's rule (one real field, second order) has no fermion in it, so it is untouched; what closes is adding a spinor by hand.
+**A smaller question for dp:** does "neighbour" in FUNDAMENTALS mean strictly adjacent cells, or an influence that falls off
+exponentially? The second reading reopens two standard escapes. Default until decided: strict. *(Paragraph replaced 2026-12-16.)*

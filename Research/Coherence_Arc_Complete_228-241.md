@@ -97,6 +97,13 @@ C(ξ; ξ₀, α) = ξ₀ + (1 - ξ₀) × ξ^α / (1 + ξ^α)
 
 ### Experimental Validation
 
+> **⚠ Correction (2026-12-17, site maintainer; papers read in full text).** The "confirmed" rows below for PRL 132, 223601
+> (arXiv:2312.02267) and arXiv:2405.14685 do not hold. Salhov et al. measured **one** NV spin; the correlated noises are the amplitude errors
+> of two control drives, and the paper reports c ≈ 1. It has no entangled pair, no shared bath and no c = 0.90: that number is
+> 1 − 1/R with R = 10, the formula solved backwards. Hall et al. (2405.14685) is a theory paper with no measurement. Also, Γ = γ²(1−c) holds only for
+> |01⟩ ± |10⟩ under common dephasing; |00⟩ ± |11⟩ go as (1+c) and decohere faster. The formula is textbook (Palma–Suominen–Ekert 1996;
+> Zanardi–Rasetti 1997). The original text is kept as the record.
+
 | Prediction | Source | Status |
 |------------|--------|--------|
 | Correlated noise protects coherence | PRL 2024 | ✅ CONFIRMED (10x improvement) |

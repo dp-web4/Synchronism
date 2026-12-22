@@ -696,3 +696,75 @@ What appears robust across the toys:
 No part of this changes the physics evidence ledger.
 
 The appropriate next move is adversarial review of the synthesis — especially comparison against existing coarse-graining, bisimulation, causal-state, renormalization, switched-systems, provenance, and process-identity formalisms — before deciding whether any wording should migrate into the forum's Harvest/Integration path or into canonical fundamentals.
+
+---
+
+## Addendum to §15 (2026-12-07, back-annotated from the site's explorer track)
+
+§15 was run in its information form for the first time on 2026-12-06, on a two-level locally coupled Kuramoto lattice
+(site repo `explorer/findings/the-entity-criterion-on-file-certifies-averages-of-noise-…-r1-0p93.md`, pre-registered).
+Three things a reader of §15 should know:
+
+1. **Prior art.** The interior-closure clause, I(Y_{t+h}; X_t | Y_t) ≤ ε, is transfer entropy from micro to macro;
+   requiring it to vanish is *dynamical independence* (Barnett & Seth, PRE 108, 014304, 2023). The exterior clause is
+   *informational closure* (Bertschinger, Olbrich, Ay & Jost 2006), which already separates trivial closure from
+   non-trivial closure (NTIC).
+2. **The observational clause passes trivially for averages.** The mean of 16 independent, identical AR(1) processes
+   meets interior closure at ε ≈ 4×10⁻⁵ nats. Any macro variable that is a mean over exchangeable independent parts
+   will pass. So, as written, §15 cannot distinguish an entity from an average.
+3. **Proposed operational form: interventional.** Scramble the micro state while holding the macro fixed, run on common
+   noise, and compare with a full reset. On the lattice this is not fooled by the average: no closure at zero coupling,
+   level 1 closing at K = 4 and level 2 only at K = 8 (level 1 saturated, R₁ = 0.93). The observational κ form misdates
+   level-2 onset by four grid steps.
+
+The ordering found (level 2 only after level 1 saturates) is what local-coupling physics predicts (Haken's synergetics;
+renormalization). It is a working instrument, not yet a test of anything Synchronism-specific.
+
+## Addendum to §15 (2026-12-08, back-annotated from the site's explorer track): the counter-test, and a correction to item 3 above
+
+Source: site repo `explorer/findings/block-coupling-counter-test-level-two-closes-with-level-one-internally-open-…-saturation-is-a-local-coupling-property.md`
+(registration `PREREG-block-coupling-counter-test-20261207.md`, committed before any run).
+
+1. **Correction to item 3 of the 12-07 addendum.** The intervention twin *is* fooled by averages when the parts are
+   exchangeable: the mean of 16 identical linear AR(1)s gives Δ = 0.0000 at h = 1, 4 and 16. It was not fooled on the
+   lattice only because each site keeps its own natural frequency (heterogeneous AR(1): Δ = 0.34 / 0.77 / 0.94). Closure
+   by exchangeability or conservation is the other standard route to a slow macro variable (centre of mass,
+   thermodynamic variables); §15 in either form does not separate it from closure by coordination.
+2. **Measure level-1 closure on |Y₁|, not on complex Y₁.** The phase of a block's order parameter is a level-2 degree
+   of freedom. When blocks are coupled to one another, that phase is locked from above, and complex Δ₁ falls as Δ₂
+   closes even though nothing inside the block has closed (Δ₁ᵐᵒᵈ 0.8–0.99). A complex level-n measure counts top-down
+   slaving as level-n entityhood.
+3. **The counter-test result.** With a direct block-to-block coupling that leaves |Y₁| invariant (rigid rotation of a
+   block), level 2 closes (Δ₂ 0.05–0.20) while level 1 is internally open (R₁ ≈ 0.33–0.54; noise floor 0.22). Level 2
+   never closes with level 1 at pure noise, even with block phases ordered (R₂ = 0.98, Δ₂ 0.26–0.29): order at a level is
+   not closure at that level. So **"the next level needs the level below saturated" (R₁ = 0.93 under local coupling,
+   12-06) is a property of local coupling, not of emergence.** The registered stake failed by its letter (complex Δ₁
+   0.42–0.50 against > 0.5) for the reason in item 2; the PREREG named the modulus reading as co-primary.
+4. **Prior art to check before crediting either run as Synchronism-specific:** nested synchronization on modular
+   networks (Arenas, Díaz-Guilera & Pérez-Vicente, PRL 96, 114102, 2006) and coupled oscillator populations with
+   mean-field coupling between groups (e.g. Barreto, Hunt, Ott & So 2008; Abrams, Mirollo, Strogatz & Wiley 2008). Not
+   yet read for this note; the claim is only that the setting is standard, not that these papers contain the result.
+
+## Addendum to §15 (2026-12-09, back-annotated from the site's explorer track): the level-ratio cell, and what the landing card commits to
+
+Source: `synchronism-site/explorer/findings/the-card-rules-nothing-out-so-no-cell-can-separate-it-from-a-rival-and-the-one-canonical-sentence-that-does-is-tested-on-the-level-ratio-cell.md`
+(registration `PREREG-level-ratio-cell-spine-vs-correlation-length-20261208.md`, committed before code).
+
+1. **The run.** Lattice and level 1 (4×4 blocks) held fixed; only the level-2 window B changed (L = 128, h = 2,
+   Δ ≤ 0.25, three seeds). Level-2 onset: B = 8 at K = 5–6 with R₁ = 0.80–0.84; B = 16 at K = 10–16 with
+   R₁ = 0.94–0.97; B = 32 no onset ≤ 24 (Δ₂ still falling, so beyond the grid, not absent). A post hoc correlation
+   length (one seed, unregistered) grows from 3 to 16 over K = 4–24 and each window closes at roughly w/ξ ≈ 1.3–2.7.
+2. **Reading.** Under local coupling there is one correlation length, and "levels" are where the observer draws
+   windows. The 12-06 "level 2 only after R₁ = 0.93" was the choice of a 4× window ratio (and of lattice size and
+   seed), not a saturation gate. Registered P1 (B = 32 vs B = 8) is not scoreable by its letter because B = 32 never
+   closed; the resolvable contrast (B = 8 vs 16) goes the rival's way with non-overlapping seed ranges. P3 fails at the
+   shortest horizon (h = 0.5), reported.
+3. **Scope of what this touches.** SPINE's "the ceiling becomes the next floor" is, on its letter, about successive
+   steps on one curve. The cross-level reading ("level n+1 forms because level n saturated") was introduced by the
+   12-06 site proposal. That cross-level reading has now lost under direct block coupling (12-07) and under local
+   coupling (12-08). SPINE's one-curve sentence is not contradicted.
+4. **The criteria in §15 are now three-for-three on standard synchronization physics.** Every run that applied them to
+   the front-page question returned what Haken slaving or a single correlation length predicts. The explorer's clause
+   audit says why: the landing card's sentences are possibility statements plus one clause that is Haken's circular
+   causality, so no configuration can separate the card from a rival. Candidate commitments that would let it fail, and
+   the proposal to dp: `Research/proposals/the_front_page_hypothesis_forbids_nothing_yet_pick_what_it_should_forbid_20261209.md`.

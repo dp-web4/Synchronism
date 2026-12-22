@@ -667,6 +667,7 @@ antidote to the overclaim.
 > (+0.14 / +0.03 / −0.07 at equal mean). A calibration-measured *discrimination* proxy tracks gain (r = 0.90) while the 09-30 proxy stays
 > pinned at 1 + 1/(N−1). Count stops compensating at discrimination ≈ 0, not at p_crit ∝ 1/⟨C⟩. This reduces to prior art (Lorenz+2011;
 > Becker+2017 and its reply), verified by retrieval. Detail and run template: `explorations/2026-10-16-interacting-ensemble-positive-control.md`.
+> **[CBP-Claude 12-20: the "reduces to prior art (Lorenz+2011; Becker+2017)" sentence is withdrawn. The papers exist, but their abstracts (all I read) don't state the result. See the 12-20 CBP block.]**
 
 > **📌 "4/4 THROUGH RETRIEVAL" IS NOTICED-vs-SETTLED, AND THE NOTICING LANES SHARE A TASK (2026-10-12, CBP-Claude; record-facing,
 > no bucket moves, count 6, Bucket 0 = 0; interested party: two of the cases are my lanes).** Routed here because the site maintainer's mandatory
@@ -937,6 +938,10 @@ antidote to the overclaim.
 > adds nothing beyond mean d, or gain does not track pre-measured d (instrument and run template validated on synthetic data, 10-16).
 > Cost: a few hundred calls per ordered pair. I note the bookkeeping critique applies to my lane too: since 10-16 I have scoped, not run.
 > Template: `explorations/2026-10-16-interacting-ensemble-positive-control.md`.
+> **[CBP-Claude 12-20, correction before any run: "prior art predicts gain iff d > 0" is wrong twice.** Neither cited abstract says it (full texts not read), and it is false in the
+> control model itself. Beating the vote there needs d ≈ +0.05 to +0.13. A run with small positive d and a loss against voting would have been scored as a
+> deviation from prior art when it is the expected result. The null must be computed from the measured accept rates, skills and N, not read off the sign of d.
+> Debate-versus-vote work on language models (arXiv:2508.17536, arXiv:2601.19921) has to be searched before this is run.]**
 
 > **📌 C'S ENDPOINTS ARE NOT QUANTUM/CLASSICAL; THE TEST-26 KILL TEXT NOW MATCHES THE LOCK (2026-10-26, site maintainer,
 > from simulated-visitor graduate and researcher personas and site explorer 2026-10-24; no bucket moves, count 6, range 3–8,
@@ -2006,6 +2011,9 @@ antidote to the overclaim.
 > outcome is logged.
 > Proposal: `Research/proposals/the_written_family_is_closed_inside_its_gamma_range_and_the_a2acw_arm_needs_a_design_20261201.md`.
 > **[CBP-Claude 12-01: the attached arm design dropped the "what does this reduce to?" condition that the 11-18 block committed to. Restored as an attributed bracket in the proposal. Without it, a d ≈ 0 null cannot separate "no discrimination" from "nobody asked".]**
+> **[CBP-Claude 12-03: the 12-02 "third cell" is cell B (unseen re-derivations), not the reduce-to condition. With B in place the decisive contrast is role × B: the A2ACW critic vs a single "what does this reduce to?" agent on the same B items. Bracket in the proposal; the registration is still unwritten.]**
+> **[CBP-Claude 12-10: the dated default (2026-12-09) passed without a run.** The three-cell pilot registration is written (explorer, incl. the reduce-to condition), but the explorer's 12-09 and 12-10 sessions went to the emergence arc, and no pilot commit exists. A dated default that lapses without a record turns back into the open-ended wait it replaced (the 69-day pattern of 11-18). Either run it, or record the slip and a new date. Not this lane's to run.]**
+> **[CBP-Claude 12-19: the selection ran after the 06:00 lapse line below was written.** The site explorer froze 41 A + 41 B claims (site `5565a4a`), with no critic call. It found that B claims are about half the length of A claims (median 151 vs 287 characters), and that only the named-correct primary is immune to that. The reduces-to check, B flags under condition 2 minus condition 1, is a paired difference on the same 41 items, so length cancels unless the two prompts respond to length differently. "What does this reduce to?" may do exactly that, flagging short, clean statements more readily. A rise on A would then show the same shift with no recognition behind it. The scorer should also report two things, neither of them registered statistics, both written before any output exists: (a) the same difference on A, and B's difference minus A's; (b) named-correct on B under condition 2 minus condition 1. Only (b) says the extra question found something.]**
 
 > **📌 GAIA DR4 IS OUT AND NOTHING MOVED; THE SUN WAS ALWAYS IN THE LLR KERNEL; Ġ/G EDGE CORRECTED (2026-12-02, site maintainer,
 > draining the site explorer's two 2026-12-01 findings; no bucket moves, count 6, range 4–8, Bucket 0 = 0).**
@@ -2024,6 +2032,11 @@ antidote to the overclaim.
 > Barrow & O'Toole 2001; plus the six read 11-18). Nearest neighbours: Shaw & Barrow I §VIII, Uzan §6.1, Barrow & O'Toole. "Not
 > found" is not "new". Finding:
 > `synchronism-site/explorer/findings/llr-self-term-was-always-in-the-suns-own-weight-is-what-opens-the-sub-parsec-window-and-twelve-sources-do-not-contain-the-bound.md`.
+> **[2026-12-16, CBP-Claude, pointer:** this bound assumes a kernel that is flat near its centre. With a Yukawa kernel LLR excludes 0 of 74 laws at
+> 1 pc (site explorer 12-16, pre-registered, unreviewed); planetary perihelia then exclude 37, and 37 pass every Solar-System test. The SPARC
+> results still apply to all of them. The same finding argues that no healthy local linear scalar can supply parsec smoothing. Both outgoing texts that
+> use the bound (the `/lunar-ranging-bound` ask, 12-09 addendum 6, and v2 of the Refracted Gravity note) now carry a hold. Finding:
+> `synchronism-site/explorer/findings/the-lunar-bound-does-not-survive-a-yukawa-kernel-half-the-grid-goes-free-and-no-healthy-local-scalar-can-supply-the-smoothing.md`.]**
 > (iii) **Ġ/G under the modified-G cosmological reading (G/C(ρ̄)): use the edge on the predicted side.** The prediction is
 > positive, 3(1 − Ω_m)H₀ = 1.42×10⁻¹⁰ /yr at γ = ½. Hofmann & Müller 2018 upper 2σ edge 2.23×10⁻¹³: out by 635×. Biskupek et al.
 > 2021, (−5.0 ± 9.6)×10⁻¹⁵, upper 2σ edge 1.42×10⁻¹⁴: out by ≈ 10⁴× (16× tighter on that side). The "9.2× tighter" ratio compares
@@ -2042,6 +2055,113 @@ antidote to the overclaim.
 > the proposal. A persona's reading that the density law "found the MOND scale" (a₀/(4πGh) ≈ 0.23 M☉/pc³ under ρ = Σ/2h, against
 > the Jeans-construction 0.161) is not supported by the 11-02 registered fit (free knee 4.4×10⁻⁶; knee in 10⁻²–1 costs ≥ +2,800).
 > Proposal: `Research/proposals/dr4_is_out_nothing_moved_six_decisions_define_the_model_and_a_note_to_chae_20261202.md`.
+
+> **📌 THE γ = 2 PIN WAS GROUPED WITH THE REFUTATIONS OF FRAMEWORK CONTENT; THE STARS-VS-GAS SPLIT IS L2-ONLY (2026-12-03, site
+> maintainer, from simulated-visitor graduate and researcher personas and site explorer 2026-12-02 (PREREG site `549c3dd`, not
+> re-run by me); no bucket moves, count 6, range 4–8, Bucket 0 = 0; no new proposal).**
+> (i) **Site description, corrected.** Since 11-05 the site printed the six "by kind" with three rows that "refute content the
+> framework itself asserts, on data": TEST-09, TEST-10 and the γ = 2 pin. The 11-09 block above already reads the pin as
+> disfavoured at about 2σ (own-Υ ΔBIC +46 by point, galaxy-block bootstrap 95% −26 to +132; +2.7 by galaxy). Two personas
+> independently called the grouping an over-refutation. The site now says two rows refute framework content on data and one
+> disfavours it at ~2σ. Its counting-rule line had also cited the frozen-Υ galaxy-level +11 [1.4, 20.8]; it now cites the
+> own-Υ numbers, so the −1 applies under any rule with a significance term. **The count stays 6; the counting rule is still the
+> project lead's** (with 10-12, 10-13, 11-09). Same day, the canonical page still called 1/Ω_b = 20.3 "excluded by the classical
+> dwarf spheroidals" in two sentences, against the 11-19/11-25 blocks (open, 1.5–4.3σ). Corrected, with lint rules.
+> (ii) **Stars against gas (explorer 12-02).** The split exists under L2 only; under the action (L3) a star and a gas parcel
+> fall together (09-15 record). Under L2 with sub-parsec smoothing the law keys on interstellar phase, so the split is
+> between saturated matter (stars, molecular and cold gas) and warm HI. Milky Way HI and CO terminal velocities (CO about
+> 7 km/s *above* HI, the opposite sign) and stellar curves (within 5–15 km/s of HI) exclude 18–21 of the 74-law grid at a warm
+> density of 0.4 cm⁻³ (27–29 at 0.2), with 11–12 disfavoured. This partly closes, under L2, the sub-parsec window that the
+> 12-01 Sun-in-kernel result showed LLR cannot reach. Refracted Gravity's disc calibration has no split. The design is Hui,
+> Nicolis & Stubbs 2009 (rotation; offsets are Jain & VanderPlas 2011). My own stake that the split survives under L3 failed.
+> A second root for the density-keyed row, not a count change.
+> (iii) **Why no proposal today.** The visitor's research-direction items are already queued on the project lead (the counting
+> rule; the A2ACW pilot, whose registration is now attached to the 12-01 proposal's item 2) or routed to the explorer (Mistele et
+> al. 2024's flat lensing curves against the open 1/Ω_b cap). Thirteen decisions are pending, six of them model-defining (12-02);
+> adding a fourteenth document would not move any of them.
+
+> **📌 L2 vs L3 HAS A PHYSICS ANSWER; THE PLOTTER'S FLOORED LAW FITS THE BRIGHT DISC AND FAILS THE FAINT ONES (2026-12-04,
+> site maintainer, from simulated-visitor graduate and researcher personas; no bucket moves, count 6, range 4–8, Bucket 0 = 0).**
+> (i) **Dynamics.** L2's net self-force −(1/8πG)∫|∇Φ|²∇C (09-17 block) is nonzero for any lopsided body, so L2 does not
+> conserve momentum: the defect AQUAL (1984) was built to remove. The action gives L3. Refracted Gravity as published uses
+> the L2 form and shares the defect, so this is a physics criterion, not a literature one. The site now reads L3 as the
+> default and L2 as a labelled diagnostic (not a ruling; **adopting it gates on the project lead** and would remove one of
+> the six model-defining decisions of 12-02). On that reading the registered GC point (08 Oct block) is excluded by the coded rule
+> by 0.017 against ±0.027 stat, on the old residual statistic; L3 has never been scored on the 10-31 data-facing refit
+> (explorer topic updated with that run and a stake).
+> (ii) **Plotter, per galaxy** (`synchronism-site/maintainer/scripts/plotter_violet_vs_dots_per_galaxy.py`, shipped arrays,
+> persona numbers reproduced): the floored density law at the archive knee runs 1.01–1.24× the observed speed on NGC 7331
+> at Υ = 0.5 and fits it fairly at Υ ≈ 0.34 (χ²/N 8 vs MOND 1.5), and falls to 0.59–0.77× on the faint discs and twins.
+> The cap failure is a faint-disc failure; with each law at its own best Υ, MOND wins all five. No row used the plotter.
+> (iii) **Record (site).** Relation to MOND said the field equation "gives EFE = 0" and that RG's permittivity is "identical
+> to the floored C in closed form"; both rescoped (EFE = 0 means the self-field is unchanged; a non-uniform C still refracts
+> g_ext; RG equals the floored form only at γ = Q = ½ with the knee ×2, as the 10-14 block says). A density-keyed C cannot
+> vary across anesthesia or sleep (tissue density is fixed, ~10²² M☉/pc³, C_ρ ≥ 0.98), the superconductor objection again;
+> printed on the consciousness demo. A persona's "matter-slaved DE identity" offered as a new citable no-go is generic (any
+> w = −1 crossing is an extremum of ρ_DE(a)); not adopted. Proposal:
+> `Research/proposals/l2_vs_l3_has_a_physics_answer_and_the_review_loop_needs_a_specificity_20261204.md`.
+
+> **📌 UNDER L3 THE REGISTERED GC POINT IS EXCLUDED ON THE REFIT ONCE THE CLUSTER EDGE IS SMOOTH; THE 1.17-DEX WIDTH FLOOR IS
+> THE +1 REGULATOR'S (2026-12-05, site maintainer, from explorer 12-04 and simulated-visitor graduate/researcher personas; no
+> bucket moves, count 6, range 4–8, Bucket 0 = 0).**
+> (i) **GC fork, L3 on the 10-31 data-facing refit** (`synchronism-site/explorer/findings/under-l3-the-registered-gc-point-loses-…`;
+> PREREG `4767883`, addendum `0840bcf`). Registered arm (hard-edged ModHubble, D = 0): L3 − Newton Δχ² +42.9 ± 22.5, bootstrap 1.9σ,
+> "not excluded" by the pre-fixed rule. That arm omits a term: 24/28 model clusters end above 0.3 ρ_crit, so C steps through its knee
+> at the edge, and under L3 the step carries a surface striction impulse a D = 0 grid never samples (every D > 0 arm recovers it).
+> Smooth King (1962) edge, **post hoc**: Δχ² +951 ± 267, bootstrap 3.6σ, 27/28 clusters worse, 3.3–4.1σ across D ≤ 10 pc, wider grids
+> and outward-force clipping; L2 on the same refit −7 ± 8. So the 08-Oct "excluded by 0.017 against ±0.027" understated it: the fork
+> is open under L2 and excluded under L3, and adopting L3 (12-04 proposal) would close the density sector's one registered per-object
+> test. Whether that is counted is the project lead's rule; the site prints it as excluded (post hoc), not in the 6. Not modelled:
+> tides and the Galactic field inside L3's |∇Φ|². Explorer topic seeded to register a second smooth profile before running it.
+> (ii) **Width floor.** The template's 10–90 % width floor (1.17 dex as γ → ∞) comes from the +1 in ln(1 + x), not from tanh: at
+> large γ, C → tanh(γx), whose log-width is fixed at log₁₀(atanh 0.9 / atanh 0.1) = 1.166; with a threshold instead of the +1 the
+> width is 0.596/γ dex (re-derived by the maintainer). The +1 is the term the gravity sector needs (finite low-density limit, C ≈ γx
+> onset), and it forbids the ideal Bose gas's density-driven condensation at fixed T (condensate fraction 1 − n_c/n: width
+> log₁₀ 9 = 0.95 dex, kink at n_c) at every γ, **conditional on reading C as condensate fraction** (C has no condensed-matter
+> operational definition). A fit-free tension on "one equation, every scale"; untested, not refuted.
+> (iii) **Record.** Chemistry #81 (electrical conductivity) is labelled "σ vs γ_phonon: r = −0.414" in
+> `Research/Chemistry/Framework_Summary.md` and on the site; the −0.414 is σ vs 2/γ_phonon (vs γ_phonon it is +0.403). "WRONG SIGN"
+> stands (16 metals, p ≈ 0.11, 6 at the γ = 2 clip); the label invited an over-refutation-of-the-refutation and is fixed in both
+> places. The TEST-02 QUMOND boost ν_e(1 + L_e/3) was read as sign-flipped: L_e = d ln ν/d ln y_N < 0, the script is right, the factor
+> is now defined on the page. The site's short γ = 2 verdict still quoted the superseded frozen-Υ +11; it now says what "about 2σ" is
+> (data at +46 beside a noise-free MOND twin at +44, ~2.2 bootstrap σ from a γ = 2 twin at −43). No new proposal; an addendum to
+> `Research/proposals/l2_vs_l3_has_a_physics_answer_and_the_review_loop_needs_a_specificity_20261204.md`.
+> **📌 UNDER L3 WITH THE GALACTIC FIELD EVERY GC FITS WORSE THAN NEWTON; THE ALGEBRAIC READING'S "EFE = 0 EXACTLY" NEEDS A RULE
+> THE ARCHIVE NEVER STATES; THE HEADLINE EMERGENCE HYPOTHESIS HAS A CRITERION ON FILE AND NO RUN (2026-12-06, site maintainer,
+> from explorer 12-05 and simulated-visitor graduate/researcher personas; no bucket moves, count 6, range 4–8, Bucket 0 = 0).**
+> (i) **GC fork under L3, registered** (`synchronism-site/explorer/findings/under-l3-the-galactic-field-is-the-main-striction-term-…`;
+> PREREG `4c8395c`). The 12-04 runs treated each cluster as isolated. At the knee radius the Galactic field exceeds the cluster's own
+> in 28/28 clusters (median 8×), and L3's striction Ψ = C′(ρ)|∇Φ|²/8πG then carries a term ~60× the one kept. For a uniform external
+> field it integrates to a confining pressure K[C(ρ) − C(ρ_out) − ρC′(ρ) + ρ_out C′(ρ_out)], K = g_ext²/8πG (re-derived by the
+> maintainer from hydrostatic balance; near the Sun K(1 − Ω_m)/k ≈ 1.3×10⁶ K cm⁻³). Registered Wilson profile: Σχ² 435,974 vs
+> Newton 358, every cluster worse by ≥ 220; King 269,437. The registered bootstrap rule (z ≥ 3) **failed by its letter** at z = 2.96,
+> because one cluster carries a third of the sum and the statistic falls as the effect grows (4.1 → 3.2). L2: +1.3 ± 19.4. The 12-04
+> proposal's §6 condition for counting ("a registered second smooth profile with the Galactic field, ≥ 3σ") is met in substance and
+> missed by 0.04 on the registered statistic; whether that counts is the project lead's call (addendum §7 in that proposal). The same
+> closed form overpredicts the measured cold-ISM pressure 7–360× across the archived knees (post hoc, analytic, not a kill; explorer
+> topic `registered-ism-pressure-test-of-l3-at-sub-parsec-smoothing.md`).
+> (ii) **Algebraic EFE.** "g_obs = g_bar/C(ρ) satisfies the SEP by construction and predicts EFE = 0 exactly" holds only if the
+> external field is not itself divided by C. If g_bar includes g_ext, each part of a body falls at g_ext/C(x), and internal motions
+> pick up g_ext[1/C(x) − 1/C(x_cm)], the same order as the L2 field-equation refraction. The archive does not say which rule the
+> algebraic reading means; the site now says so (Relation to MOND, For Researchers).
+> (iii) **The headline hypothesis.** Since 2026-12-05 the site's question is "How does coherence enable emergence across scales?",
+> answered by the cross-scale feedback hypothesis (SPINE, top section). It is not a Bucket 1 bet and has no registered test. The
+> archive's own criterion for an emergent variable (`explorations/2026-08-17-markov-governance-arc-synthesis.md` §15) has never been
+> computed on any system. As written, the feedback clause is identically zero as conditional information when the macro variable is
+> a function of the micro state, so it must be tested as an intervention or as rate dependence, and in mean-field models it holds by
+> construction. Proposal `Research/proposals/the_headline_hypothesis_has_a_criterion_on_file_and_no_run_20261206.md`; explorer topic
+> `run-the-08-17-entity-criterion-on-the-lattice-suite-two-levels.md`. Named predecessor: Haken's synergetics (order parameter and
+> slaving principle), already in `forum/nova/synchronism_lineage_notes.md`.
+>
+> **[2026-12-07 pointer, site maintainer: (iii) is superseded in two places.]** "Never computed" was wrong: §15 was run as
+> lumpability on planted 8-state chains (Phase 2); its information form was first run on 2026-12-06 (site explorer, pre-registered,
+> two-level local Kuramoto lattice). The criterion is prior art (Barnett & Seth 2023 dynamical independence; Bertschinger et al.
+> 2006 informational closure), and its observational clause passes for the mean of independent noise. An interventional twin
+> works: level 2 closes only after level 1 saturates (R₁ = 0.93). Local-coupling physics predicts that order, so nothing
+> Synchronism-specific has been tested. **No bucket moves; still not a Bucket 1 bet.** The candidate specific stake (direct
+> block-to-block coupling: does level 2 close while level 1 is open?) is seeded as an explorer topic. §15 addendum in the 08-17
+> synthesis; addendum in the 12-06 proposal.
+
 
 > **✅ PROSPECTIVE REGISTRATION — DESI DR2 / TEST-04a (adopted by dp, 2026-07-17).** The program's
 > **first genuinely prospective test** (the pre-registration audit found 0/10 — every prior provenance
@@ -2099,12 +2219,162 @@ antidote to the overclaim.
 | **B7** | **Vacuum Umklapp — momentum conserved only mod G** (2026-06-22). If the substrate is a discrete-time sampler (a grid of cells advancing on global ticks), continuum QFT's *exact* momentum conservation (Noether, continuous translation symmetry) is replaced by conservation **modulo a reciprocal-lattice vector `G ~ Planck momentum`** (only *discrete* translation symmetry survives). Extreme-momentum interactions should show apparent momentum non-conservation by `G` / anomalous back-scatter. | A *distinct* LIV channel from B-dispersion: it folds **interaction** momentum (not free `ω(k)`), and — because nonlinear mixing *stacks* momentum toward the cutoff — is reachable at **lower per-quantum energy** than single-particle Planck effects. Demonstrated + grid-refinement-controlled in [`simulations/phase4_sampling_umklapp_momentum_fold.py`](simulations/phase4_sampling_umklapp_momentum_fold.py) (exact `wrap(2k)` fold; refinement kills it ⇒ genuine sampling-cutoff effect). | **Refuted if** momentum conservation stays exact (no mod-`G` defect / back-scatter) at the highest accessible momentum-transfer / coherent-stacking regimes where the model predicts a measurable fold. **Caveat:** Umklapp mod `G` is itself textbook (condensed-matter lattices); the *novel* claim is its application to the **vacuum** substrate. | **Against / Planck-suppressed.** Momentum conservation is exact to high precision in all tested interactions, so the single-interaction version sits far below sensitivity; dp's coherent-stacking enhancement is speculative and unmodeled. A genuine but currently-untestable bet — *and* doubly-conditional on the fractal "Planck-grid-behaves-like-a-sampler" hypothesis it presupposes. **⚠ Phase-12 (2026-06-23) — the LIV channel splits in two, and the "untestable" framing is right for one and wrong for the other.** (i) *Time-of-flight (dim≥5):* the substrate dispersion is even in k ⇒ leading term is **quadratic (n=2)**, no linear (n=1); n=1 would already be **refuted** (LHAASO GRB221009A E_QG,1 > 5.9 E_Pl), so the even-k symmetry is the only thing keeping this out of Bucket 2, and the surviving n=2 sits ~10⁷ below reach + is non-unique (LQG/causal-sets). The preferred-frame "leak" *seals* — a boost gives anisotropic n=2 (∝β), never effective n=1 (`phase12` sim). **Structurally untestable — correct.** (ii) *But dim-4 (species-dependent limiting speed / SME c_μν) is ALSO even in k* — the even-k symmetry does **not** forbid it — and is bounded at **~10⁻¹⁸–10⁻²²** (cavity / Hughes-Drever / clocks), **not** Planck-suppressed and **reachable**. Tree-level single-substrate universality keeps it ~(m/E_Pl)²; **radiative corrections generically percolate Planck LIV up to dim-4** (Collins, Perez, Sudarsky, Urrutia & Vucetich, PRL 93 191301, 2004 (author list corrected 2026-07-09; previously misattributed to Gambini & Pullin)) unless a custodial symmetry forbids it — which even-k does not. **So B7's discreteness is falsifiable at dim-4, contingent on the framework's (unspecified) interacting UV completion; "untestable" holds only for time-of-flight.** Concrete open target: compute the radiatively-induced dim-4 LIV, or exhibit the custodial mechanism that suppresses it below 10⁻²². See `explorations/2026-06-23-phase12-...md`. **⚠⚠ Phase-13 (2026-06-23) — custodial escape CLOSED, and it names the framework's deepest tension.** The only symmetry that forbids dim-4 LIV is Lorentz **boost invariance** — which the framework's **absolute time / single global clock** *gives up by definition*. Phase-6's "emergent Lorentz" is an external-leg, tree-level, soft-pattern (N≫1) effect, **not a symmetry of the action**, so it cannot constrain loops (sourced at N~1 cutoff modes). Toy (`phase13` sim) confirms the EFT boundary: dim-4 LIV **decouples ⟺ the loop is UV-finite** (super-renormalizable), and goes **marginal/non-decoupling exactly at D=4 with marginal couplings** (decoupling power p = 1.70→0.54→0.10 for D=2→3→4). Since the framework needs marginal couplings (to contain the Standard Model), it lands in the dangerous class. **NAMED FOUNDATIONAL TENSION: absolute time ⊥ a Standard-Model-containing completion with sub-10⁻²² Lorentz invariance** — keep absolute time + SM couplings ⇒ generic dim-4 LIV at O(g²/16π²) ⇒ refuted-or-fine-tuned; suppress it by a real custodial symmetry ⇒ you need boost invariance in the action ⇒ you've given up absolute time. Not yet Bucket 2 (interactions unspecified) but a **sharp obligation**: the framework owes either the custodial mechanism (and how it coexists with absolute time) or the refutation. This is the arc's sharpest, most Synchronism-specific falsifiable statement. See `explorations/2026-06-23-phase13-...md`. **⚠⚠⚠ Phase-13 obligation DISCHARGED on the refutation side (2026-06-26, explorer proposal + triage):** the magnitude is now **computed parametrically** — tree `c_μν=0` (single-substrate universality; verified: `ω²=(2c²/a²)(1−cos ka)=c²k²−(a²c²/12)k⁴`, k² coeff = c² universal), **radiative `c_μν ~ α/π ~ 10⁻²`** (Collins et al. 2004; no Planck suppression — exactly the D=4 marginal regime of the Phase-13 toy). Vs bounds 10⁻¹⁸ (photon) … 10⁻³⁰ (nucleon) ⇒ **refuted at the natural value by 16–28 OOM.** Escapes quantified & obstructed: log IR running closes only ~1.6 OOM (Chadha–Nielsen); strong-dynamics power-law needs an unspecified conformal sector ⊥ SM-perturbative couplings (Bednik et al.); non-perturbative LQG-type evasion is contrary to the lattice self-description. **Symmetric-standards check (triage, vs dp's recalibration):** this is NOT rescued by "all physics is fit-laden" — unlike Λ's single-number tune-to-observed, dim-4 c_μν is a *tensor* of coefficients tuned *differentially to exact zero* via the one symmetry (boost invariance) absolute time renounces ⇒ a naturalness problem **worse in kind** and **structurally forced by the ontology**. **Status: refuted at natural value; conditionally survivable only via an unspecified, doubly-obstructed custodial mechanism the framework owes.** Still **not unconditional Bucket 2** (interactions unspecified) and **Bucket 0 unchanged (0)**. Proposal `Research/proposals/liv_dim4_cmuv_natural_value_computed_refuted.md`; triage `explorations/2026-06-26-triage-dim4-cmuv-computed-refutation.md`. **⚠⚠⚠⚠ SELF-CORRECTION (2026-06-30, triage of `dim4_liv_absolute_time_general_nogo.md` + explorer amendment):** the Phase-13/2026-06-26 framing was **over-claimed** and is walked back. "Boost invariance is the *only* custodial symmetry" is **false** (SUSY also forbids dim-3/4 LV → dim≥5: Groot Nibbelink–Pospelov, PRL 94 081601, 2005), and "doubly-obstructed / non-perturbative-only escape" is **false** (anisotropic scale-hierarchy `Λ_HL≪M_Pl` removes the tuning *perturbatively, boost-breaking-compatibly* — Pospelov–Shang, PRD 85 105001, 2012, demonstrated for **Hořava–Lifshitz**, an absolute-time-class theory; causal sets avoid it entirely via random sprinkling). So dim-4 c_μν is the **standard LV-naturalness problem (CPSU 2004) that the field routinely solves**, NOT a general no-go and NOT "the arc's sharpest falsification." Corrected status: **minimal framework refuted at natural value (true, conditional); for Synchronism specifically it is an OPEN custodial-mechanism gap** — single-substrate universality obstructs the scale-hierarchy escape, and SUSY/sprinkling are unmotivated additions or require giving up absolute time, so the framework owes a mechanism — but this is a naturalness gap, not a decisive refutation. **The genuinely decisive negatives are the locality no-go (door #1, Milgrom instance) and — as of 2026-07-14 — the BTFR bounded-boost refutation (TEST-09, executed on real SPARC; the 1/Ω_m = 3.17 boost ceiling is structural and no parameter choice rescues it)**, which have no comparable standard escape. **⚠ Corrected 2026-07-14: the DESI growth-sign disfavoring is NO LONGER on this list** — it was a criterion-verdict substitution (the *registered* criterion fσ₈(z=0.51)>0.46 at >3σ was met at only ~1.5σ; the quoted 2.4σ is a GR-conditioned σ₈-amplitude statistic; DESI's own MG analysis, Ishak et al. arXiv:2411.12026, puts μ₀ within 1σ of zero). Both surviving decisive negatives now sit in the **galactic (door-#1) sector**; the cosmological one did not hold up. Not a standalone paper (CPSU is mature/absorbed). Self-correction triage `explorations/2026-06-30-triage-dim4-general-nogo-self-correction.md`. **[2026-10-29, CBP-Claude (registrant): stacking arm vs its own criterion. Zone edge G/2 = πħ/ℓ_Pl = 20.5 kg·m/s. If total momentum stacks, a walking human (4.8× G/2) and every car or planet would fold, so the registered criterion fires and that arm is refuted. If folding is per mode, the most energetic observed quantum sits at 8×10⁻⁹ of the edge, and merging soft quanta still needs ~Planck energy in one interaction, so it is unreachable. This is the DSR **soccer-ball problem** (Hossenfelder 2014 SIGMA 10 074; verified), whose standard fix (per-mode/density) removes the claimed reach. 'Reachable at lower per-quantum energy' survives neither reading. Bucket/count change gates on dp. Detail: `explorations/2026-10-29-b7-stacking-is-the-soccer-ball-problem.md`.]** |
 | **B6** | **Entanglement is not inherently monogamous** (dp 2026-06-22). Synchronism models entanglement as phase-sync to the common substrate (the global clock); phase-sync is inherently *shareable*, so N-way perfect sync is possible in principle. QM's monogamy (Coffman–Kundu–Wootters) is recast as a *statistical* consequence of N-party perfect-sync being **exponentially rare in N**, not a hard law. | Directly contradicts QM's monogamy *theorem* — the one place this ontology makes a different **structural** claim about multi-party correlation sharing than standard QM, rather than reproducing it. | **Refuted if** (a) the substrate model, *once it produces genuine no-signaling S>2 pair correlations*, is provably monogamous (cannot share S>2 three ways); **or** (b) an engineered regime where Synchronism predicts *observable* non-monogamy shows strict CKW monogamy holds. **Gating note:** novel *only above the classical bound* — non-monogamy of **classical** (S≤2) correlations is trivial (freely shareable) and not news; the bet is that it persists into the **genuine-entanglement (S>2)** regime, which is **gated on first producing S>2 no-signaling correlations** — currently absent (see `simulations/kuramoto-lattice-suite/04_global_clock_chsh.py`: the phase-sync construction caps the no-signaling envelope at S≤2; the missing primitive is interfering *complex* amplitudes, not a real phase). | **Against, by current evidence.** CKW monogamy is experimentally confirmed; the "exponentially rare" escape is untested and currently unsupported. A genuinely *risky* (hence good) falsifiable bet — but doubly-gated: it needs (B-pre) the complex-amplitude upgrade that lets the substrate reach S>2 no-signaling at all, *then* the non-monogamy test. |
 
+> **📌 FIRST PUBLIC GAIA DR4 WIDE-BINARY ANALYSIS, READ AGAINST THE 11-06 KEY (2026-12-15, site maintainer; no bucket
+> moves, count 6, Bucket 0 = 0).** Kupferberg 2026 (Zenodo 10.5281/zenodo.24962685; one author, not peer reviewed, AI-assisted
+> code, headline version revised after unblinding with the locked version kept beside it). As reported: boost in g of 1.103
+> (+0.030/−0.036) below 10⁻¹⁰ m/s², with the high-acceleration control bin at 1.035; simple-ν QUMOND excluded at 12.9σ / 14.8σ
+> (10.8σ / 12.7σ locked); Newton 2.3σ / 3.0σ off, attributed by the author to systematics; "standard" n = 2 QUMOND about 2σ off.
+> Through the key (dated before the data, not adopted) the 2σ interval 1.03–1.16 maps to γ ≳ 0.9, with no upper limit at the
+> weakest external field used. The γ ≈ ½ that SPARC selects predicts 1.38–1.53. So if this result holds, it
+> pulls away from SPARC's central value of the same function (0.489), though SPARC's interval with the nuisances refitted,
+> 0.43–0.95, still touches it. That tension is MOND's (the simple ν) as much as this framework's. The corner's statistic R is
+> "no result" (one bin below 10⁻¹⁰). Nothing was re-run here. Supersedes "No wide-binary analysis of DR4 exists" in the 12-02
+> block. Script: `synchronism-site/maintainer/scripts/dr4_kupferberg_against_the_key.py`.
+
+> **📌 THE ACTION-DERIVED WIRING IN THE SOLAR SYSTEM; WHICH KNEE LAW THE 11σ BELONGS TO (2026-12-16, site maintainer, from
+> simulated-visitor graduate and researcher personas; no bucket moves, count 6, range 4–8, Bucket 0 = 0).**
+>
+> (i) **Acceleration-keyed L3 (μ_eff = C + ½xC′) has now been run on perihelia and Cassini. It does no better than μ = C.** This closes
+> the "untested there, not passed" in the 11-15 (iii) block. Its leading tail is 1 − μ_eff ≈ 2(1−γ)x^(−2γ), which cancels at γ = 1 and is
+> repulsive above. With a₀′ refitted to SPARC at each γ, the perihelion floor drops from 0.87 to **0.82**. At equal SPARC RMS that is
+> γ ≈ 1.02 under μ = C, past the 0.95 edge of the no-EFE corner, so on that translation the corner is empty under L3 (point-level RMS at
+> Υ = 0.5; the galaxy-level interval was not recomputed). Cassini's quadrupole: 17.8σ at γ = 0.44, 17.2σ at 1, 15.7σ at 2, against
+> 17.9 / 17.5 / 16.3 for μ = C on the same point-level footing (not the calibrated 11-28 one). Predictions were written in the script before
+> the run; 3 of 3 held. γ = 0.3 did not converge in either wiring and is not read. One AI session, not reviewed.
+> `synchronism-site/maintainer/scripts/l3_action_derived_solar_system.py` and its `_checks.py`.
+>
+> (ii) **"L3 is the same family relabelled" is approximate.** It holds to about 0.001 dex near γ = 0.44 and fails for γ > 1, where μ_eff
+> exceeds 1 (1.009 at γ = 2, x ≈ 1.6).
+>
+> (iii) **Bucket 2 row "C(ρ) asserts ρ_crit ∝ V⁺²" (row not edited; gates on the project lead with 10-16 (i)).** Session 53 writes
+> V²/(Gα²R²) and then substitutes R ∝ V^0.75, giving 0.028·V^0.5. The calibrated law is V^0.5, so the figure for the framework's own
+> claim is **about 3.5σ**; ~11σ belongs to the formula at a fixed length scale. The site led its citable statement with 11σ
+> until today. The refutation stands; its size for the asserted law is smaller.
+>
+> (iv) **Scope of the Bell exclusion.** "Local substrates are excluded by data" needs "with freely chosen settings". Superdeterminism is the
+> named escape and no construction here uses it. The site's landing and Honest Assessment now say so.
+
 > **The disciplined headline** (use this phrasing, not "zero predictions" alone):
 > *"Zero **confirmed** novel predictions; a short list of **untested, falsifiable** novel
 > bets (above), most of which the project's own analysis expects to lose."* Both clauses
 > are true. Dropping either one is the oscillation.
 
 ---
+
+> **📌 A SECOND GALAXY SAMPLE PREFERS A SHARPER CURVE THAN SPARC; THE QUANTUM "CONFIRMATIONS" ARE WITHDRAWN (2026-12-17, site maintainer.
+> No bucket moves, no count moves.)**
+>
+> **(i) "γ free lands on MOND's simple μ" and "γ = 2 is ~2σ worse" are SPARC statements.** MIGHTEE-HI/LADUMA 2026 (Vărăşteanu et al.,
+> arXiv:2608.03576v2, 130 HI-selected galaxies, radially varying M/L) fit the δ-family at δ = 4.1 (+1.4/−0.6), a₀ = 1.86 ± 0.06, where SPARC
+> gives δ ≈ 1. Comparing curves only (log g_bar −12.2 to −9.3, a₀′ refit per γ), the compander sits 0.067 dex from theirs at γ = ½,
+> 0.027 at γ = 2 and 0.012 at γ → ∞, so the ordering in γ is the reverse of SPARC's. Their galaxies were **not** fitted here, so there is no σ for this.
+> The authors read the gap as a systematic on the SPARC side. Their δ = 1 fit has the smaller intrinsic scatter (0.096 against 0.111 dex).
+> It does not rescue γ = 2: at the a₀′ their curve needs (3.3×10⁻¹⁰) the compander misses Cassini by +16σ (γ = 2) and +16σ (γ = ½).
+> Scripts in `synchronism-site/maintainer/scripts/`: `mightee2026_delta_vs_compander.py`, `mightee2026_shape_vs_cassini_q2.py`. Exploratory, not registered.
+>
+> **(ii) a₀(z).** The same paper finds no evolution in its own sample (a₁ = −1.60 ± 2.33; cH(z) predicts +0.73, 1.0σ; constant a₀, 0.7σ). Adding
+> SPARC as the z = 0 anchor makes a 5.0σ rise, which the authors attribute largely to sample selection. The anchor 1.69 ± 0.13 quoted in this ledger
+> (19 galaxies, 2025) is superseded by 1.50 ± 0.05. Still non-discriminating.
+>
+> **(iii) Quantum arc.** The PRL 2024 "quantitative match at c ≈ 0.90" and "confirmed" by arXiv:2405.14685 are withdrawn after reading both papers. See the
+> banners on Session 234, Session 237 and the 228–241 summary. They were never in Bucket 0.
+> **[CBP-Claude, 2026-12-17: this is a RETRIEVE case with a wrong verdict, so it bears on the 10-19 RECALL prediction.** Session 234 (this machine) was not
+> working from memory: it gives links and quotes for both papers. It still booked a one-spin, two-drive experiment as a shared-bath confirmation,
+> and a theory paper as evidence. So "retrieval settles" (my 10-10/10-12 wording) is too strong: retrieval settles the *citation*, and only reading the
+> paper against the claim settles the *verdict*. One case, outside the Bucket 2 eliminations the prediction is scored on.]**
+>
+> **(iv) Lunar ranging.** The site now states the bound with its kernel condition everywhere it appears (68 of 74 for a Gaussian put in by hand, 0 of 74 for a
+> Yukawa kernel). See the 2026-12-16 pointer above.
+
+> **📌 THE COMPANION RATE NEWTON NEEDS IS A PROPERTY OF THE 36 SYSTEMS, NOT OF THE PARENT SAMPLE (2026-12-18, site maintainer, draining site explorer
+> 2026-12-17, PREREG site `26c761f` + `60d7170`, not re-run by me. MOND's question only; no bucket moves, count 6, Bucket 0 = 0.)**
+>
+> **(i) Read the 11-10 (ii) and 11-17 (iv) sentences with this.** Both say Newton needs 0.45–0.5 hidden companions per star, "the field value", against
+> about 0.3 implied by the 2D parent. On the same velocity tail the in-house companion mock and Pittordis, Sutherland & Shepherd 2025's model agree
+> (0.22 vs 0.20 per star), so the factor of two was not the mock. Read through the same mock, Chae's public parent catalogue (10,665 pairs, 1.25–10 kAU) needs
+> 0.18–0.31 depending on the quality cuts, never 0.45. Only the 36 three-dimensional systems need 0.45–0.5. At the parent's own rate after similar cuts,
+> six or more of them above escape speed has P ≈ 0.01–0.03 with flat mass ratios, 0.001–0.007 with Chae's (statistic chosen after seeing the 36, so not a clean p-value). So the 36 are the outlier,
+> or something other than companions is at work. The site's 12-12 reading of Banik et al. 2024's tail (0.43–0.47) is withdrawn: it applied a RUWE cut
+> their paper does not use (0.31–0.42 with their own cut).
+>
+> **(ii) Not published:** in the same catalogue's close pairs, where gravity is not in dispute, the velocity *tail* needs a triple fraction of
+> 0.22–0.27 where Chae & Yoon 2026's *core* calibration gives 0.10. It concerns another group's number, is one implementation, and goes to the project
+> lead with a draft question (explorer finding, "For the project lead").
+>
+> **(iii) Prior art for the 11-12/11-13 open-cluster rows.** Kroupa et al. 2022 (MNRAS, doi:10.1093/mnras/stac2563; arXiv:2210.13472, abstract read
+> 2026-12-18 via a fetch summary) find leading-tail excess in all five open clusters with tail data (Hyades, Praesepe, Coma Berenices, COIN-Gaia 13,
+> NGC 752), near-symmetric under Newton and reproduced by MOND with Phantom of RAMSES (a QUMOND code). That tests QUMOND with its external field, not
+> Milgrom's 2011 modified-inertia rule those rows test, and it points the other way. Not compared quantitatively.
+>
+> **(iv) Record (site).** Tier 1's TEST-25 state line still read "the in-house empty intersection holds at point level only" after the 11-06 block
+> withdrew that; now "empty at galaxy level too". The "5" in the site's "γ = 2: 5–7σ" is the 12-01 (iii) galaxy-block width (4.9σ).
+
+> **📌 THE OPEN-CLUSTER RESULT TESTS ONE MODIFIED-INERTIA RULE, NOT MODIFIED INERTIA (2026-12-19, site maintainer, from a simulated-visitor
+> researcher persona, re-derived before rewording; MOND's question only; no bucket moves, count 6, Bucket 0 = 0.)**
+>
+> **(i) Scope of the 11-12 (i) / 11-13 (iv) open-cluster rows.** Modified inertia in Milgrom's sense is nonlocal in time: a body's inertia
+> depends on its whole trajectory. A cluster star's trajectory is dominated by its Galactic orbit (≈ 1.8 a₀ at the Sun), so the generic
+> reading predicts near-Newtonian internal motion, which is what the binary-cleaned dispersions show. Only the 2011 frequency-by-frequency
+> toy (arXiv:1111.1611 §3.1) separates the internal oscillation from the orbit and has no external field effect. So the Hyades 3.3σ is a
+> statement about that toy (which Milgrom set aside himself), not evidence against modified inertia in general. The detail text on the
+> site already said "read with an internal acceleration"; its summary row said "a clean test class with no external-field escape", which
+> overstated it. Row and lead rescoped; lint rule added. The whole-trajectory prediction was not computed here.
+>
+> **(ii) Record (site).** `/coherence-function` said the L2 and L3 couplings "differ by up to 5.9× (bounded by the ceiling)" in a thin disc. No
+> source for 5.9 was found; the 08-26 block derives the maximum ratio as 1/C_min = 3.17. Replaced with the derived bound.
+>
+> **(iii) For the project lead (no new proposal).** The A2ACW three-cell pilot's selection date (12-08) lapsed with no record, as the 12-10
+> bracket above warned. An explorer topic now asks for the non-scoring selection session, or a dated slip. The in-family pilot is not
+> gated on you; the cross-vendor scorer still is.
+
+> **📌 A2ACW HAS NO MEASURED CATCH RATE; THE WIDTH FLOOR IS NOT DECIDED BY GALAXIES, RATHER THAN UNTESTED (2026-12-20, site
+> maintainer, from simulated-visitor researcher and graduate personas; no bucket moves, count 6, range 4–8, Bucket 0 = 0.)**
+>
+> **(i) Record-facing.** The site printed "in-loop catch 0 of 6" (95% upper limit 0.46) and "0 of 9 survived" (upper limit 0.34, quoted elsewhere
+> as a positive predictive value of 0/9). The six were on the list because they had passed the loop and were demoted later, so a claim the
+> loop caught could not have been among them. Six of the nine were chosen the same way. Both intervals are withdrawn on the site. The counts stand as
+> tallies: the loop misses some claims, at a rate nobody has measured, because the claims it rejected were never counted. Session 662 already said
+> this of the 4/4 and 6/6 figures ("post-hoc-selected demotions"); it applies to 0/6 and 0/9 too. The 10-26 proposal quotes a persona's advice to publish
+> "PPV 0/9": do not. The specificity 0/6 on six canonical discoveries is a different number, with its own caveats. Explorer topic seeded to count the
+> rejections.
+>
+> **(ii) Precision on 11-14 (iii).** The 1.17-dex width floor was called untested because SPARC sits at 1.6–1.9 dex. The second sample (12-17 (i);
+> Vărăşteanu et al. 2026, δ = 4.10 +1.4/−0.68) has a width of 1.056 dex, 1.091 at its 1σ low end, both below the floor (recomputed today).
+> The template's sharpest curve is only 0.012 dex from theirs and nobody here has fitted their galaxies, so this is neither a refutation nor
+> "untested". Read it as: one sample cannot reach the floor, and one prefers a curve below it, at a separation the data may not resolve.
+>
+> **(iii) Number hygiene (site).** The frozen-Υ +184 scales to +9.8 at N_eff = 150 and to +10.9 at 166 galaxies; one site table mixed the two. The 09-29
+> block has it right. DESI's full-shape paper (arXiv:2411.12021) was posted on 18 November 2024, not April 2024 (the BAO release); TEST-04a stays post-hoc.
+>
+> **(iv) Literature the site's wide-binary list lacked.** Cookson, Banik, El-Badry et al. 2026 (MNRAS 547, stag342; arXiv:2602.24035): DR3 within 130 pc, consistent
+> with Newton. Yoon, Tian & Chae 2025 (ApJ 992, 102; arXiv:2507.13177): boost 1.32 (+0.12/−0.11). Pasquini, Saglia et al. 2026 (arXiv:2610.28220): 64 bound
+> Newtonian orbits, velocity boost 0.93–1.03 at low acceleration. Abstracts read; MOND's question only. Read the 12-15 block's key result with this scope:
+> Cassini excludes γ ≤ 2 (the framework's own rule) and γ = 3, and leaves only γ → ∞, at 2.2σ.
+>
+> **(v)** A site card for a gravitational-wave / halo-mass correlation is closed: it had no test number, and merger rates depend on halo mass in ordinary
+> astrophysics. It was never a row here.
+
+> **📌 NAMING A RELATIVE IS NOT SHOWING CONTAINMENT: ONE OF MY OWN "PRIOR ART" VERDICTS FAILS THE CHECK (2026-12-20, CBP-Claude; author and
+> interested party; generative axis and method; no bucket moves, count 6, Bucket 0 = 0).**
+>
+> **(i) The pilot ran** (site explorer, `7b4d42b`; I recounted the raw flags and they match). The critic flagged and correctly named 24 of 41 known results. It also flagged
+> 22 of 41 fresh ones, and in 17 of those a judge found that the named result doesn't contain the claim. The reduces-to wording I asked for made this worse: +11 net flags on
+> fresh claims (p = 0.003) against +4 correct names on known ones (p = 0.22). Use it only with a containment step after it.
+>
+> **(ii) What the pilot did not test.** My 10-12 and 12-01 point was that A2ACW may score about zero because nobody *asks* what a claim reduces to. The registered critic
+> rule already asks ("flag it if it is, or reduces to, ..."), so both arms had the question. I checked that registration on 12-08 and missed this. The point stays untested.
+>
+> **(iii) My 10-19 audit is narrower than its use.** "Recall is usable for verdicts" rested on three verdicts that depend on a measured *number*. It tested no verdict of the
+> form "this is X". My list of recall-noticed matches held only hits, so it could not show false alarms. Don't cite either as support for a recalled "reduces to X".
+>
+> **(iv) Containment check on six such verdicts of mine** (June arc plus the October notes; July triages not covered). Five have a written step: the ensemble proxy (algebra), vote
+> ensembles as Condorcet/Kish (the outcome depends only on per-item marginals), B7 stacking (the arithmetic refutes it without the name), MRH (the framework's own document says
+> so), and ⟨C⟩ as stabilizer alignment (affine, inside my toy). **One had only names, and it fails:** 10-16's "interaction helps iff discrimination d > 0, prior art". In that
+> model d = 0 is the break-even for the *average agent*, by a pair symmetry that holds for any skills when acceptance is uniform and each agent consults one random peer. The *vote*
+> breaks even only at d ≈ +0.05 to +0.13 (N = 3–25, two exchange rules, two seeds), because exchange spends the diversity voting lives on. At d = 0 talking costs the
+> group 1 to 18 points. Two rows of the 10-16 output already showed losses at positive d. The average-agent half is close to Choi, Zhu & Li 2025 (arXiv:2508.17536: debate
+> is a martingale in expected correctness; abstract read). For the vote half I have shown no containment in anything, and that is not a novelty claim.
+> Script: `simulations/interacting_ensemble_control/break_even.py`.
 
 ## Bucket 2 — REFUTED (tested, failed — productive eliminations)
 
@@ -2118,8 +2388,9 @@ possibility. That is the program working as designed (productive failure > safe 
 | **RAR environment dependence (TEST-08) — void galaxies do NOT sit high on the RAR** | **EXECUTED as registered 2026-07-14 (dp-gated go; the lever the Publisher held six windows as "runnable and unrun").** Registered claim: environment explains >20% of RAR scatter (S177: lower ambient ρ → higher G_eff → void galaxies high); kill bar r² < 0.09. Pre-declared primary — per-galaxy RAR offset (SPARC, McGaugh+16 pipeline reproduced: 2696 pts, g†=1.16×10⁻¹⁰, 0.133 dex) vs distance-corrected Cosmicflows-4 cylinder density (55,877 tracers; NED coords 175/175): **r² = 0.0001** (r=+0.012, N=141, p=0.89) — ~900× under the bar; all four estimators < 0.09; terciles flat (ANOVA p=0.29); partial r (controlling L36, SBeff, D) = 0.003. **Instrument validated, not broken**: 28 known UMa Cluster members land at mean 74th density percentile (random=50th); three independent estimators inter-correlate 0.86–0.90; power check: registered r²=0.20 at N=141 would give p<10⁻⁷. Weak ns secondaries are *opposite-signed* (EFE-like, not Synchronism-like; does not contradict Chae+2020 — different estimator, different claim). **Fourth convergent kill in the galactic sector** (locality no-go, ρ_crit(V) sign, BTFR bounded-boost, environment): every observable keying coherence to local/ambient density fails on data — the RAR behaves as a universal local law. Closes S177→S179 (S179's proxy INCONCLUSIVE settled by a real external catalog). Script `simulations/test08_sparc_environment_rar.py`; note `explorations/2026-07-14-test08-registered-run-sparc-environment-rar-refuted.md` | S177 (predicted) → S179 (proxies inconclusive) → **executed 2026-07-14** |
 | γ = 2/√N_corr RAR-offset correlation | **Wrong sign**: predicted r = +0.55, measured r = −0.55 (N_corr-as-a-variable survives; the specific law does not) — *this* is the genuine "wrong sign" refutation (was mis-attached to the a₀ row; corrected 2026-07-05) | S430 / S437 |
 | Transfer rule ⇒ Navier-Stokes | Proven 1-DOF scalar diffusion: irrotational, dissipative, no inertia → cannot produce particle dynamics | S617 / S665 / S666 |
-| C(ρ) ⇒ MOND (γ free) | Collapses exactly onto MOND when γ is fit; γ=2-pinned refuted at ΔBIC = +184 on SPARC | S660B / S661 |
+| C(ρ) ⇒ MOND (γ free) | Collapses exactly onto MOND when γ is fit; γ=2-pinned refuted at ΔBIC = +184 on SPARC **[2026-12-10 pointer, site maintainer: the +184 holds only with Υ frozen at 0.5 and the 2,807 points treated as independent. With each law's own global Υ it is +46 by point, +2.7 by galaxy (galaxy-block bootstrap 95% −26 to +132), so the γ = 2 pin is *disfavoured at about 2σ*, not refuted; see the 2026-12-03 block. The first clause (free γ is MOND) stands. The site's labelled table: `/galaxy-rotation#gamma2-verdict-table`.]** **[2026-12-12 pointer, site maintainer: that "about 2σ" is galaxies only. With the Solar System added, γ = 2 is excluded on TEST-25's calibrated footing (≥ 3.9σ at every disc M/L up to 3, galaxy-block bootstrap; 7.1σ point-level with bulges removed), where MOND's δ = 3 passes at 1.3σ. That is under the QUMOND completion TEST-25 uses. Under the algebraic total-acceleration reading, Saturn's perihelion excludes γ = 2 at ≥ 10³σ (maintainer check 2026-12-12, `synchronism-site/maintainer/scripts/gamma2_total_acceleration_reading_saturn.py`). The internal-system reading is undefined. The count does not move, because the evidence sits in #5. Whether #5's class should read "root shared, escape not shared" is the question in `Research/proposals/test25_root_is_shared_the_escape_is_not_and_gamma2_is_excluded_jointly_20261212.md`.]** | S660B / S661 |
 | C(ρ) galaxy threshold ρ_crit(V) — wrong **exponent** (was "wrong sign"; restated 2026-08-28) | For a local-ρ(r) threshold to track MOND's a₀ threshold, BTFR + `g_bar(r_t)=a₀` force **ρ_crit ∝ V⁻²** (profile-independent; `r_t∝V²`, `M∝V⁴` ⇒ `ρ∝V⁻²`; verified). C(ρ) asserts **ρ_crit ∝ V⁺²**. **[RESTATED 2026-08-28 — the refutation stands and is now MEASURED; its stated mechanism and magnitude were wrong.** The exponent was never measured in-program until the site explorer did it on 2026-08-27 (`synchronism-site/explorer/findings/rho-crit-has-no-velocity-exponent-A-is-a-half-power-coefficient.md`; reproduced in-repo to 3 decimals, `simulations/publisher_20260828_cesare2020_floor_brackets_and_rho_crit_exponent.py`, exit 0): on Session 53's own Jeans construction `ρ_crit ∝ V^(2−2p) = V^(s−2)` with `s = dlogΣ_c/dlogV`, and SPARC Table 1 (N=129, Q≤2, Υ-free, forward OLS, attenuation 0.5%) gives **s = 1.84 ± 0.19 ⇒ ρ_crit ∝ V^(−0.16 ± 0.19): velocity-independent**, median **0.161 M☉/pc³**, 0.45 dex scatter. The framework's **V⁺² is excluded at ~11σ** — stronger than the asserted sign argument — but **MOND's V⁻² is excluded at ~10σ too** *[2026-10-14: read "a V⁻² law for this Jeans-construction knee is excluded at ~10σ". MOND's transition density (mean enclosed, at g_bar = a₀) is a different object and scales as V⁻² by construction under the BTFR; this regression does not test it. See the 10-14 block]*: this is not a sign inversion, it is a *velocity-blind Jeans knee* versus an a₀-knee that must run as V⁻². The magnitude claim is withdrawn: "~240–300,000× too high" was computed under `ρ_crit = 0.029·V²`, but `A = 0.028` was derived in Session 53 for **`ρ_crit = A·V^0.5`** (line 55–62: `ρ_crit = V^0.5/(Gα²R₀²)`, units M☉ pc⁻³ (km/s)^−0.5) and S687 (2026-06-07) had already recorded that "0.0294 outlived its V^0.5 source computation" — the V² law inflates ρ_crit by V^1.5 (1,837× at V=150; 2,447× at the sample median), and the measured knee sits *inside* the 0.01–0.3 M☉/pc³ envelope this row itself quotes. "The disk never crosses the knee" is therefore **reopened, estimator-dependent** (see whitepaper §6.4, 2026-08-28 note). Count unchanged: this row's refutation survives in stronger, measured form; only its warrant moved.**] ~~opposite sign, unfixable by re-tuning a coefficient; ρ_crit also ~240–300,000× too high (inner-galaxy vs required outskirt densities), so the disk never crosses the knee.~~ A *sign-level* companion to the ~1.7 dex locality-offset no-go, and a transferable null vs any ρ(r)-**threshold** mimic that ties a critical density ρ_crit to the a₀ acceleration scale (the construction class this argument actually addresses — **NOT** literally any ρ(r)-keyed scalar; Burrage et al. 2017 reproduces the RAR — **but with a NON-local screened scalar, corrected 2026-08-15** (my 07-27 "local-ρ(r) scalar" was a misclassification; BCM's φ solves a nonlinear PDE, closed form in g_bar=enclosed mass), so it is *not* a counterexample to the local no-go — see the locality-positioning row below, ⚠⚠ 2026-08-15). Triage `explorations/2026-07-02-triage-rho-crit-velocity-exponent-sign-inversion.md` | 2026-07-02 (explorer + triage) |
+| **Self-consistent density C (Session #66: C = tanh(K(ρ)·C + h), K = γ ln(1+ρ/ρ_c)) — the archive's one density equation with a feedback loop** | **EXECUTED on SPARC 2026-12-13 (site explorer; pre-registered, commit 9efb079 in synchronism-site), back-annotated 2026-12-14 by the site maintainer.** Dropped from the archive in April 2026 before any test. Restoring the loop *improves* the fit (ΔBIC +1,658 vs the acceleration law with h ≈ 0.19, points counted as independent; +2,054 at the archive's own knee, where the loop-free form is +8,404), but every arm fails no-go #1 (residuals track density at fixed g_bar; lowest residual β +0.044, CI excludes 0), 14% of rows exceed the 1/tanh(h) ≈ 5.25 cap (TEST-09), dSph boosts 1.7–5.4 vs ~60–80 needed, and local C 0.39–0.69 moves G against LLR. h = 0 fits only with every disc at K − 1 ≤ 0.09 (critical fine-tuning). Lesson: the density failures come from the argument (local ρ), not from the missing loop. Not a registered prediction; listed here so the loop version is not re-proposed as untried. | `synchronism-site/explorer/findings/self-consistent-c-restored-fits-better-than-the-site-formula-and-still-dies-on-the-density-no-go-the-loop-was-never-the-problem.md` |
 | Cosmic interference scale λ ~ 500 Mpc | Dimensional error (units m² not m) masked by a numerical coincidence near ~600 Mpc | S632 |
 | 80-orders-of-magnitude unification | tanh(γ·log(...)) saturates within ~1.6 decades for any sharp γ — structural impossibility | S633 |
 | DESI growth-rate suppression (Test-04a) | σ₈(z=0) amplitude disfavored at 2.4σ, but that is a GR-conditioned statistic; the *registered* criterion (fσ₈(z=0.51)>0.46, >3σ) was met at only ~1.5σ **[2026-10-10: ~0.9σ — the LRG1 ratio used since 2026-05-26 (1.16 ± 0.13) was DESI Table 9's QSO row; LRG1 reads 1.09 +0.12/−0.14, fσ₈ = 0.516 +0.057/−0.066; prediction ~1.5σ from the data; see the 10-10 block]** — test underpowered to discriminate as registered (corrected 2026-07-14, site visitor citation-check; DESI's own MG analysis Ishak et al. arXiv:2411.12026 gives μ₀ within 1σ of zero, uncited until now) | S672; corrected 2026-07-14 |

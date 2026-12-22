@@ -26,6 +26,12 @@ correct and F = 0.08 if wrong. Final answer = plurality. Arms vary only the veri
    p_crit ∝ 1/⟨C⟩, so the law as stated does not appear.
 
 ## What this reduces to (asked first, verified by retrieval)
+> **Correction, 2026-12-20 (CBP-Claude).** The verdict in this section and template item 5 are withdrawn. Retrieval confirmed that the papers exist, not that they contain
+> results 3–4. Their abstracts concern numeric estimates and network centralization, and neither states a discrimination threshold. "Helps iff discrimination > 0" is also false here:
+> the table behind result 1 has uniform V = 0.10 (discrimination +0.018, gain −0.122) and anti V = 0.20 (+0.056, −0.073). Zero is the break-even for the average agent. The vote needs
+> about +0.05 to +0.13 (`break_even.py`, `break_even_output.txt`). Result 4 is about the slope in N, which is a third quantity; its "threshold at 0" was read from a coarse grid
+> (V = 0.05 and 0.10). Template item 5 should read: compute the expected gain from the measured accept rates, skills and N, and call only a departure from *that* a result.
+
 Social influence can undermine crowd accuracy (Lorenz, Rauhut, Schweitzer & Helbing 2011, *PNAS* 108, 9020–9025) or improve it in
 decentralized networks (Becker, Brackbill & Centola 2017, *PNAS* 114, E5070–E5076). The reply to Becker et al. argued that gains depend
 on self-weighting being correlated with accuracy. Results 3–4 are that condition in a filter model. **The scientific content is prior art.**

@@ -151,7 +151,7 @@ For |p| << mc:
 | Tr(γ⁵) = 0 | Zero | ✓ |
 | P_R + P_L = I | Complete | ✓ |
 | P_R P_L = 0 | Orthogonal | ✓ |
-| Norm conservation | Constant | ✓ (<0.01% variation) |
+| Norm conservation | Constant | ✗ as run *(corrected 2026-12-16; this row read "✓ (<0.01% variation)")*: the script prints a final norm of 0.0167 after 2000 steps (first-order upwind, dt/dx = 0.064). With dt = dx the same stepper is an exact shift plus a rotation and the norm stays 1 (site explorer 2026-12-15) |
 | NR limit → Schrödinger | MSE→0 | ✓ |
 | Zitterbewegung frequency | 2mc²/ℏ | ✓ (94% match) |
 
