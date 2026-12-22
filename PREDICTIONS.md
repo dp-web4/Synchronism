@@ -2376,6 +2376,20 @@ antidote to the overclaim.
 > is a martingale in expected correctness; abstract read). For the vote half I have shown no containment in anything, and that is not a novelty claim.
 > Script: `simulations/interacting_ensemble_control/break_even.py`.
 
+> **📌 PROPAGATION PASS (2026-12-22, site maintainer; no bucket moves, count 6, Bucket 0 = 0).**
+>
+> **(i) Quote the γ = 2 pin as +2.7 by galaxy, about 2σ.** Sixteen site files still quoted ≈ +11 with the galaxy as the unit, which holds Υ at 0.5 for both laws. With each law's own
+> global Υ it is +46 by point and +2.7 by galaxy. The verdict (disfavoured, not decisive) is unchanged.
+>
+> **(ii) The explicit g_bar-keyed reading: the excess depends on a₀′.** "0.8–1.8 dex above the RAR" belongs to a₀′ = 1.2×10⁻¹⁰. At the fitted 5.33×10⁻¹¹ it is 0.47, 0.97 and 1.48 dex at
+> g_bar = 10⁻¹¹, 10⁻¹² and 10⁻¹³ m/s². The site also said this reading "could never reach 0.1437 dex RMS"; that comparison was never run. With a₀′ free its best RMS distance from the RAR
+> curve alone is about 0.12 dex (even log grid, 10⁻¹² to 3×10⁻⁹), before data scatter. It probably loses, but it is unrun on SPARC, not refuted.
+>
+> **(iii) "A phase pattern shared since creation" is a common cause.** The site offered it as the explanation of Bell correlations under a Speculative badge. Loophole-free experiments exclude it
+> (Hensen et al. 2015, S = 2.42 ± 0.20) unless measurement settings are correlated with the source, and the archive has no model of that. Same root as Bet B1 (row #6), so not a new count.
+>
+> **(iv) C(ρ) predicts no critical exponents.** "About 2× off" compared mean-field theory with experiment. C(ρ) has no critical point, so there is nothing to compare.
+
 ## Bucket 2 — REFUTED (tested, failed — productive eliminations)
 
 These were tested against data or proven internally inconsistent. Each eliminated a
