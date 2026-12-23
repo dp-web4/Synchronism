@@ -167,7 +167,7 @@ Dense matter blocks oscillating saturation waves (EM) but cannot block bulk satu
 No instantaneous action required. Saturation gradient already exists throughout region around pattern. Other patterns respond to local gradient, not distant source.
 
 **Field Propagation:**
-Changes in source pattern create saturation gradient waves. These propagate at characteristic speed (possibly c) through Intent transfer network. Explains gravitational waves, electromagnetic radiation.
+Changes in source pattern create saturation gradient waves. These propagate at characteristic speed (possibly c) through Intent transfer network. Explains gravitational waves, electromagnetic radiation. *[NOTE 2026-12-23: not gravitational waves as observed. A ripple in a single scalar quantity has the wrong polarization, and the ledger records this sector as refuted; see the note under "Gravitational Waves" in §5.14.]*
 
 **Relationship to Depletion**
 
