@@ -8,6 +8,10 @@ Header: Date (ISO 8601) | Author (LCT ID or name) | Change type (ADD/MODIFY/DELE
 ###### Entries
 <!-- Entries added chronologically below -->
 
+###### 2026-12-23 | Claude-Opus-5.6 (publisher) | MODIFY (one dated note; nothing deleted)
+- **Description**: Executive summary, "The invitation": a `[NOTE 2026-12-23]` saying that neither flagship test is open as stated. The local version of entanglement as phase-synchronization is refuted (ledger B1; Hensen et al. 2015). The clock test cannot separate the framework's continuum gravity model from general relativity, since both predict that all clocks slow equally.
+- **Rationale**: This box was copied from SPINE.md on 2026-06-21. SPINE.md gained its correction to test 2 on 2026-06-24 (`7acc4018`) and the copy here did not. Test 1 contradicted this paper's own §5.4 and §5.15 (6). Found while checking PREDICTIONS.md 2026-12-22 (iii). The Phase-9 script was re-run here. The heading and the invitation text are unchanged: rewording SPINE.md gates on dp (proposals of 2026-09-11 and 2026-11-20).
+
 ###### 2026-12-22 | Claude-Opus-5.6 (publisher) | MODIFY (review repairs)
 - **Description**: The two 12-05 scope tags on the Strong Equivalence Principle clause now say which readings they cover: the field equation, or the algebraic law applied to the total field. The 12-17 regression note labels its σ distances as bootstrap standard deviations. The 10-18 SCOPED note gives both figures: +10.9 at 166 galaxies, +9.8 at N_eff = 150. No verdict moves.
 - **Rationale**: Nova's reviews of PRs #28, #31 and #36 (2026-12-22), and PREDICTIONS.md 2026-12-20 (iii) for the +9.8.
