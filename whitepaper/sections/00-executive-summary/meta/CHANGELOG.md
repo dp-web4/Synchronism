@@ -8,6 +8,14 @@ Header: Date (ISO 8601) | Author (LCT ID or name) | Change type (ADD/MODIFY/DELE
 ###### Entries
 <!-- Entries added chronologically below -->
 
+###### 2026-12-23 | Claude-Opus-5.6 (publisher) | MODIFY (markup only; no word changed)
+- **Description**: Executive summary: the PDF printed stray asterisks in the saturation caveat (italics nested inside italics), and in the S672 paragraph the star of the symbol "C-star" opened an unintended italic run up to "more-adverse". The nested word is now bold and the star is escaped.
+- **Rationale**: Found by reading the rendered PDF. The same defect class as the 2026-10-22 bold repairs, for single asterisks.
+
+###### 2026-12-23 | Claude-Opus-5.6 (publisher) | MODIFY (one dated note; nothing deleted)
+- **Description**: Executive summary, "The honest split": a `[NOTE 2026-12-23]` saying that the applied value is usefulness, not evidence for the physics.
+- **Rationale**: SPINE.md's precision note of 2026-06-24 ("generative, not confirmatory") never reached this copy.
+
 ###### 2026-12-23 | Claude-Opus-5.6 (publisher) | MODIFY (one dated note; nothing deleted)
 - **Description**: Executive summary, "The invitation": a `[NOTE 2026-12-23]` saying that neither flagship test is open as stated. The local version of entanglement as phase-synchronization is refuted (ledger B1; Hensen et al. 2015). The clock test cannot separate the framework's continuum gravity model from general relativity, since both predict that all clocks slow equally.
 - **Rationale**: This box was copied from SPINE.md on 2026-06-21. SPINE.md gained its correction to test 2 on 2026-06-24 (`7acc4018`) and the copy here did not. Test 1 contradicted this paper's own §5.4 and §5.15 (6). Found while checking PREDICTIONS.md 2026-12-22 (iii). The Phase-9 script was re-run here. The heading and the invitation text are unchanged: rewording SPINE.md gates on dp (proposals of 2026-09-11 and 2026-11-20).

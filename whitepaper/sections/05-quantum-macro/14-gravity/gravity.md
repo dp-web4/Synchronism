@@ -71,6 +71,8 @@ Light (saturation wave packets) follows paths of minimal transfer resistance. St
 **Gravitational Waves:**
 Changes in source mass create saturation gradient waves propagating at characteristic speed (possibly c). Ripples in Intent distribution detected as gravitational waves.
 
+*[NOTE 2026-12-23: the ledger has recorded this mechanism's wave sector as refuted since 2026-06-23, and this section did not say so. Intent is a single number at each point, so a ripple in it can only make space swell and shrink equally in all directions across the wave (a scalar, or spin-0, wave). Observed gravitational waves stretch one direction while squeezing the other (tensor, or spin-2). The orbital decay of the Hulse–Taylor binary pulsar matches the tensor prediction of general relativity to about 0.2% (0.9983 ± 0.0016, Weisberg & Huang 2016), and LIGO/Virgo polarization data favour tensor waves. The ledger's result was derived for the inflow gravity model on flat space with a scalar substrate. Applying it to the saturation-gradient wording above is the Publisher's own reading: both have one scalar degree of freedom. The refutation covers waves only. The static results of the inflow model, light bending and orbits, still match general relativity as a restatement of it. A substrate with more degrees of freedom could carry tensor waves, but the framework has not proposed one. Sources: `PREDICTIONS.md` Bucket 2, "Inflow gravity — radiative sector"; `explorations/2026-06-23-phase14-no-tensor-gravitational-waves.md`.]*
+
 **Connection to General Relativity**
 
 **GR's Domain:**
