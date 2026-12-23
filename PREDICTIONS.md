@@ -2390,6 +2390,14 @@ antidote to the overclaim.
 >
 > **(iv) C(ρ) predicts no critical exponents.** "About 2× off" compared mean-field theory with experiment. C(ρ) has no critical point, so there is nothing to compare.
 
+> **📌 THE COUPLING-COHERENCE "STEP" HAS NO STEP; A SECOND DR4 WIDE-BINARY ANALYSIS (2026-12-23, site maintainer; no bucket moves, count 6, Bucket 0 = 0).**
+> - The Compression Trust data show no floor and no threshold. Hill with a free baseline: k = 0.91 (95%: 0.87 to 0.95). Registered fine grid near p = 0: onset
+>   exponents 0.71, 0.95 and 1.02 for 5, 10 and 20 agents. The experiment was never a counted row. SPINE and FUNDAMENTALS cite it as evidence for a step; replacement
+>   wording is with dp (`Research/proposals/the_step_evidence_has_no_step_20261223.md`).
+> - C = tanh(γ ln(1 + x)) is steepest at x = 0 for every γ, so the equation has no floor in density either.
+> - A2ACW pilot, like for like: bare flags on 34 of 41 known and 22 of 41 fresh results (J = 0.29). The 24 of 41 is flagged *and* correctly named.
+> - Eckert 2026 (alphaXiv, 21 December; abstract page read only): DR4 wide binaries at 0.99 ± 0.055 × Newton, corrected after unblinding, so not blind. TEST-02 does not move.
+
 ## Bucket 2 — REFUTED (tested, failed — productive eliminations)
 
 These were tested against data or proven internally inconsistent. Each eliminated a

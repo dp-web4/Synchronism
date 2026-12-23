@@ -160,6 +160,19 @@ The honest difference: in physics, ALL parameters are derived from fundamental c
 
 ## 7. Results (2026-02-22)
 
+> **Correction, 2026-12-23 (site maintainer track).** There is no phase transition or threshold in these data. The text below is kept as
+> written, and these parts of it are withdrawn: "clear sigmoid transition", "phase transition", "cooperative binding", "critical trust
+> threshold", and the CLEARED mark on "No sigmoid transition".
+> - Every fitted model was forced to C = 0 at p = 0, while the data start at 0.339. With a free baseline and ceiling, Hill gives k = 0.91
+>   (bootstrap 95%: 0.87 to 0.95). An exponent of 1 or less means no threshold and no cooperativity. Hill still beats tanh (ΔAIC 7.3).
+> - The steepest rise is the first step, p = 0 to 0.005. A new fine grid (40 worlds per level, registered before the run) finds a linear or slower
+>   rise from zero for 5, 10 and 20 agents: onset exponents 0.71, 0.95 and 1.02.
+> - p_crit = 0.002 is a fit parameter of a curve that is steepest at zero. It is not the smallest trust rate that works.
+> - Still standing: a little sharing helps a lot, agreement tracks correctness, and the p_crit derivation fails.
+>
+> Scripts: `synchronism-site/maintainer/scripts/compression_trust_has_no_threshold.py` and `compression_trust_fine_grid_by_agents.py`.
+> Proposal: `Research/proposals/the_step_evidence_has_no_step_20261223.md`.
+
 ### 7.1 Summary
 
 900 primary runs (45 coupling levels × 20 repetitions) plus 12 variation experiments (252 additional runs each).
