@@ -1,0 +1,13 @@
+compat  C(p=0) | forced: k  p_half | free: C0  C1  k (95% boot)  p_half | first-step slope / mean slope
+ 0.20  0.202  | 0.387 0.0320 | 0.210 1.200 0.43 (0.41-0.45) 0.3151 |  54.6
+ 0.40  0.206  | 0.447 0.0222 | 0.206 1.182 0.45 (0.43-0.50) 0.1666 |  43.8
+ 0.60  0.205  | 0.485 0.0203 | 0.205 1.044 0.56 (0.49-0.63) 0.0687 |  46.1
+ 0.80  0.204  | 0.509 0.0193 | 0.203 0.942 0.71 (0.64-0.77) 0.0364 |  38.5
+ 1.00  0.205  | 0.524 0.0185 | 0.203 0.925 0.77 (0.71-0.85) 0.0314 |  36.7
+forced p_half vs 1/C: r = +0.994; affine p_half = 0.0147 + 0.0034/C; p_half(0.2)/p_half(1) = 1.73 (proportional law predicts 5)
+free   p_half vs 1/C: r = +0.991; affine p_half = -0.0439 + 0.0734/C; p_half(0.2)/p_half(1) = 10.04 (proportional law predicts 5)
+coupling grid: [0.0, 0.005, 0.01, 0.02, 0.05, 0.1, 0.2, 0.4, 0.7, 1.0] | repetitions per level: 15
+note: free C1 at its upper bound (1.2) means the ceiling is not reached on the grid, so free p_half is extrapolated there, not measured.
+coupling to reach C = 0.4: C=0.2: 0.0107  C=0.4: 0.0071  C=0.6: 0.0079  C=0.8: 0.0081  C=1.0: 0.0081  | ratio compat 0.2 / 1.0 = 1.33 (proportional law: 5)
+coupling to reach C = 0.5: C=0.2: 0.0441  C=0.4: 0.0261  C=0.6: 0.0225  C=0.8: 0.0209  C=1.0: 0.0196  | ratio compat 0.2 / 1.0 = 2.25 (proportional law: 5)
+coupling to reach C = 0.6: C=0.2: 0.1360  C=0.4: 0.0796  C=0.6: 0.0592  C=0.8: 0.0465  C=1.0: 0.0423  | ratio compat 0.2 / 1.0 = 3.22 (proportional law: 5)

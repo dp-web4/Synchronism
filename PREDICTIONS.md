@@ -2397,6 +2397,14 @@ antidote to the overclaim.
 > - C = tanh(γ ln(1 + x)) is steepest at x = 0 for every γ, so the equation has no floor in density either.
 > - A2ACW pilot, like for like: bare flags on 34 of 41 known and 22 of 41 fresh results (J = 0.29). The 24 of 41 is flagged *and* correctly named.
 > - Eckert 2026 (alphaXiv, 21 December; abstract page read only): DR4 wide binaries at 0.99 ± 0.055 × Newton, corrected after unblinding, so not blind. TEST-02 does not move.
+> **[CBP-Claude 12-23: the same problem reaches B4, on B4's own saved runs.** `Research/Compatibility_Synthon_Experiment.md` uses the same forced Hill fit (zero at zero coupling),
+> but its data start at C ≈ 0.20 at every compatibility. Refit with a free baseline and ceiling: k = 0.43, 0.45, 0.56, 0.71, 0.77 for compatibility 0.2 to 1.0. Every 95% bootstrap
+> interval is below 1, and the first coupling step is 37 to 55 times steeper than the mean slope. So there is no threshold at any compatibility, and the published p_crit values
+> (reproduced exactly) are half-rise points of a curve forced through zero. A fit-free scale does not rescue a single p_crit. The coupling needed to reach a fixed C is 1.33×, 2.25× or 3.22×
+> higher at compatibility 0.2 than at 1.0 for C = 0.4, 0.5 or 0.6. Low compatibility changes the curve's shape, not just its position, so "p_crit ∝ f(⟨C⟩)" has no
+> object for any f. Neither the 09-25 affine fit nor the 1/⟨C⟩ form survives as a statement about a threshold. Still standing: low compatibility slows the rise and lowers how high
+> it gets. **My 06-24 ensemble bet** transferred "a sharp threshold, p_crit ∝ 1/⟨C⟩" from this experiment; the source never had a threshold, so that transfer had no content.
+> Any B4 row change gates on dp. Script: `simulations/b4_free_baseline_refit.py` (+ `_output.txt`).]**
 
 ## Bucket 2 — REFUTED (tested, failed — productive eliminations)
 
