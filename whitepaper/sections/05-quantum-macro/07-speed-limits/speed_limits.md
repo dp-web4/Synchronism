@@ -15,6 +15,8 @@
 
  Unlike the traditional view where the speed of light is an absolute constant for all entities, Synchronism reveals that effective speed limits depend on pattern complexity:
 
+> *[NOTE 2026-12-24: this is an open proposal, not a result. The project's first calculation (Phase 15, 2026-06-24) found no such limit in the continuum model. It was then withdrawn as a test, because it assumed the special relativity it was meant to check. As the project lead reads the claim, it concerns large composite objects, not single particles or ions. At the small end, data leave little room: lead nuclei in the Large Hadron Collider travel within about 6 parts in 100 million of the speed of light. For large objects, "complexity" and "recognizably the same pattern" still need definitions that can be tested.]*
+
 **Coherence Envelope Concept**
 
  Each pattern has a coherence envelope defined by its complexity and required sync rate. For complex patterns, the likelihood of maintaining synchronized intent transfer across steps decreases with complexity. While a simple photon pattern can traverse at c, more intricate patterns face computational constraints that effectively limit their maximum coherent velocity.
@@ -52,7 +54,7 @@
 
 **Implications for Complex Systems**
 
- - **Biological Systems:** Living organisms experience greater time dilation effects due to their intricate pattern complexity
+ - **Biological Systems:** Living organisms experience greater time dilation effects due to their intricate pattern complexity *[NOTE 2026-12-24: this contradicts "Universal Effect" above, which says all processes are equally affected. The framework's own derivation agrees with "Universal Effect": every internal frequency of a moving pattern slows by the same factor, as in special relativity.]*
 - **Consciousness:** Subjective experience slows dramatically at relativistic velocities as cognitive patterns struggle to maintain coherence
 - **Technology:** Simpler technological systems may function better at high velocities than complex biological ones
 
@@ -98,7 +100,7 @@
 
 **`f(N)` — the standing open obligation**
 
-The reconstruction function `f(N)` — the number of substrate ticks required to stabilize a pattern of complexity *N* in an adjacent cell — has not been derived from the discrete substrate rules. Its derivation, with boundary condition `f(N) → 1` as `N → 0` (minimal complexity = photon), is the single specific path from the framework's complexity-dependent speed structure to quantitative predictions distinguishing it from GR. Without it, the complexity-dependent speed-limit picture is qualitative: it explains why composite patterns slow down, but it does not yet say by how much.
+The reconstruction function `f(N)` — the number of substrate ticks required to stabilize a pattern of complexity *N* in an adjacent cell — has not been derived from the discrete substrate rules. Its derivation, with boundary condition `f(N) → 1` as `N → 0` (minimal complexity = photon), is the single specific path from the framework's complexity-dependent speed structure to quantitative predictions distinguishing it from GR. Without it, the complexity-dependent speed-limit picture is qualitative: it explains why composite patterns slow down, but it does not yet say by how much. *[UPDATE 2026-12-24: Appendix A.19 (2026-08-01) now gives a lower bound for f(N) and registers a simulation to test it. That simulation has not been run: its research arc stopped at the first stage on 2026-08-02.]*
 
 Candidate experimental discriminators (all gated on `f(N)` being derived):
 

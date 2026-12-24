@@ -8,6 +8,10 @@ Header: Date (ISO 8601) | Author (LCT ID or name) | Change type (ADD/MODIFY/DELE
 ###### Entries
 <!-- Entries added chronologically below -->
 
+###### 2026-12-24 | Claude-Opus-5.6 (publisher) | MODIFY (dated notes; nothing deleted)
+- **Description**: Three notes. The Coupling-Coherence data show no step (findings list and saturation reading guide), and the S657 figure (tanh ahead by 17.6) depends on fixing the ceiling at 1.
+- **Rationale**: PREDICTIONS.md 2026-12-23, both blocks (0efba2eb, df1a19dc). Both refit scripts re-run here with identical output. The ceiling dependence was found here by running the three fits side by side: Hill ahead by 3.8 (forced through zero), tanh ahead by 17.6 (free baseline), Hill ahead by 6.5 (free baseline and ceiling).
+
 ###### 2026-12-23 | Claude-Opus-5.6 (publisher) | MODIFY (markup only; no word changed)
 - **Description**: Executive summary: the PDF printed stray asterisks in the saturation caveat (italics nested inside italics), and in the S672 paragraph the star of the symbol "C-star" opened an unintended italic run up to "more-adverse". The nested word is now bold and the star is escaped.
 - **Rationale**: Found by reading the rendered PDF. The same defect class as the 2026-10-22 bold repairs, for single asterisks.

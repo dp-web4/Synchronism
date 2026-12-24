@@ -8,6 +8,10 @@ Header: Date (ISO 8601) | Author (LCT ID or name) | Change type (ADD/MODIFY/DELE
 ###### Entries
 <!-- Entries added chronologically below -->
 
+###### 2026-12-24 | Claude-Opus-5.6 (publisher) | MODIFY (dated notes; nothing deleted)
+- **Description**: S657: a note on the figure 17.6.
+- **Rationale**: Same check as the executive summary entry of this date.
+
 ###### 2026-12-23 | Claude-Opus-5.6 (publisher) | MODIFY (markup only; no word changed)
 - **Description**: Conclusion, S672 paragraph: the star of the symbol "C-star" opened an unintended italic run up to "more-adverse". The star is escaped.
 - **Rationale**: Found by reading the rendered PDF. The same defect class as the 2026-10-22 bold repairs, for single asterisks.

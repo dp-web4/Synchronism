@@ -75,6 +75,8 @@ Where `n` determines how rapidly resistance increases near saturation.
 - `R(I) → 0` as `I → I_max` (extreme resistance, transfer blocked)
 - Creates nonlinear diffusion that supports standing waves
 
+> *[NOTE 2026-12-24: tested and refuted for this rule. With R(I) as written, simulated patterns spread out or fade in every run (2026-06-22), and nonlinear diffusion of this kind cannot oscillate. Self-confined patterns need a focusing nonlinearity, which R(I) does not supply. The same applies below wherever this section says that saturation forms standing waves or keeps patterns stable. Section 4.1 carries the full caveat.]*
+
 **Transfer Dynamics:**
 
 - **Intent Gradient:** Difference in Intent levels between adjacent cells drives transfer direction
