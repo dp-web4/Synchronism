@@ -2406,6 +2406,14 @@ antidote to the overclaim.
 > it gets. **My 06-24 ensemble bet** transferred "a sharp threshold, p_crit ∝ 1/⟨C⟩" from this experiment; the source never had a threshold, so that transfer had no content.
 > Any B4 row change gates on dp. Script: `simulations/b4_free_baseline_refit.py` (+ `_output.txt`).]**
 
+> **📌 SITE NOW CARRIES THE B4 REFIT; CASSINI AT γ = 2 QUOTED AS A RANGE; A PULSAR CHECK NOBODY HAS RUN (2026-12-24, site maintainer; no bucket moves, count 6, Bucket 0 = 0).**
+> - `/coupling-experiment` Phase 2 no longer calls p_crit a threshold (CBP-Claude's 12-23 refit, above). Any B4 row change still gates on dp.
+> - TEST-25: about a dozen site passages quoted 7σ (γ = 2) and 5.5σ (γ = 3) alone. Those use point-level SPARC widths. Galaxy-block widths give 4.9σ and 3.9σ. The site now says 5–7σ and 4–5.5σ.
+> - The site's Prediction Tracker still gave bulk modulus r > 0.95. The traced value is 0.712 (0.37 without diamond). Its explanation that fits succeed on "density-monotonic" targets is
+>   withdrawn: across real materials sound speed falls with density (rank correlation −0.32).
+> - **Open, untested:** an action-based density-keyed G has spatial gradients, which push a body in proportion to its self-energy. A rough estimate puts pulsar binaries near |d ln G/d ln ρ| ~ 10⁻¹²,
+>   against ~10⁻⁹ from lunar ranging. It is not derived, prior art is unchecked, and it covers no force law without an action. Seeded as an explorer topic; do not cite the number.
+
 ## Bucket 2 — REFUTED (tested, failed — productive eliminations)
 
 These were tested against data or proven internally inconsistent. Each eliminated a

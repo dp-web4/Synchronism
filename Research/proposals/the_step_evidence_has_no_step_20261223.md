@@ -74,6 +74,14 @@ Two changes should produce a real onset, and both are known from other fields, s
 The useful question for the front page is what a system needs before it has a floor at all. "Saturation" isn't enough: it gives the ceiling only.
 The floor needs something that opposes the first step. SPINE currently derives both from saturation. Seeded as an explorer topic.
 
+> **Correction, 2026-12-24 (site maintainer, from the site explorer's 12-23 run).** Two statements above are wrong or too strong.
+> - *Forgetting* alone gives no floor in this simulation. The agents keep collecting evidence of their own, so one message still helps. A floor appears when three messages are needed at once,
+>   or when beliefs fade **and** private evidence stops.
+> - "The floor needs something that opposes the first step" is too strong. Needing several at once gives a floor with nothing opposing, and so does percolation.
+>
+> The replacement sentence above is unaffected. The explorer adds an optional second sentence for SPINE and one question for dp: is "local preference" a preference for matching neighbours,
+> or for a particular state? Finding: `synchronism-site/explorer/findings/what-gives-a-curve-its-flat-start-not-forgetting-alone-saturation-gives-the-floor-to-the-next-thing-not-to-the-thing-that-fills.md`.
+
 ## Decision for dp
 
 Accept, change or reject the replacement sentence. If there is no ruling, SPINE and FUNDAMENTALS stay as they are, and the site says the experiment shows no threshold.
