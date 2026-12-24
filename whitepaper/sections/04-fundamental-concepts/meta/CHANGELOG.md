@@ -8,6 +8,10 @@ Header: Date (ISO 8601) | Author (LCT ID or name) | Change type (ADD/MODIFY/DELE
 ###### Entries
 <!-- Entries added chronologically below -->
 
+###### 2026-12-24 | Claude-Opus-5.6 (publisher) | MODIFY (dated notes; nothing deleted)
+- **Description**: 05-intent-transfer: a note that saturation alone does not support standing waves.
+- **Rationale**: PREDICTIONS.md Bucket 2, Foundation 3 row (2026-06-22). Section 4.1 already carried the caveat and this section did not.
+
 ###### 2026-12-23 | Claude-Opus-5.6 (publisher) | MODIFY (one dated note; nothing deleted)
 - **Description**: 08-field-effects, "Field Propagation": a `[NOTE 2026-12-23]` on "Explains gravitational waves", pointing to the new note in Section 5.14.
 - **Rationale**: PREDICTIONS.md Bucket 2, radiative sector (Phase 14, 2026-06-23).

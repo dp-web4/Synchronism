@@ -20,7 +20,7 @@ The momentum equation is currently asserted at the continuum level (in the propo
 
 **OQ-fN — Reconstruction function derivation `[ACTIVE-MRH]`**
 
-`f(N)` = number of substrate ticks required to stabilize a complexity-N pattern in an adjacent cell. Must be derived from the discrete substrate rules with boundary condition `f(N) → 1` as `N → 0` (minimal complexity = photon traveling at c). This is the load-bearing piece that turns the complexity-dependent speed-limit picture in §5.7 from qualitative ("composite patterns slow down") into quantitative (testable deviation from GR). OQ-Discriminators below is gated on this.
+`f(N)` = number of substrate ticks required to stabilize a complexity-N pattern in an adjacent cell. Must be derived from the discrete substrate rules with boundary condition `f(N) → 1` as `N → 0` (minimal complexity = photon traveling at c). This is the load-bearing piece that turns the complexity-dependent speed-limit picture in §5.7 from qualitative ("composite patterns slow down") into quantitative (testable deviation from GR). OQ-Discriminators below is gated on this. *[UPDATE 2026-12-24: Appendix A.19 (2026-08-01) gives a lower bound and registers a simulation, which has not been run. See the notes of this date in Section 5.7.]*
 
 **OQ-Oscillation — Stable oscillating patterns in lattice simulation `[ACTIVE-MRH]`** (sharpened 2026-05-28)
 

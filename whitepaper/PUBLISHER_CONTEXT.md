@@ -188,6 +188,8 @@ After any change:
 7. Words in display math: `python3 -m unittest discover -s whitepaper/tests -p test_math_prose.py` (from the repo root). Inside `$$…$$` a bare `range` is five italic variables in the PDF and five `<em>` elements on the web; words go in `\text{}`. Added 2026-12-03 after four Appendix C equations were found printing this way. Not yet run by CI (the workflow runs only `test_pdf_ci_contract.py`).
 8. Section changelogs (`sections/*/meta/CHANGELOG.md`) are printed in the PDF. Quote a rendering defect in plain words, never by pasting its glyphs: on 2026-12-03 an entry that quoted math-italic letters (U+1D400 block) raised Missing character from 0 to 15.
 
+9. Run the three build scripts one after another, never at the same time. Each one runs `preprocess-sections.sh`, which rewrites every file in `sections/` through a `.tmp` copy. On 2026-12-24 a parallel PDF and web build emptied two section files (`scale.md`, `unified_understanding.md`) and still exited 0; the only sign was a PDF seven pages shorter. After every build, `git status --short whitepaper/sections` must list only files you edited, and an unexplained drop in the page count is a defect.
+
 **Never commit changes that break the build.**
 
 ---

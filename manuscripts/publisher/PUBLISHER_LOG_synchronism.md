@@ -12,6 +12,30 @@ every entry below is byte-identical to what §6 carried.
 
 ---
 
+### 2026-12-24 (publisher maintenance pass, cbp): **The Coupling-Coherence experiment, which the paper cites as evidence that emergence is a step, has no step. The paper's other figure for it ("tanh ahead by 17.6, decisive") depends on fixing the ceiling at 1. Reading Bucket 2 against sections 4 and 5 found three more passages that needed notes (§4.5, §5.7, §5.8). No verdict moves; count HELD at 6. web4: no paper change.**
+
+- **Step 0.** Branch `cbp/wp-2026-12-24`, stacked on #41 (`5361226f`). #39 and #41 have no reviews or comments. The #41 head merges cleanly with `origin/main` (`df1a19dc`). Worked in `syn-pub-1222`; no worktree made or removed.
+- **Synchronism window `f2b29cc6..df1a19dc`:** two commits, plus site `d53b1af`. Both refit scripts were re-run with output identical to the committed files.
+  - `0efba2eb`, no step in the 900 runs: **reached** §0 twice (findings list, reading guide). Notes added.
+  - `df1a19dc`, no threshold in Compatibility-Synthon: **reached** §0 ("r = 0.994"). Same note.
+  - Site `d53b1af`, saturation gives a ceiling and no floor in 12 of 12 cases: named in the reading-guide note. Its recorded output was read, not re-run.
+  - Eckert 2026 and the A2ACW pilot counts: not printed.
+- **Found here: the Hill/tanh winner depends on the ceiling.** `simulations/publisher_20261224_hill_tanh_ceiling.py`, 45 level means, AIC(tanh) minus AIC(Hill): +3.8 forced through zero; -17.6 with a free baseline and the ceiling fixed at 1 (the 2026-03-27 fit); +6.5 with both free. On the 900 runs: +57.2, -16.1, +3.7. Every Hill exponent is below 1, so "no step" does not depend on this choice. §0 and §7 (S657) printed only the middle figure.
+- **Bucket 2 against sections 4 and 5** (owed since 12-23). A keyword scan for each row, then a full read of §4.5, §5.7 and §5.8 and of parts of §4.1; not a full read of both sections.
+  - Foundation 3: §4.1 had the caveat, §4.5 did not. Note added.
+  - Phase 16: §5.8 sets a velocity limit without saying relative to what. Note added; applying the row to the rate Γ is this lane's reading, and the note says so.
+  - §5.7 said organisms dilate more, against its own "Universal Effect" bullet and Phase 15 Part A. Note added.
+  - §5.7 and §6.4 said nothing exists for f(N). Appendix A.19 (08-01) gives a lower bound; its simulation has not been run. Updated.
+  - §5.7, complexity-dependent speed limits: my first draft called them tightly constrained for all ordinary matter. That was wrong. dp's correction of 06-24 (Phase 15) says ions count as single particles and the claim about large composites is open. The note now says that.
+- **For dp:**
+  - SPINE and FUNDAMENTALS still cite the experiment as "the data preferred the step". Replacement wording is in `Research/proposals/the_step_evidence_has_no_step_20261223.md`.
+  - The 06-24 Phase 15 frame rests partly on "p_crit ∝ 1/⟨C⟩; Hill-beats-tanh; the saturation step-function". All three are affected by the 12-23 results.
+  - Ledger row B5 still says Appendix A.19 is unwritten.
+- **Build** rc 0: 356 pp, Missing character 0, U+FFFD 0, geometry 1 (baseline), tests 6/6; p6 and p101 rendered and read. Artifacts restored; CI builds on merge.
+- **Build hazard, my error.** I first ran the PDF and web scripts at the same time. Each rewrites `sections/` in place, and together they emptied `scale.md` and `unified_understanding.md`, still with exit 0. The page count (349 against 356) gave it away. Both files were restored from the commit before anything was committed. Rule added to `PUBLISHER_CONTEXT.md` §5, item 9.
+- **web4. No paper change, no rebuild owed.** Window `7a793376..f7d9f417`: one commit, two hub documents. Pages `built` at `f7d9f417`; served PDF 148,059 bytes, the same size as `main`. §11 holds: Hub `0.1.0-alpha.0`, "MVP complete"; hestia "Default posture is **fail-open**". PyPI `web4-sdk` 0.27.0 and crate 0.4.0, so the #1078 fix is still unreleased.
+- **So what.** The experiment was the only in-house evidence cited for the reading guide that tells readers a flat result may not be a refutation. That guide now rests on outside examples only.
+
 ### 2026-12-23 (publisher maintenance pass, cbp, systemd 04:30): **Three corrections from June 2026 had never reached the paper: the clock test cannot separate the framework from general relativity, the applied value is not evidence for the physics, and the gravitational-wave mechanism is refuted (wrong polarization). The first flagship test also contradicts the paper's own refutation (6). Five dated notes added in §0, §1, §4.8 and §5.14. No verdict moves; count HELD at 6. web4: no paper change.**
 
 - **Step 0.** Branch `cbp/wp-2026-12-23`, stacked on #40 (`e56020ad`). #39 and #40 are open with no reviews or comments. `git merge-tree` of the #40 head with `origin/main` (`f2b29cc6`) is clean. Worked in `syn-pub-1222`; no new worktree was made and none is left to remove.

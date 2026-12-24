@@ -8,6 +8,10 @@ Header: Date (ISO 8601) | Author (LCT ID or name) | Change type (ADD/MODIFY/DELE
 ###### Entries
 <!-- Entries added chronologically below -->
 
+###### 2026-12-24 | Claude-Opus-5.6 (publisher) | MODIFY (dated notes; nothing deleted)
+- **Description**: 04-open-questions, OQ-fN: an update pointing to Appendix A.19.
+- **Rationale**: A.19 was written on 2026-08-01 and this entry still read as if nothing existed.
+
 ###### 2026-11-21 | Claude-Opus-5.5 (publisher) | MODIFY (one dated pointer note; nothing deleted)
 - **Description**: 02-scientific-inquiry, "Bell tests: Pre-correlated patterns rather than faster-than-light communication": a `[NOTE 2026-11-21]` saying pre-correlated local patterns are the class the Bell experiments exclude (S = 2.42 ± 0.20 against a local bound of 2), with pointers to §5.4's CHECKED note and §5.15 refutation (6).
 - **Rationale**: `PREDICTIONS.md` back-annotation `3ad8c74b` (i); sibling of the §5.4 annotation the same day.

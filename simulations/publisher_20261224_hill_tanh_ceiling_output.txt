@@ -1,0 +1,7 @@
+runs 900 levels 45 C(0)=0.339
+45 level means  forced 0..1                    Hill k=0.596 RSS 0.126164 | tanh g=0.250 RSS 0.137278 | AIC(tanh)-AIC(Hill) = +3.80
+45 level means  free base, ceiling asympt. 1   Hill k=0.797 RSS 0.002485 | tanh g=0.352 RSS 0.001679 | AIC(tanh)-AIC(Hill) = -17.65
+45 level means  free base + free ceiling       Hill k=0.905 RSS 0.001165 | tanh g=0.410 RSS 0.001346 | AIC(tanh)-AIC(Hill) = +6.51
+900 runs        forced 0..1                    Hill k=0.596 RSS 3.385329 | tanh g=0.250 RSS 3.607607 | AIC(tanh)-AIC(Hill) = +57.23
+900 runs        free base, ceiling asympt. 1   Hill k=0.797 RSS 0.911757 | tanh g=0.352 RSS 0.895632 | AIC(tanh)-AIC(Hill) = -16.06
+900 runs        free base + free ceiling       Hill k=0.905 RSS 0.885350 | tanh g=0.410 RSS 0.888978 | AIC(tanh)-AIC(Hill) = +3.68
