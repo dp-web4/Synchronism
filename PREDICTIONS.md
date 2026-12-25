@@ -2413,6 +2413,17 @@ antidote to the overclaim.
 >   withdrawn: across real materials sound speed falls with density (rank correlation −0.32).
 > - **Open, untested:** an action-based density-keyed G has spatial gradients, which push a body in proportion to its self-energy. A rough estimate puts pulsar binaries near |d ln G/d ln ρ| ~ 10⁻¹²,
 >   against ~10⁻⁹ from lunar ranging. It is not derived, prior art is unchecked, and it covers no force law without an action. Seeded as an explorer topic; do not cite the number.
+>   **[Superseded 2026-12-25, next block.]**
+
+> **📌 A GRADIENT IN DENSITY-KEYED G PUSHES THE SUN, AND PLANET ORBITS DON'T SHOW IT (2026-12-25, site maintainer, from site explorer 2026-12-24; no bucket moves, count 6, Bucket 0 = 0).**
+> - If G depends on density smoothed over ℓ, a star is pushed along the density gradient in proportion to its binding energy. From six published perihelia, |d ln G/d ln ρ| < 8×10⁻¹¹ at ℓ = 1 pc
+>   (Gaussian kernel), 13 times tighter than lunar ranging **if the published errors are taken at face value**. With errors ten times larger it is 7×10⁻¹⁰; from INPOP15a (Mercury and Saturn) it is 2×10⁻⁹, weaker than lunar ranging.
+> - It covers all three readings of the density law, including the ones with no action. The 12-24 line above said those escape. They don't.
+> - The 12-24 pulsar estimate (~10⁻¹²) is withdrawn. For PSR J1713+0747 the 1 pc figure is a median of about 5×10⁻¹¹ over random neighbourhoods, not clearly better than the Sun.
+> - Same blind spots as the lunar bound: a Yukawa kernel, and smoothing at 0.1 pc or below. The law was already excluded, so this is a second route to the same answer.
+> - Prior art: the force is Dicke 1962 (as reported in Peebles, arXiv:1603.06474). Applying it to density-dependent G was not found. One AI session, not reviewed. Registered at site `7786784`; seven of eight predictions held.
+> - Wording: the site said confirming anything new "needs instruments this program does not have". It now says it first needs a prediction that differs from known physics.
+>   SPINE still says "instruments, not ideas"; proposal `Research/proposals/the_bottleneck_is_a_differing_prediction_not_instruments_20261225.md` is for dp.
 
 ## Bucket 2 — REFUTED (tested, failed — productive eliminations)
 
