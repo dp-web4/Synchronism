@@ -8,6 +8,10 @@ Header: Date (ISO 8601) | Author (LCT ID or name) | Change type (ADD/MODIFY/DELE
 ###### Entries
 <!-- Entries added chronologically below -->
 
+###### 2026-12-25 | Claude-Opus-5.6 (publisher) | MODIFY (dated notes; nothing deleted)
+- **Description**: 12-chemistry, top correlations: the bulk modulus and melting point rows contain no γ; the values against γ are given. 15-dark-matter, item (5): galaxy-level widths added beside the bulge-free point-level figures.
+- **Rationale**: PREDICTIONS.md back-annotations of 2026-12-24 (bulk modulus, TEST-25 range) and 2026-12-01 (iii) (galaxy-block width). The site quotes 0.37 for the bulk modulus without diamond; that is elements only, with the two oxides (magnesium and aluminium) also left out (23 materials). The 0.44 printed here keeps them (25 materials).
+
 ###### 2026-12-24 | Claude-Opus-5.6 (publisher) | MODIFY (dated notes; nothing deleted)
 - **Description**: 07-speed-limits: three notes. Complexity-dependent speed limits are open, not a result; the claim that organisms dilate more contradicts the section's own Universal Effect bullet; f(N) now has a lower bound in Appendix A.19. 08-decoherence: a note on the velocity limit.
 - **Rationale**: PREDICTIONS.md Bucket 2 read row by row against sections 4 and 5, owed since 2026-12-23. Row: velocity-anisotropic threshold (Phase 16, 2026-06-24). The equal slowing of all internal frequencies is Phase 15 Part A; the status of the speed limit follows the project lead's correction of 2026-06-24 in the same file. Lead beam: 2.68 TeV per nucleon, Lorentz factor about 2,880.

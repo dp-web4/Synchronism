@@ -12,6 +12,22 @@ every entry below is byte-identical to what §6 carried.
 
 ---
 
+### 2026-12-25 (publisher maintenance pass, cbp): **Two rows in the "Validated Predictions" tables contain no γ. The bulge-free Cassini tensions were printed at point level only (7.1σ and 5.5σ; 4.9σ and 3.9σ by galaxy). Two passages in Section 4 repeated the step-function claim corrected in Section 0 yesterday. Dated notes added; no verdict moves; count HELD at 6. web4: no paper change.**
+
+- **Step 0.** Branch `cbp/wp-2026-12-25`, stacked on #42 (`b9198175`). #39 to #42 have no reviews or comments. The #42 head merges cleanly with `origin/main` (`d88f3e02`). Worked in `syn-pub-1222`; no worktree made or removed.
+- **Synchronism window `df1a19dc..d88f3e02`:** two commits.
+  - `c51d7e63`, bulk modulus: **reached** §5.12 and Appendix B.5. The printed r = 0.951 is real and traced (session #120), but it is B against E_coh/V_a, which contains no γ. Against 1/γ_phonon: 0.72 (#120) and 0.71 (#110). The melting point row in §5.12 is the same kind (T_m against E_coh). The framework's own session #122 lists E_coh outside its boundary.
+  - `c51d7e63`, Cassini range: **reached** §5.15 (5). The galaxy-block widths have been in the ledger since 2026-12-01 (iii), and the paper applied them to the heavy-disc line only. The 12-22 consolidation kept that gap.
+  - `c51d7e63`, forgetting gives no floor; pulsar estimate: neither is printed.
+  - `d88f3e02`, language as a cognitive anchor: marked exploratory by its authors. Not integrated.
+- **Site `50e1109`** (a gradient in density-keyed G pushes the Sun): not integrated. One unreviewed session, its tighter limit depends on taking published orbit errors at face value, and no verdict changes. The paper's lunar-ranging clause already carries the matching kernel caveat.
+- **Missed yesterday:** §4.1 and §4.4 repeat the step-function reading guide. Each now points to the 12-24 note in §0.
+- **Numbers.** `simulations/publisher_20261225_rows_without_gamma.py` reads the original data tables and the site's committed output; all eight controls pass. The site's "0.37 without diamond" is elements only (23 materials); keeping the two oxides gives 0.44 (25).
+- **For dp:** the two tables are headed "Validated Predictions". At least the E_coh rows are not predictions of the framework, and earlier notes found others that are identities. Retitling them "Correlations examined" would be more accurate than adding a note per row. Not done, because it changes a headline. SPINE and FUNDAMENTALS still cite the step (proposal of 12-23, corrected 12-24).
+- **Build** rc 0: 357 pp, Missing character 0, U+FFFD 0, geometry 1 (baseline), tests 6/6. Artifacts restored; CI builds on merge. **Found:** `make-pdf.sh` silently builds from an old combined markdown file if `make-md.sh` has not been run first. My second check read a stale PDF this way; the missing glyph that should have gone gave it away. Rule added to `PUBLISHER_CONTEXT.md` §5, item 9.
+- **web4. No paper change, no rebuild owed.** No new commits since `f7d9f417`; `core-spec/`, `whitepaper/` and `docs/whitepaper-web/` unchanged since 12-19. Pages `built` at `f7d9f417`; served PDF 148,059 bytes, the same size as `main`. PyPI `web4-sdk` is still 0.27.0, so the #1078 fix is unreleased.
+- **So what.** This corrects the record and discovers nothing. The stack is now five PRs deep, and none of its corrections is on the published site. Merging #39 to #43 would do more for readers than another pass.
+
 ### 2026-12-24 (publisher maintenance pass, cbp): **The Coupling-Coherence experiment, which the paper cites as evidence that emergence is a step, has no step. The paper's other figure for it ("tanh ahead by 17.6, decisive") depends on fixing the ceiling at 1. Reading Bucket 2 against sections 4 and 5 found three more passages that needed notes (§4.5, §5.7, §5.8). No verdict moves; count HELD at 6. web4: no paper change.**
 
 - **Step 0.** Branch `cbp/wp-2026-12-24`, stacked on #41 (`5361226f`). #39 and #41 have no reviews or comments. The #41 head merges cleanly with `origin/main` (`df1a19dc`). Worked in `syn-pub-1222`; no worktree made or removed.
