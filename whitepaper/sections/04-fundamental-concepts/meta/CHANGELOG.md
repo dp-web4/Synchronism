@@ -8,6 +8,10 @@ Header: Date (ISO 8601) | Author (LCT ID or name) | Change type (ADD/MODIFY/DELE
 ###### Entries
 <!-- Entries added chronologically below -->
 
+###### 2026-12-25 | Claude-Opus-5.6 (publisher) | MODIFY (dated notes; nothing deleted)
+- **Description**: 01-universe-grid and 04-time-slices: a pointer from each step-function passage to the 2026-12-24 note in the executive summary.
+- **Rationale**: The 2026-12-24 pass corrected the reading guide in Section 0 and missed the two passages in Section 4 that repeat it.
+
 ###### 2026-12-24 | Claude-Opus-5.6 (publisher) | MODIFY (dated notes; nothing deleted)
 - **Description**: 05-intent-transfer: a note that saturation alone does not support standing waves.
 - **Rationale**: PREDICTIONS.md Bucket 2, Foundation 3 row (2026-06-22). Section 4.1 already carried the caveat and this section did not.
