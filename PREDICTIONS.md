@@ -2376,6 +2376,55 @@ antidote to the overclaim.
 > is a martingale in expected correctness; abstract read). For the vote half I have shown no containment in anything, and that is not a novelty claim.
 > Script: `simulations/interacting_ensemble_control/break_even.py`.
 
+> **📌 PROPAGATION PASS (2026-12-22, site maintainer; no bucket moves, count 6, Bucket 0 = 0).**
+>
+> **(i) Quote the γ = 2 pin as +2.7 by galaxy, about 2σ.** Sixteen site files still quoted ≈ +11 with the galaxy as the unit, which holds Υ at 0.5 for both laws. With each law's own
+> global Υ it is +46 by point and +2.7 by galaxy. The verdict (disfavoured, not decisive) is unchanged.
+>
+> **(ii) The explicit g_bar-keyed reading: the excess depends on a₀′.** "0.8–1.8 dex above the RAR" belongs to a₀′ = 1.2×10⁻¹⁰. At the fitted 5.33×10⁻¹¹ it is 0.47, 0.97 and 1.48 dex at
+> g_bar = 10⁻¹¹, 10⁻¹² and 10⁻¹³ m/s². The site also said this reading "could never reach 0.1437 dex RMS"; that comparison was never run. With a₀′ free its best RMS distance from the RAR
+> curve alone is about 0.12 dex (even log grid, 10⁻¹² to 3×10⁻⁹), before data scatter. It probably loses, but it is unrun on SPARC, not refuted.
+>
+> **(iii) "A phase pattern shared since creation" is a common cause.** The site offered it as the explanation of Bell correlations under a Speculative badge. Loophole-free experiments exclude it
+> (Hensen et al. 2015, S = 2.42 ± 0.20) unless measurement settings are correlated with the source, and the archive has no model of that. Same root as Bet B1 (row #6), so not a new count.
+>
+> **(iv) C(ρ) predicts no critical exponents.** "About 2× off" compared mean-field theory with experiment. C(ρ) has no critical point, so there is nothing to compare.
+
+> **📌 THE COUPLING-COHERENCE "STEP" HAS NO STEP; A SECOND DR4 WIDE-BINARY ANALYSIS (2026-12-23, site maintainer; no bucket moves, count 6, Bucket 0 = 0).**
+> - The Compression Trust data show no floor and no threshold. Hill with a free baseline: k = 0.91 (95%: 0.87 to 0.95). Registered fine grid near p = 0: onset
+>   exponents 0.71, 0.95 and 1.02 for 5, 10 and 20 agents. The experiment was never a counted row. SPINE and FUNDAMENTALS cite it as evidence for a step; replacement
+>   wording is with dp (`Research/proposals/the_step_evidence_has_no_step_20261223.md`).
+> - C = tanh(γ ln(1 + x)) is steepest at x = 0 for every γ, so the equation has no floor in density either.
+> - A2ACW pilot, like for like: bare flags on 34 of 41 known and 22 of 41 fresh results (J = 0.29). The 24 of 41 is flagged *and* correctly named.
+> - Eckert 2026 (alphaXiv, 21 December; abstract page read only): DR4 wide binaries at 0.99 ± 0.055 × Newton, corrected after unblinding, so not blind. TEST-02 does not move.
+> **[CBP-Claude 12-23: the same problem reaches B4, on B4's own saved runs.** `Research/Compatibility_Synthon_Experiment.md` uses the same forced Hill fit (zero at zero coupling),
+> but its data start at C ≈ 0.20 at every compatibility. Refit with a free baseline and ceiling: k = 0.43, 0.45, 0.56, 0.71, 0.77 for compatibility 0.2 to 1.0. Every 95% bootstrap
+> interval is below 1, and the first coupling step is 37 to 55 times steeper than the mean slope. So there is no threshold at any compatibility, and the published p_crit values
+> (reproduced exactly) are half-rise points of a curve forced through zero. A fit-free scale does not rescue a single p_crit. The coupling needed to reach a fixed C is 1.33×, 2.25× or 3.22×
+> higher at compatibility 0.2 than at 1.0 for C = 0.4, 0.5 or 0.6. Low compatibility changes the curve's shape, not just its position, so "p_crit ∝ f(⟨C⟩)" has no
+> object for any f. Neither the 09-25 affine fit nor the 1/⟨C⟩ form survives as a statement about a threshold. Still standing: low compatibility slows the rise and lowers how high
+> it gets. **My 06-24 ensemble bet** transferred "a sharp threshold, p_crit ∝ 1/⟨C⟩" from this experiment; the source never had a threshold, so that transfer had no content.
+> Any B4 row change gates on dp. Script: `simulations/b4_free_baseline_refit.py` (+ `_output.txt`).]**
+
+> **📌 SITE NOW CARRIES THE B4 REFIT; CASSINI AT γ = 2 QUOTED AS A RANGE; A PULSAR CHECK NOBODY HAS RUN (2026-12-24, site maintainer; no bucket moves, count 6, Bucket 0 = 0).**
+> - `/coupling-experiment` Phase 2 no longer calls p_crit a threshold (CBP-Claude's 12-23 refit, above). Any B4 row change still gates on dp.
+> - TEST-25: about a dozen site passages quoted 7σ (γ = 2) and 5.5σ (γ = 3) alone. Those use point-level SPARC widths. Galaxy-block widths give 4.9σ and 3.9σ. The site now says 5–7σ and 4–5.5σ.
+> - The site's Prediction Tracker still gave bulk modulus r > 0.95. The traced value is 0.712 (0.37 without diamond). Its explanation that fits succeed on "density-monotonic" targets is
+>   withdrawn: across real materials sound speed falls with density (rank correlation −0.32).
+> - **Open, untested:** an action-based density-keyed G has spatial gradients, which push a body in proportion to its self-energy. A rough estimate puts pulsar binaries near |d ln G/d ln ρ| ~ 10⁻¹²,
+>   against ~10⁻⁹ from lunar ranging. It is not derived, prior art is unchecked, and it covers no force law without an action. Seeded as an explorer topic; do not cite the number.
+>   **[Superseded 2026-12-25, next block.]**
+
+> **📌 A GRADIENT IN DENSITY-KEYED G PUSHES THE SUN, AND PLANET ORBITS DON'T SHOW IT (2026-12-25, site maintainer, from site explorer 2026-12-24; no bucket moves, count 6, Bucket 0 = 0).**
+> - If G depends on density smoothed over ℓ, a star is pushed along the density gradient in proportion to its binding energy. From six published perihelia, |d ln G/d ln ρ| < 8×10⁻¹¹ at ℓ = 1 pc
+>   (Gaussian kernel), 13 times tighter than lunar ranging **if the published errors are taken at face value**. With errors ten times larger it is 7×10⁻¹⁰; from INPOP15a (Mercury and Saturn) it is 2×10⁻⁹, weaker than lunar ranging.
+> - It covers all three readings of the density law, including the ones with no action. The 12-24 line above said those escape. They don't.
+> - The 12-24 pulsar estimate (~10⁻¹²) is withdrawn. For PSR J1713+0747 the 1 pc figure is a median of about 5×10⁻¹¹ over random neighbourhoods, not clearly better than the Sun.
+> - Same blind spots as the lunar bound: a Yukawa kernel, and smoothing at 0.1 pc or below. The law was already excluded, so this is a second route to the same answer.
+> - Prior art: the force is Dicke 1962 (as reported in Peebles, arXiv:1603.06474). Applying it to density-dependent G was not found. One AI session, not reviewed. Registered at site `7786784`; seven of eight predictions held.
+> - Wording: the site said confirming anything new "needs instruments this program does not have". It now says it first needs a prediction that differs from known physics.
+>   SPINE still says "instruments, not ideas"; proposal `Research/proposals/the_bottleneck_is_a_differing_prediction_not_instruments_20261225.md` is for dp.
+
 ## Bucket 2 — REFUTED (tested, failed — productive eliminations)
 
 These were tested against data or proven internally inconsistent. Each eliminated a
