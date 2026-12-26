@@ -1,0 +1,43 @@
+== partBC (calibrated footing, shape fitted) ==
+B2   noBulge freehyper +D,i         shape  2.133 | Park  2.83 (printed 2.83) DHF  1.94 (printed 1.94)
+B2v  noBulge freehyper no D,i       shape  1.375 | Park  7.25 (printed 7.25) DHF  4.73 (printed 4.73)
+B4   all fiducial +D,i              shape  1.074 | Park 13.33 (printed 13.33) DHF  8.04 (printed 8.04)
+B5   all freehyper +D,i             shape  1.316 | Park 12.31 (printed 12.30) DHF  7.07 (printed 7.07)
+C1   noBulge freehyper +D,i         shape  5.474 | Park  2.28 (printed 2.29) DHF  1.52 (printed 1.52)
+C2   all fiducial +D,i              shape  0.616 | Park 13.83 (printed 13.83) DHF  7.99 (printed 7.98)
+C5   all freehyper +D,i             shape  1.011 | Park 11.44 (printed 11.44) DHF  6.59 (printed 6.59)
+
+== shape profile, bulge-free arm (fixed shape) ==
+delta  2.00 | Park  5.60 (printed 5.61) DHF  3.09
+delta  3.00 | Park  1.33 (printed 1.33) DHF  0.35
+tanh   2.00 | Park  7.05 (printed 7.05) DHF  4.04
+tanh   3.00 | Park  5.46 (printed 5.47) DHF  3.00
+
+== fixed disc M/L, bulge-free arm (cell iii), pass = <= 2σ ==
+ γ    μ_d     d(-2lnL) | Park  (prt) DHF   | gal-width x2.7 / x2.8: Park        DHF
+2.00 0.800      +8.4 |  6.93 ( 6.93)  3.95      | 4.83/4.72 3.31/3.26     
+2.00 1.000     +71.3 |  6.56 ( 6.57)  3.70      | 4.67/4.58 3.14/3.10     
+2.00 1.200    +181.6 |  6.31 ( 6.31)  3.52      | 4.57/4.48 3.02/2.99     
+2.00 1.400    +316.6 |  6.10 ( 6.10)  3.38      | 4.47/4.38 2.92/2.89     
+2.00 1.700    +541.3 |  5.84 ( 5.85)  3.21      | 4.30/4.21 2.78/2.75     
+2.00 2.000    +775.8 |  5.63 ( 5.63)  3.07      | 4.19/4.11 2.68/2.65     
+2.00 2.500   +1165.6 |  5.32 ( 5.32)  2.87      | 4.00/3.93 2.51/2.49     
+2.00 3.000   +1540.4 |  5.03 ( 5.03)  2.68      | 3.83/3.76 2.37/2.34     
+3.00 0.800      +3.0 |  5.38 ( 5.39)  2.95      | 3.83/3.75 2.50/2.47     
+3.00 1.000     +57.5 |  5.05 ( 5.06)  2.72      | 3.68/3.60 2.34/2.32     
+3.00 1.200    +161.0 |  4.82 ( 4.82)  2.56      | 3.56/3.49 2.23/2.20     
+3.00 1.400    +290.5 |  4.64 ( 4.64)  2.44      | 3.47/3.40 2.14/2.12     
+3.00 1.700    +508.4 |  4.42 ( 4.42)  2.30      | 3.34/3.28 2.03/2.01     
+3.00 2.000    +737.7 |  4.25 ( 4.24)  2.19      | 3.25/3.19 1.94/1.92 PASS
+3.00 2.500   +1121.2 |  3.99 ( 3.99)  2.02      | 3.09/3.04 1.80/1.79 PASS
+3.00 3.000   +1491.9 |  3.75 ( 3.76)  1.87 PASS | 2.94/2.89 1.68/1.66 PASS
+2.00 0.747      +4.7 |  7.05 ( 7.05)  4.04      | 4.89/4.78 3.37/3.32     
+3.00 0.765      +1.4 |  5.46 ( 5.47)  3.01      | 3.87/3.79 2.54/2.51     
+
+== minima over μ_d <= 3 (the 'every μ_d' figures) ==
+γ = 2 x2.7: Park min 3.83  DHF min 2.37
+γ = 2 x2.8: Park min 3.76  DHF min 2.34
+γ = 2 formal: Park min 5.03  DHF min 2.68
+γ = 3 x2.7: Park min 2.94  DHF min 1.68
+γ = 3 x2.8: Park min 2.89  DHF min 1.66
+γ = 3 formal: Park min 3.75  DHF min 1.87

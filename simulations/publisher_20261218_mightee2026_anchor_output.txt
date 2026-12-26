@@ -1,0 +1,19 @@
+Anchor span and slope ratio
+  old 1.69 (2025, N=19)    span  69.0%   growth to z=1 79.0%   signal/span 1.15   slope ratio 1.99x .. 3.37x   (this anchor 1.99x)
+  new 1.50 (2026, N=130)   span  50.0%   growth to z=1 79.0%   signal/span 1.58   slope ratio 2.24x .. 3.37x   (this anchor 2.24x)
+
+Level rows against Ciocan's whole-sample a0 = 2.38 (z_eff = 0.868); MIGHTEE row only
+  anchor                            z0  sig z=1 sig z_eff
+  old 1.69 +/- 0.13               0.08    -2.28     -1.43
+  old 1.69 +/- 0.13               0.05    -2.44     -1.60
+  new 1.50 +/- 0.05               0.08    -1.91     -0.06
+  new 1.50 +/- 0.05               0.05    -2.26     -0.42
+
+Offset from McGaugh SPARC 1.20: old 41%, new 25%
+
+Own-sample slope test (0 < z < 0.09): measured a1 = -1.6 +/- 2.33
+  branch (A) predicts a1 = 0.73 -> 1.00 sigma; constant a0 (a1 = 0) -> 0.69 sigma
+  separation of the two hypotheses in units of the error: 0.31 sigma (power of this test)
+  branch (A) change in a0 across the sample, E(0.09)-1 = 4.5%; a1 error over the same span = 14% of a0
+
+With SPARC as z ~ 0 anchor: a1 = 5.23 +/- 1.05 (a0 = 1.15); branch (A) predicts 0.54 -> measured is 4.5 sigma ABOVE it; the authors attribute the trend to systematics between the samples (Section 4.6.1)

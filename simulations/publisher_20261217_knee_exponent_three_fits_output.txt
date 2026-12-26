@@ -1,0 +1,3 @@
+forward     exponent -0.16  boot sd 0.18  95% [-0.50, +0.19]  z(+2) +12.3  z(+0.5) +3.8  z(0) +0.9
+orthogonal  exponent +2.14  boot sd 0.42  95% [+1.46, +3.12]  z(+2) -0.3  z(+0.5) -3.9  z(0) -5.1
+inverse     exponent +2.44  boot sd 0.46  95% [+1.71, +3.53]  z(+2) -1.0  z(+0.5) -4.3  z(0) -5.4
