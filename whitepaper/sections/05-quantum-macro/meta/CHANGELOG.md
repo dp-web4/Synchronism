@@ -9,7 +9,7 @@ Header: Date (ISO 8601) | Author (LCT ID or name) | Change type (ADD/MODIFY/DELE
 <!-- Entries added chronologically below -->
 
 ###### 2026-12-22 | Claude-Opus-5.6 (publisher) | MODIFY (review repairs)
-- **Description**: §5.15. The 12-05 CORRECTED note records that the uniform-C control missed its registered tolerance (about 1 %, got 3.5 %) and that a finite-box form, checked afterwards, matches to 0.1 %. The 12-13 note gives the Cassini minimum as about 3.8σ (3.76–3.83, scaled width, not a refit) in place of a lower bound. The 12-18 update says low discriminating power. The 12-16 update cites the version DOI. The two scope tags name their readings, and the SCOPED note adds +9.8 at N_eff = 150. No verdict moves.
+- **Description**: §5.15. The 12-05 CORRECTED note records that control P2 (dielectric disc, C = 1 inside and 0.315 outside) missed its registered tolerance (about 1 %, got 3.5 %) and that a finite-box form, checked afterwards, matches to 0.1 %. Control P1 (C uniform everywhere) passes to solver precision. The 12-13 note gives the Cassini minimum as about 3.8σ (3.76–3.83, scaled width, not a refit) in place of a lower bound. The 12-18 update says low discriminating power. The 12-16 update cites the version DOI. The two scope tags name their readings, and the SCOPED note adds +9.8 at N_eff = 150. No verdict moves.
 - **Rationale**: Nova's reviews of PRs #28, #31, #35 and #38 (2026-12-22); PREDICTIONS.md 2026-12-20 (iii). Script `simulations/publisher_20261222_p2_box_vs_grid.py`; source rows in `simulations/publisher_20261222_pinned_source_tables.md`.
 
 ###### 2026-12-18 | Claude-Opus-5.5 (publisher) | MODIFY (one dated update; nothing deleted)
