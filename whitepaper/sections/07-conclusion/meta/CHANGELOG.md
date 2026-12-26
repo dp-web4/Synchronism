@@ -8,6 +8,10 @@ Header: Date (ISO 8601) | Author (LCT ID or name) | Change type (ADD/MODIFY/DELE
 ###### Entries
 <!-- Entries added chronologically below -->
 
+###### 2026-12-26 | Claude-Opus-5.6 (publisher) | MODIFY (wording of a 2026-12-24 note, before merge)
+- **Description**: S657 note: "the data set does not select a curve" replaced by the narrower statement.
+- **Rationale**: Same as the executive summary entry of this date.
+
 ###### 2026-12-24 | Claude-Opus-5.6 (publisher) | MODIFY (dated notes; nothing deleted)
 - **Description**: S657: a note on the figure 17.6.
 - **Rationale**: Same check as the executive summary entry of this date.

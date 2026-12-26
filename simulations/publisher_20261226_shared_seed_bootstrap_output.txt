@@ -1,0 +1,5 @@
+runs 900 levels 45 distinct seeds 149 largest reuse 15
+free base, ceiling 1   resample runs  Hill k 0.797 [0.778, 0.818], share k<1 1.000 | AIC(tanh)-AIC(Hill) -16.06 [-29.7, -4.0], share Hill ahead 0.003
+free base, ceiling 1   resample seeds Hill k 0.797 [0.763, 0.835], share k<1 1.000 | AIC(tanh)-AIC(Hill) -16.06 [-32.6, -0.6], share Hill ahead 0.020
+free base + ceiling    resample runs  Hill k 0.905 [0.859, 0.949], share k<1 1.000 | AIC(tanh)-AIC(Hill) +3.68 [-0.1, +7.8], share Hill ahead 0.970
+free base + ceiling    resample seeds Hill k 0.905 [0.834, 0.975], share k<1 0.993 | AIC(tanh)-AIC(Hill) +3.68 [-2.0, +7.8], share Hill ahead 0.927

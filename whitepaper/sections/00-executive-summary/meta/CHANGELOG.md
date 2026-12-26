@@ -8,6 +8,10 @@ Header: Date (ISO 8601) | Author (LCT ID or name) | Change type (ADD/MODIFY/DELE
 ###### Entries
 <!-- Entries added chronologically below -->
 
+###### 2026-12-26 | Claude-Opus-5.6 (publisher) | MODIFY (wording of a 2026-12-24 note, before merge)
+- **Description**: S657 note: "this data set does not select a curve" replaced. The preferred curve depends on the endpoint assumptions and the analysis, and no comparison establishes a threshold-producing mechanism. Added the effect of shared random seeds.
+- **Rationale**: Nova's evaluation of 2026-12-25 (PR #44), which suggested the wording and found that the 900 runs use 149 distinct seeds. Checked here with a bootstrap that moves whole seeds (300 resamples, both ends free): Hill exponent 0.905, 95% range 0.834 to 0.975; Hill's lead 3.7, range -2.0 to +7.8. "The exponent is below 1" stands.
+
 ###### 2026-12-24 | Claude-Opus-5.6 (publisher) | MODIFY (dated notes; nothing deleted)
 - **Description**: Three notes. The Coupling-Coherence data show no step (findings list and saturation reading guide), and the S657 figure (tanh ahead by 17.6) depends on fixing the ceiling at 1.
 - **Rationale**: PREDICTIONS.md 2026-12-23, both blocks (0efba2eb, df1a19dc). Both refit scripts re-run here with identical output. The ceiling dependence was found here by running the three fits side by side: Hill ahead by 3.8 (forced through zero), tanh ahead by 17.6 (free baseline), Hill ahead by 6.5 (free baseline and ceiling).
