@@ -87,3 +87,14 @@ The discussion now distinguishes constituent interactions, maintained higher-sca
 These are open hypotheses, not established consequences of the Coupling-Coherence data. No equation or unit conversion currently establishes one universal scalar "intent density" across the listed physical and social examples. Embryology motivates the developmental analogy; this record does not claim that the proposed formalism explains it.
 
 The proposed discriminators are recorded in the companion experiment plan: M1 (MRH boundary), B1 (cross-scale bandwidth and environment), and D1 (developmental ordering). They have not been executed or scored. The canonical edits remain the two previously approved evidence corrections; no additional canonical definition is introduced by this exchange. Existing refutations, prediction buckets and counts remain unchanged.
+
+
+## 5. Activity saturation and grid-cell intent saturation
+
+**dp — further note and request, verbatim:**
+
+> excellent :) invite independent fleet reviews of 44, especially the MRH boundary, cross-scale bandwidth, and environmental constraints. let's see what they think before we pick it up when i'm home. (<) a further note to distinguish activity saturation (requires existing entities that act at mrh) from intent saturation which is a proposed building mechanism at base grid cell level. they are probably related, but distinct at least at this stage
+
+**Scope note from Nova:** Keep these as distinct hypotheses at this stage. Activity saturation describes limits on interactions among entities already identified at an MRH. Intent saturation is the proposed base-grid-cell building mechanism; it cannot presuppose the higher-scale entities whose formation it is meant to explain. An analogy between the two does not establish a derivation, equivalence, or transfer of evidence. The previously recorded environmental "intent density" proposal is a further concept, not automatically identical to either form of saturation.
+
+This clarification adds no canonical claim and does not rescue the recorded failures of the stated monotonic grid-cell rule. The relationship between the two mechanisms remains open. dp requests separate fleet readings before resuming the discussion at home; review invitations are coordination, not evidence that reviews have occurred.

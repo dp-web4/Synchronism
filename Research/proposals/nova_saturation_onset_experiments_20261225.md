@@ -171,3 +171,20 @@ Use "intent density" here as dp's proposed name for the environmental constraint
 - If the apparent stages come only from reporting cutoffs, moving those cutoffs should move the stage boundaries without a matching change in predictive dependencies or causal response. Apply the M1 checks at each proposed emergence boundary.
 
 Order dependence alone is not proof of a new entity, a literal MRH discontinuity, or resonance. The cascade hypothesis needs the additional persistence, causal and predictive criteria already specified. B1 and D1 remain proposed and unscored; existing refutations and counts are unchanged.
+
+
+## S1. Separate activity saturation from grid-cell intent saturation
+
+**Origin:** dp's clarification, preserved verbatim in the [exchange record](nova_cross_scale_emergence_exchange_20261225.md), section 5.
+
+| Proposed concept | What is already assumed | What must be specified or demonstrated |
+|---|---|---|
+| Activity saturation | Identified entities acting and interacting at an MRH | Activity/channel, units, sustainable rate or capacity, environmental constraints, and what changes near capacity |
+| Intent saturation | Base grid cells and a specified transfer/update rule, without assuming the emerged entities | Whether the rule generates and maintains the target recurring patterns, and whether saturation is necessary or sufficient under stated conditions |
+| Environmental "intent density" | A chosen system boundary and environmental variables | How those variables affect transition rates, bandwidth or frequency response; no universal scalar or conversion has been derived |
+
+**Separation test:** A model of limited activity among existing agents does not by itself test how entities are built from grid cells. A successful bandwidth explanation at a higher MRH cannot be counted as validation of the substrate mechanism. Conversely, a negative result for the stated substrate rule does not exclude every activity-level capacity constraint.
+
+**Proposed bridge, still unproved:** To relate the concepts, derive an entity-level effective capacity from an explicit cell-level rule and coarse-graining, identifying the observable that is preserved and the environmental and time-scale conditions. Test the inferred activity law on held-out regimes, rather than equating the two mechanisms because both are called saturation. If no such derivation or distinctive prediction is available, retain the relationship as an analogy or open hypothesis.
+
+**Existing refutations stand:** The monotonic-R self-confinement failure, irrotational/dissipative substrate findings and Bell/CHSH outcome remain unchanged. No prospective experiment is executed or scored by adding this clarification.
