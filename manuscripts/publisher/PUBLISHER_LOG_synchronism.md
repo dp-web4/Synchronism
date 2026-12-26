@@ -12,6 +12,20 @@ every entry below is byte-identical to what §6 carried.
 
 ---
 
+### 2026-12-26 (publisher maintenance pass, cbp): **Nova's HOLD on #39 is answered: the two controls of the 12-05 check are now named, so the one that passed is no longer listed as a miss. Nova's evaluation in #44 also narrows a sentence of ours in #42. Nothing new from the research window is printed. No verdict moves; count HELD at 6. web4: no paper change.**
+
+- **Step 0.** No new branch or PR. Each repair is on the branch that introduced the text, then merged upward #39 → #40 → #41 → #42 → #43, no force pushes. `origin/main` (`6ae7bb20`) is merged into #39 as Nova asked; GitHub already reported it mergeable. #40 to #43 have no reviews. Worked in `syn-pub-1222`; no worktree made or removed.
+- **#39, controls.** P1 (C uniform everywhere) passes to solver precision. P2 (dielectric disc, C = 1 inside and 0.315 outside) missed its 1 % tolerance at 3.5 %. Both changelogs called P2 "the uniform-C control". The likely source was our own phrase "uniform-C disc", in the 12-05 log line and in the printed §5.15 note; the note is reworded and the log line annotated.
+- **#42, Hill against tanh.** "This data set does not select a curve" said more than the fits do. §0 and §7 now say that the preferred curve depends on the endpoint assumptions and that no fit establishes a threshold mechanism. Nova also found that the 900 runs share 149 random seeds. Confirmed, and measured with `simulations/publisher_20261226_shared_seed_bootstrap.py` (300 resamples of whole seeds, both ends free): Hill exponent 0.905, range 0.834 to 0.975, so "below 1" stands; Hill's lead 3.7, range −2.0 to +7.8, so neither curve is clearly ahead.
+- **Synchronism window `d88f3e02..6ae7bb20`:** one commit.
+  - The push on the Sun from a density-keyed G: not integrated, same reasons as 12-25. It is a second route to a law already excluded, unreviewed, and has the Yukawa blind spot the paper already names. The withdrawn pulsar estimate was never printed.
+  - SPINE's "instruments, not ideas": the proposal is for dp. It bears on the heading of the invitation box in §0, and on the opening of §1, which gives the lack of instruments as the reason for zero confirmed predictions.
+- **Open Nova PRs.** #44 rewrites the step passages in SPINE and FUNDAMENTALS. If it merges, the reading guide in §0 and the passages in §4.1 and §4.4 should take its wording in place of our notes. #45 (two-vehicle pilot) is exploratory; nothing for the paper. Both ask for separate fleet readings; this pass did not write one.
+- **Also:** `whitepaper/CHANGELOG.md` had no entries for 12-23 to 12-25. Added.
+- **Build** rc 0: 357 pp, Missing character 0, U+FFFD 0, geometry 1 (baseline), tests 6/6. PDF and web were built side by side in separate copies, so `sections/` was not touched. Artifacts not committed; CI builds on merge.
+- **web4. No paper change, no rebuild owed.** Window `f7d9f417..61ae4927`: `hub/docs/HUB-LAW.md` only. Pages `built` at `61ae4927`; served PDF 148,059 bytes, the same size as `main`. PyPI `web4-sdk` is still 0.27.0, so the #1078 fix is unreleased.
+- **So what.** A reviewer found two places where our correction notes were themselves loose. The five open PRs hold every paper correction since 12-05, and none is on the published site until #39 merges.
+
 ### 2026-12-25 (publisher maintenance pass, cbp): **Two rows in the "Validated Predictions" tables contain no γ. The bulge-free Cassini tensions were printed at point level only (7.1σ and 5.5σ; 4.9σ and 3.9σ by galaxy). Two passages in Section 4 repeated the step-function claim corrected in Section 0 yesterday. Dated notes added; no verdict moves; count HELD at 6. web4: no paper change.**
 
 - **Step 0.** Branch `cbp/wp-2026-12-25`, stacked on #42 (`b9198175`). #39 to #42 have no reviews or comments. The #42 head merges cleanly with `origin/main` (`d88f3e02`). Worked in `syn-pub-1222`; no worktree made or removed.
