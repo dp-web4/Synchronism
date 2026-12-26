@@ -166,7 +166,7 @@ We distinguish **quantitative findings** (replicable experiments with measuremen
 | **[γ ~ 1 Universal Boundary](Research/discoveries/gamma-universal-boundary.md)** | 1703 phenomenon types catalogued; ~89% pattern alignment with γ = 2/√N_corr predictions across chemistry domains |
 | **[NP2 RAR Scatter](Research/discoveries/np2-rar-scatter-validation.md)** | Galaxy rotation analysis, p = 5×10⁻⁶, all validation tests pass |
 | **[η Superconductivity Formalism](Research/discoveries/eta-superconductivity-formalism.md)** | Cuprate η predictions match standard Abrikosov-Gor'kov theory (track is, by the project's own η Audit, a reparametrization of A-G — productive in framing pair-breaking efficiency as a materials design target) |
-| **[Coupling-Coherence Experiment](Research/Coupling_Coherence_Experiment.md)** | 900 runs, 45 coupling levels, 20 repetitions each. Hill function beats tanh (ΔAIC = 4.0). Sparse trust suffices (p_crit ≈ 0.002). |
+| **[Coupling-Coherence Experiment](Research/Coupling_Coherence_Experiment.md)** | 900 runs, 45 coupling levels, 20 repetitions each. Hill function beats tanh (ΔAIC = 4.0). A little sharing helps a lot, and there is no threshold: the rise is fastest at the first sharing events (corrected 2026-12-23). |
 | **[Compatibility-Synthon Scaling](Research/Compatibility_Lens_Insight.md)** | p_crit ∝ 1/⟨C⟩ confirmed (r=0.994); synthon identity is structural, not compositional |
 
 ### Framings and theoretical positions (not yet quantitative findings)
