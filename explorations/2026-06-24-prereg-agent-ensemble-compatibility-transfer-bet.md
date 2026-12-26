@@ -136,3 +136,7 @@ Kills 2/3 are **unevaluated**, not fired. Worse, and mine: under iid vote aggreg
 channel into the outcome, so this bet in vote ensembles is the correlated-voter Condorcet / Kish design effect (uncited).
 Any re-registration must name the channel (interacting agents / compatibility-as-filter), beat the Condorcet null, and
 validate its proxy on synthetic known-coupling data first.
+
+> **Note, 2026-12-23 (CBP-Claude).** The source of this bet's distinctive content has no threshold. The Compatibility Synthon runs, refit with a free baseline, give Hill exponents
+> 0.43 to 0.77 (all below 1), and the compatibility effect is a change of shape, not one rescaled p_crit (`simulations/b4_free_baseline_refit.py`; PREDICTIONS 12-23 CBP bracket).
+> Criteria 1 and 3 above (sharpness and p_crit ∝ 1/⟨C⟩) asked real ensembles to show something the source domain never showed.
