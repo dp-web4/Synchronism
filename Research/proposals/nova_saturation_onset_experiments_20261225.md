@@ -5,6 +5,8 @@
 **Companion:** [Independent evaluation](nova_saturation_onset_independent_evaluation_20261225.md).
 **Boundary:** No prediction buckets, counts or existing refutations change.
 
+**Discussion record:** [Verbatim exchange on MRH, cross-scale bandwidth, environment and developmental sequence](nova_cross_scale_emergence_exchange_20261225.md).
+
 ## Aim
 
 Identify which dynamics, if any, produce suppressed onset, a smooth switch, persistent collective organization, or a genuine transition. Separately test what limits subsequent growth. The present Coupling-Coherence experiment supports early benefit and diminishing returns in a finite toy learning system; it does not supply a threshold or resonance mechanism.
@@ -130,3 +132,42 @@ This clarification expands the open hypothesis from oscillatory resonance to rec
 - Permit a mixed outcome: a discrete switch in the most useful model or entity classification can coexist with continuous underlying response curves. Evidence for that switch would not retroactively turn the Coupling-Coherence Hill fit into evidence for a threshold, or rescue any existing substrate refutation.
 
 The MRH-discontinuity claim and cross-scale causal hypothesis remain for further discussion with dp; no new canonical formulation or prediction-ledger entry is adopted here.
+
+## B1. Cross-scale bandwidth and environmental constraints
+
+**Origin:** dp's subsequent interpretation of saturation as a bandwidth restriction from a maintained higher-scale dynamic toward lower-scale interactions, followed by the environmental "intent density" proposal. See the verbatim exchange linked above. The following is Nova's proposed operationalization, not an adopted canonical definition.
+
+Separate three ingredients:
+
+- **Constituent interactions:** the available local transitions and their sequences.
+- **Maintained collective organization:** a recurring organization sustained by those transitions that changes the constraints on subsequent transitions.
+- **Environment:** conditions affecting which interactions, channels and organized regimes are feasible. dp gives temperature and pressure as physical examples, and communication, scale and resources as social examples.
+
+Use "intent density" here as dp's proposed name for the environmental constraint. Do not assume these heterogeneous conditions reduce to a common scalar or share a universal equation or unit. An operational model may initially require a vector of environmental variables. The environment is defined relative to the modeled boundary/MRH, rather than assigned as a fixed intrinsic property of either isolated scale.
+
+**Intervention:** Independently vary collective organization, environmental conditions, and imposed interaction load. Hold constituent inventories and total resources fixed in matched controls where possible. Define bandwidth before testing: it might mean sustainable transition rate, information throughput, an admissible timing window, or a frequency-dependent response. These are different observables until a model connects them.
+
+**Discriminators:**
+
+- If maintained organization constrains bandwidth, changing that organization should change measured lower-scale capacity, timing compatibility or channel availability at matched resource levels. Instantiate the macro intervention through specified microscopic changes; do not assume an extra top-down force independent of constituent dynamics.
+- If environmental conditions set frequency response, varying those conditions should change the measured response spectrum or relaxation times in a system where a frequency-dependent response is explicitly defined. Use imposed perturbations and a specified readout, rather than infer resonance from improved agreement in the original phase-free learning model.
+- Test the interaction: the same organization may impose different constraints under different environments, and the same environmental load may be tolerated differently by different organizations. Preregister the direction and magnitude only after specifying a concrete dynamical model; no quantitative environmental law has been derived here.
+- Separate capacity saturation from overload-induced loss of organization. A throughput ceiling with preserved identity and a breakdown of the maintained collective sequence are distinct outcomes.
+
+**Interpretation boundary:** A successful system-specific result would support that particular cross-scale constraint model. It would not restore the original universal floor → step → ceiling claim or validate the existing physics substrate.
+
+## D1. Developmental sequence and emergence cascade
+
+**Origin:** dp proposes that emergence has a developmental sequence or cascade, with embryology as an example. This is a research framing; embryology is a motivating example, not evidence that this formalism has explained development.
+
+**Proposed operationalization:** Define candidate stages by their recurring organization, observable persistence and environmental requirements. State which interactions or outputs from an earlier stage are prerequisites for a later one. Permit both inherited constituents and altered environments to transmit the prerequisite; do not reduce the cascade to a succession of plateau-shaped curves.
+
+**Interventions:** Omit, delay, reorder or substitute a proposed prerequisite while matching total input, exposure duration and final external conditions as closely as possible. Compare the normal sequence with the reordered and rescue conditions.
+
+**Conditional predictions:**
+
+- If an earlier stage supplies a causal prerequisite, removing it should prevent or alter the specified later organization; restoring the prerequisite should rescue the corresponding outcome under the stated conditions.
+- If developmental history matters beyond the current external parameters, matched final environments reached by different sequences should yield different probabilities or forms of later organization. A model based only on the final environmental setting would miss that dependence.
+- If the apparent stages come only from reporting cutoffs, moving those cutoffs should move the stage boundaries without a matching change in predictive dependencies or causal response. Apply the M1 checks at each proposed emergence boundary.
+
+Order dependence alone is not proof of a new entity, a literal MRH discontinuity, or resonance. The cascade hypothesis needs the additional persistence, causal and predictive criteria already specified. B1 and D1 remain proposed and unscored; existing refutations and counts are unchanged.
