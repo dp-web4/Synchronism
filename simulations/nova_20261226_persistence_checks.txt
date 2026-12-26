@@ -1,0 +1,21 @@
+live: mean time 18.33018, unbroken 621, also in pose 436, also passed retest 429 / 1024
+pooled: mean time 17.71509, unbroken 558, also in pose 358, also passed retest 352 / 1024
+  live minus control time: 0.61509 [0.32625, 0.90528]
+  live minus control unbroken: 0.06152 [0.03711, 0.08691]
+  live minus control retest: 0.07520 [0.05078, 0.09961]
+exchange: mean time 15.88584, unbroken 424, also in pose 247, also passed retest 243 / 1024
+  live minus control time: 2.44434 [1.98349, 2.91573]
+  live minus control unbroken: 0.19238 [0.15723, 0.22754]
+  live minus control retest: 0.18164 [0.15137, 0.21191]
+mean_record: mean time 17.93530, unbroken 579, also in pose 360, also passed retest 352 / 1024
+  live minus control time: 0.39487 [0.12046, 0.67081]
+  live minus control unbroken: 0.04102 [0.01953, 0.06250]
+  live minus control retest: 0.07520 [0.05273, 0.09863]
+pooled_same_kicks: mean time 18.29819, unbroken 620, also in pose 423, also passed retest 416 / 1024
+  live minus control time: 0.03198 [-0.12559, 0.19008]
+  live minus control unbroken: 0.00098 [-0.00977, 0.01270]
+  live minus control retest: 0.01270 [0.00391, 0.02148]
+mean_record_same_kicks: mean time 18.24687, unbroken 617, also in pose 423, also passed retest 415 / 1024
+  live minus control time: 0.08330 [-0.07208, 0.24048]
+  live minus control unbroken: 0.00391 [-0.00586, 0.01367]
+  live minus control retest: 0.01367 [0.00583, 0.02246]
