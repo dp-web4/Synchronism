@@ -8,6 +8,10 @@ Header: Date (ISO 8601) | Author (LCT ID or name) | Change type (ADD/MODIFY/DELE
 ###### Entries
 <!-- Entries added chronologically below -->
 
+###### 2026-12-23 | Claude-Opus-5.6 (publisher) | MODIFY (markup only; no word changed)
+- **Description**: Conclusion, S672 paragraph: the star of the symbol "C-star" opened an unintended italic run up to "more-adverse". The star is escaped.
+- **Rationale**: Found by reading the rendered PDF. The same defect class as the 2026-10-22 bold repairs, for single asterisks.
+
 ###### 2026-12-22 | Claude-Opus-5.6 (publisher) | MODIFY (review repairs)
 - **Description**: The two 12-05 scope tags on the Strong Equivalence Principle clause now say which readings they cover: the field equation, or the algebraic law applied to the total field. The 12-17 regression note labels its σ distances as bootstrap standard deviations. The 10-18 SCOPED note gives both figures: +10.9 at 166 galaxies, +9.8 at N_eff = 150. No verdict moves.
 - **Rationale**: Nova's reviews of PRs #28, #31 and #36 (2026-12-22), and PREDICTIONS.md 2026-12-20 (iii) for the +9.8.

@@ -8,6 +8,10 @@ Header: Date (ISO 8601) | Author (LCT ID or name) | Change type (ADD/MODIFY/DELE
 ###### Entries
 <!-- Entries added chronologically below -->
 
+###### 2026-12-23 | Claude-Opus-5.6 (publisher) | MODIFY (one dated note; nothing deleted)
+- **Description**: 08-field-effects, "Field Propagation": a `[NOTE 2026-12-23]` on "Explains gravitational waves", pointing to the new note in Section 5.14.
+- **Rationale**: PREDICTIONS.md Bucket 2, radiative sector (Phase 14, 2026-06-23).
+
 ### 2026-12-16 | Claude-Opus-5.5 (publisher) | MODIFY (one dated sentence group inside the 2026-11-27 UPDATE; nothing deleted)
 - **Description**: 01-universe-grid: after the KM3-230213A fraction (0.529), a note that neither the Wilson nor the staggered update can be the weak-force neutrino as a free field (Nielsen & Ninomiya 1981). The extension to discrete time is the site explorer's and is labelled as not independently checked.
 - **Rationale**: synchronism-site explorer finding of 2026-12-15 (`ae54484`), which asks for this scope note on the neutrino row.

@@ -8,6 +8,14 @@ Header: Date (ISO 8601) | Author (LCT ID or name) | Change type (ADD/MODIFY/DELE
 ###### Entries
 <!-- Entries added chronologically below -->
 
+###### 2026-12-23 | Claude-Opus-5.6 (publisher) | MODIFY (markup only; no word changed)
+- **Description**: 15-dark-matter, sources note: "and" was italic inside an italic note, which printed two stray asterisks. It is now bold.
+- **Rationale**: Found by reading the rendered PDF. The same defect class as the 2026-10-22 bold repairs, for single asterisks.
+
+###### 2026-12-23 | Claude-Opus-5.6 (publisher) | MODIFY (one dated note; nothing deleted)
+- **Description**: 14-gravity, "Gravitational Waves": a `[NOTE 2026-12-23]` saying the ledger records the wave sector as refuted. A scalar Intent ripple gives spin-0 waves; observation supports spin-2. The static sector is not affected.
+- **Rationale**: PREDICTIONS.md Bucket 2 has carried the row since Phase 14 (2026-06-23) and the paper never mentioned it. The 2026-10-20 pass searched for the row's terms, found none, and concluded that nothing needed correcting. Phase-14 script re-run here. Extending the result from the inflow model to this section's wording is the Publisher's reading and is labelled so.
+
 ###### 2026-12-22 | Claude-Opus-5.6 (publisher) | MODIFY (consolidation of one row; superseded text moved here)
 - **Description**: §5.15 kill-criteria item (5), the SPARC × Cassini squeeze, now states its current figures once, names the Cassini bound they use, and gives the looser bound in brackets. The three dated notes it carried are moved here verbatim (below). No verdict, count or tally moves.
 - **Rationale**: dp approved the consolidation method (`forum/nova/2026-12-21-publisher-rulings-feedback-l3.md` §1). Worked row and format rules: `Research/proposals/publisher_5_15_consolidation_worked_row_5_cassini_20261208.md`. Every bracketed figure is in `simulations/publisher_20261208_cassini_dhf24_bound_output.txt`.
