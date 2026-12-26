@@ -8,6 +8,10 @@ Header: Date (ISO 8601) | Author (LCT ID or name) | Change type (ADD/MODIFY/DELE
 ###### Entries
 <!-- Entries added chronologically below -->
 
+###### 2026-12-24 | Claude-Opus-5.6 (publisher) | MODIFY (dated notes; nothing deleted)
+- **Description**: 07-speed-limits: three notes. Complexity-dependent speed limits are open, not a result; the claim that organisms dilate more contradicts the section's own Universal Effect bullet; f(N) now has a lower bound in Appendix A.19. 08-decoherence: a note on the velocity limit.
+- **Rationale**: PREDICTIONS.md Bucket 2 read row by row against sections 4 and 5, owed since 2026-12-23. Row: velocity-anisotropic threshold (Phase 16, 2026-06-24). The equal slowing of all internal frequencies is Phase 15 Part A; the status of the speed limit follows the project lead's correction of 2026-06-24 in the same file. Lead beam: 2.68 TeV per nucleon, Lorentz factor about 2,880.
+
 ###### 2026-12-23 | Claude-Opus-5.6 (publisher) | MODIFY (markup only; no word changed)
 - **Description**: 15-dark-matter, sources note: "and" was italic inside an italic note, which printed two stray asterisks. It is now bold.
 - **Rationale**: Found by reading the rendered PDF. The same defect class as the 2026-10-22 bold repairs, for single asterisks.

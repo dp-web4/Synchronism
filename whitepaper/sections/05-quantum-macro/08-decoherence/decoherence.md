@@ -24,6 +24,8 @@
 
  Understanding macro-decoherence allows us to predict and potentially mitigate the effects of high-speed transitions on complex systems. It suggests that beyond a certain velocity, the maintenance of coherence becomes increasingly improbable, leading to a natural limit on the speed and stability of such systems.
 
+> *[NOTE 2026-12-24: "velocity" here needs a reference. If it means velocity relative to the grid, stability limits would depend on how a laboratory moves through space, and the Earth moves at about 370 km/s relative to the cosmic microwave background. The project's ledger records that reading as refuted since 2026-06-24 (PREDICTIONS.md, Bucket 2): the expected effect is at least 11 orders of magnitude above what clock and cavity experiments allow. If the limits move with the pattern, the result is ordinary special relativity and speed alone breaks nothing. The ledger entry concerns stability thresholds; applying it to the rate Γ below is the publisher's reading. Collisions and acceleration can still disrupt a pattern.]*
+
  A formal mathematical analysis of macro-decoherence is proposed in Appendix A.4, exploring the topics of:
 
  - **Complexity-Dependent Decoherence Rate:** Γ(r,t) = α|v(r,t)|C(r,t)
