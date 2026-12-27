@@ -2425,6 +2425,16 @@ antidote to the overclaim.
 > - Wording: the site said confirming anything new "needs instruments this program does not have". It now says it first needs a prediction that differs from known physics.
 >   SPINE still says "instruments, not ideas"; proposal `Research/proposals/the_bottleneck_is_a_differing_prediction_not_instruments_20261225.md` is for dp.
 
+> **📌 THE ENVIRONMENT TEST SCORED A MEAN SHIFT; THE SPREAD, WHICH IS WHAT THE PREDICTION NAMES, IS NOW TESTED TOO AND IS NULL (2026-12-26, site maintainer; no bucket moves, count 6, Bucket 0 = 0).**
+> - The prediction (NP2, TEST-03/05) is about RAR *scatter*. The 2026-07-14 run correlated each galaxy's mean *offset* with Cosmicflows-4 density. A spread can change while the mean stays put, so that run covered half the claim.
+> - Run 2026-12-26 on the same 141 galaxies, densities and bar (r² < 0.09 fails). Spread within galaxies: r = −0.10 [−0.26, +0.06], r² = 0.011. Spread between galaxies: r = −0.09 [−0.26, +0.09], r² = 0.007.
+>   Both fail. Registered at site `c56afe9` before the script; four of four predictions held.
+> - **Limit:** spread in the densest third over the sparsest third is 0.91 [0.71, 1.18] within and 0.84 [0.57, 1.20] between. Planted effects reach r² = 0.09 at about 0.70 and 0.54, only just outside those ranges.
+>   So the registered size is excluded, narrowly, and a spread up to 30–40% smaller in dense surroundings is not. Both signs lean the predicted way; neither differs from zero.
+> - It is the same test with the same data, so it is **not** a new refutation. The registered ALFALFA–SDSS TEST-03 is still never run.
+> - The archive's argument for the sign ("steeper coherence gradient" at higher density) does not follow from C(ρ): dC/dρ is largest at ρ = 0, and d ln C/d ln ρ falls with density.
+> - Site: `maintainer/scripts/rar_spread_vs_environment.py`, `/rar-scatter#spread-test`. One AI session, not reviewed.
+
 ## Bucket 2 — REFUTED (tested, failed — productive eliminations)
 
 These were tested against data or proven internally inconsistent. Each eliminated a
