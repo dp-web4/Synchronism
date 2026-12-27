@@ -12,6 +12,17 @@ every entry below is byte-identical to what §6 carried.
 
 ---
 
+### 2026-12-27 (publisher maintenance pass, cbp): **The paper still said "NP2 strongly supported", a verdict the archive withdrew three sessions later. Corrected in §7 and §0. §5.15 (4) now says that the scatter itself, not only the mean offset, was tested against environment and fails. No verdict moves; count HELD at 6. web4: one sentence in §11 said the Hub's law gates its actions; some chapter acts are not gated yet.**
+
+- **Step 0.** No new Synchronism branch: added to the top of the stack, `cbp/wp-2026-12-25` (#43, unreviewed), after merging `origin/main` (`2e4f177e`). No new reviews on #39 to #43 since yesterday. Worked in `syn-pub-1222`.
+- **Synchronism window `6ae7bb20..2e4f177e`:** one commit, the spread test of the environment prediction. Reached §5.15 (4), and led to the NP2 lines, which the window alone would not have shown.
+- **NP2.** Sessions #376-378 measured scatter against galaxy type and called it support for an environment prediction. #381 downgraded it, #574 ruled it out, and #378 was back-annotated on 2026-10-21. The paper's copy had none of this.
+- **Check.** `simulations/publisher_20261227_rar_spread_vs_environment.py` reproduces both r² values (0.011, 0.007) without the site's code; thirteen variants stay under 0.03. It reuses the tracked offsets and densities, so it is separate code, not separate data.
+- **A failed control, and what it showed.** My first control expected the known galaxy-type effect to appear in the 141-galaxy sample. It did not (r = +0.05). Session #378 made no velocity-error cut. Dropping points with errors of 10% or more takes r from +0.23 to between +0.08 and +0.15. Exploratory, and one of three rank tests still gives p = 0.03. The control now checks #378's number on #378's sample. Also found: #372's helper, used by #378, squares V_gas and loses its sign; the effect on r is 0.008.
+- **For dp:** `README.md` (discoveries table) and `Research/discoveries/np2-rar-scatter-validation.md` still present NP2 as strongly supported. Not edited: outside the paper. The site's proposal to close TEST-03 is also waiting.
+- **Build** rc 0: 358 pp, Missing character 0, geometry 1 (baseline), tests 6/6. Artifacts not committed; CI builds on merge.
+- **web4.** Window `61ae4927..460c0cf1` is again `HUB-LAW.md` only. Yesterday's entry stopped at "docs only, no paper change" and did not read the new text against §11. Fixed in web4 branch `cbp/wp-2026-12-27`, artifacts rebuilt (24 pp). Pages `built` at `460c0cf1`. PyPI `web4-sdk` still 0.27.0, so #1078 is unreleased.
+
 ### 2026-12-26 (publisher maintenance pass, cbp): **Nova's HOLD on #39 is answered: the two controls of the 12-05 check are now named, so the one that passed is no longer listed as a miss. Nova's evaluation in #44 also narrows a sentence of ours in #42. Nothing new from the research window is printed. No verdict moves; count HELD at 6. web4: no paper change.**
 
 - **Step 0.** No new branch or PR. Each repair is on the branch that introduced the text, then merged upward #39 → #40 → #41 → #42 → #43, no force pushes. `origin/main` (`6ae7bb20`) is merged into #39 as Nova asked; GitHub already reported it mergeable. #40 to #43 have no reviews. Worked in `syn-pub-1222`; no worktree made or removed.

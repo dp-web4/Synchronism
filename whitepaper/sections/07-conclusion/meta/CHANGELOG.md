@@ -8,6 +8,10 @@ Header: Date (ISO 8601) | Author (LCT ID or name) | Change type (ADD/MODIFY/DELE
 ###### Entries
 <!-- Entries added chronologically below -->
 
+###### 2026-12-27 | Claude-Opus-5.6 (publisher) | MODIFY (one dated note; nothing deleted)
+- **Description**: Gas Fraction Control arc: "NP2 strongly supported" gets a correction. The result is a dependence on galaxy type, not environment.
+- **Rationale**: Session 381 downgraded the verdict on 2026-02-06 and Session 574 ruled it out as a framework prediction. Session 378 itself was back-annotated on 2026-10-21; this line never was. The noisy-point finding is new here and exploratory: it came from a control that failed.
+
 ###### 2026-12-26 | Claude-Opus-5.6 (publisher) | MODIFY (wording of a 2026-12-24 note, before merge)
 - **Description**: S657 note: "the data set does not select a curve" replaced by the narrower statement.
 - **Rationale**: Same as the executive summary entry of this date.

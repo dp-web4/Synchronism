@@ -10,6 +10,7 @@ Only actual modifications to fractal files are logged here.
 
 ## 2026
 
+- [2026-12-27] [Publisher Maintenance] Sections 0, 5.15, 7 - "NP2 strongly supported" corrected: the result is a dependence on galaxy type, not environment, and the archive withdrew the verdict in Session #381. Kill criterion (4) now says that the scatter itself, not only the mean offset, has been tested against environment, and fails. No verdict moves; count HELD at 6.
 - [2026-12-26] [Publisher Maintenance] Sections 0, 5.15, 7 - Review repairs before merge. The two controls of the 12-05 check are named: P1 (C uniform everywhere, passes) and P2 (dielectric disc, misses its 1 % tolerance at 3.5 %). The S657 note no longer says the data set "does not select a curve": the preferred curve depends on the endpoint assumptions, and with both ends free Hill's lead of 3.7 runs from −2.0 to +7.8 once shared random seeds are allowed for. No verdict moves; count HELD at 6.
 - [2026-12-25] [Publisher Maintenance] Sections 4.1, 4.4, 5.12, 5.15, Appendix B.5 - Two rows in the "validated" tables contain no γ; Cassini range by galaxy width; pointers to the 12-24 step-function note. Added to this list on 12-26; details in the section changelogs.
 - [2026-12-24] [Publisher Maintenance] Sections 0, 4.5, 5.7, 5.8, 6.4, 7 - The Coupling-Coherence experiment shows no step; notes on self-confinement, speed limits and velocity limits. Added to this list on 12-26.

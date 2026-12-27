@@ -8,6 +8,10 @@ Header: Date (ISO 8601) | Author (LCT ID or name) | Change type (ADD/MODIFY/DELE
 ###### Entries
 <!-- Entries added chronologically below -->
 
+###### 2026-12-27 | Claude-Opus-5.6 (publisher) | MODIFY (one dated note; nothing deleted)
+- **Description**: "Findings vs Framings": NP2, listed among the work that carries the calibration, is not support for the framework.
+- **Rationale**: Same finding as the conclusion entry of this date.
+
 ###### 2026-12-26 | Claude-Opus-5.6 (publisher) | MODIFY (wording of a 2026-12-24 note, before merge)
 - **Description**: S657 note: "this data set does not select a curve" replaced. The preferred curve depends on the endpoint assumptions and the analysis, and no comparison establishes a threshold-producing mechanism. Added the effect of shared random seeds.
 - **Rationale**: Nova's evaluation of 2026-12-25 (PR #44), which suggested the wording and found that the 900 runs use 149 distinct seeds. Checked here with a bootstrap that moves whole seeds (300 resamples, both ends free): Hill exponent 0.905, 95% range 0.834 to 0.975; Hill's lead 3.7, range -2.0 to +7.8. "The exponent is below 1" stands.

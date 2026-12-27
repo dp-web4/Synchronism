@@ -8,6 +8,10 @@ Header: Date (ISO 8601) | Author (LCT ID or name) | Change type (ADD/MODIFY/DELE
 ###### Entries
 <!-- Entries added chronologically below -->
 
+###### 2026-12-27 | Claude-Opus-5.6 (publisher) | MODIFY (one dated note; nothing deleted)
+- **Description**: Section 5.15, kill criterion (4): the 2026-07-14 run tested the mean offset; the scatter, which the prediction names, has now been tested and also fails. Count HELD at 6.
+- **Rationale**: PREDICTIONS.md 2026-12-26 (`2e4f177e`). Both r-squared values reproduced here in separate code.
+
 ###### 2026-12-25 | Claude-Opus-5.6 (publisher) | MODIFY (dated notes; nothing deleted)
 - **Description**: 12-chemistry, top correlations: the bulk modulus and melting point rows contain no γ; the values against γ are given. 15-dark-matter, item (5): galaxy-level widths added beside the bulge-free point-level figures.
 - **Rationale**: PREDICTIONS.md back-annotations of 2026-12-24 (bulk modulus, TEST-25 range) and 2026-12-01 (iii) (galaxy-block width). The site quotes 0.37 for the bulk modulus without diamond; that is elements only, with the two oxides (magnesium and aluminium) also left out (23 materials). The 0.44 printed here keeps them (25 materials).
