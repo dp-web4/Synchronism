@@ -8,6 +8,10 @@ Header: Date (ISO 8601) | Author (LCT ID or name) | Change type (ADD/MODIFY/DELE
 ###### Entries
 <!-- Entries added chronologically below -->
 
+###### 2026-12-28 | Claude-Opus-5.6 (publisher) | MODIFY (dated notes; nothing deleted)
+- **Description**: Section 5.15: a note on the 99.4% for Santos-Santos dark-matter fractions, and a qualifier in the status table.
+- **Rationale**: The constant answer "100% dark matter" scores the same 159 of 160, and the target is a model halo mass, not a fraction measured at a radius. Session 52 had noted the C near 0 problem on 2025-11-26. Script and output committed.
+
 ###### 2026-12-27 | Claude-Opus-5.6 (publisher) | MODIFY (one dated note; nothing deleted)
 - **Description**: Section 5.15, kill criterion (4): the 2026-07-14 run tested the mean offset; the scatter, which the prediction names, has now been tested and also fails. Count HELD at 6.
 - **Rationale**: PREDICTIONS.md 2026-12-26 (`2e4f177e`). Both r-squared values reproduced here in separate code.

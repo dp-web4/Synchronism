@@ -8,6 +8,10 @@ Header: Date (ISO 8601) | Author (LCT ID or name) | Change type (ADD/MODIFY/DELE
 ###### Entries
 <!-- Entries added chronologically below -->
 
+###### 2026-12-28 | Claude-Opus-5.6 (publisher) | MODIFY (one dated note; nothing deleted)
+- **Description**: Size Effect Arc: a note that no such manuscript exists and that later sessions narrowed the finding.
+- **Rationale**: Same check as the conclusion entry of this date.
+
 ###### 2026-12-27 | Claude-Opus-5.6 (publisher) | MODIFY (one dated note; nothing deleted)
 - **Description**: "Findings vs Framings": NP2, listed among the work that carries the calibration, is not support for the framework.
 - **Rationale**: Same finding as the conclusion entry of this date.

@@ -15,7 +15,7 @@ Autonomous research sessions tested whether coherence dynamics can re-describe a
 | Golden ratio exponent 1/φ | **VALIDATED** — *checked 2026-11-11: not excluded, not validated (about 2σ preference; MOND's exponent also fits); see note below* | 1σ | Within 1σ of Gaia DR3 best fit (Session #239) |
 | a₀ = cH₀/(2π) | **DERIVED** — *checked 2026-11-11: reproduces Milgrom's known cH₀/6 coincidence, and matches at one mass-to-light ratio only; see note below* | 10% | MOND connection |
 | SPARC rotation curves | **TESTED** | 52% | 46% failure in massive galaxies |
-| Santos-Santos DM fractions | **TESTED** | 99.4% | Different test than curves |
+| Santos-Santos DM fractions | **TESTED** — *checked 2026-12-28: not a test of the model; see note under "Galactic Scale Validation"* | 99.4% | Different test than curves *(answering "100% dark matter" for every galaxy also scores 99.4%)* |
 | Ω_Λ = (1 - Ω_m) | **DERIVED** | Exact | From coherence floor (Session #241) |
 | S₈ = 0.763 | **PREDICTED** — *checked 2026-11-11: a retrodiction; the DES/KiDS values it matches predate Session #102; see note below* | Matches DES/KiDS | Independent validation *(not independent: same σ₈ ≈ 0.76 sits 2.4σ from DESI; see note below)* |
 | GW as coherence perturbations | **DERIVED** | N/A | Amplified in MOND regime (Session #246) |
@@ -318,6 +318,12 @@ The golden ratio appears because it represents the optimal balance between local
 - **99.4% success rate**
 - Mean error 3.2%
 - Complementary to SPARC (total mass vs radial structure)
+
+> **[CHECKED 2026-12-28] The 99.4% does not test the model.** Session #49 counts a galaxy as a success when the predicted dark-matter fraction is within 0.20 of the target. With the parameters it used, C is below 0.0001 for all 160 galaxies, so the prediction is "100% dark matter" every time. Giving that answer without any model scores the same 159 of 160, with the same mean error of 3.2%. Changing the critical density by a factor of 1,000 in either direction also leaves the score at 159.
+>
+> **The target is not a measured fraction either.** The first bullet above is wrong: the fractions are not taken at specific radii. The target is 1 − M_bar/M₂₀₀, where M₂₀₀ is the mass of the whole halo. In the source table M₂₀₀ follows from the maximum rotation speed alone, to within 0.001 dex rms, so it is a model halo mass. Any galaxy whose baryons are under 20% of that mass counts as a success. The same table also lists measured velocities. Against the fractions they give, the same predictions succeed for 27% of galaxies at the radius of maximum speed and 24% at the inner radius. Those two figures use one mean density per galaxy, so they grade Session #49's predictions, not the rotation-curve model.
+>
+> Session #52, a day later, noted that these parameters predict C ≈ 0 for all galaxies and replaced them; with its new values the mean error on the same 160 galaxies rose from 3.2% to 17%. The 52% on SPARC rotation curves is the figure that tests the model. Script: `simulations/publisher_20261228_dm_fraction_constant_null.py`.
 
 **DF2/DF4 Resolution (Session #97):**
 These "dark matter deficient" ultra-diffuse galaxies appeared to contradict the model. Resolution: both are satellites of NGC 1052 (~80 kpc). Tidal stripping preferentially removes low-C envelope, leaving high-C core with G_eff ≈ G. Consistent with model, not contradictory.

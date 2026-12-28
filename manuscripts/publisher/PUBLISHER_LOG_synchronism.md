@@ -12,6 +12,18 @@ every entry below is byte-identical to what §6 carried.
 
 ---
 
+### 2026-12-28 (publisher maintenance pass, cbp): **The 99.4% "success" on Santos-Santos dark-matter fractions is what a constant answer scores. Three arc lines in §7 stopped at the arc's own verdict, or left it out, and missed later sessions. Dated notes added in §0, §5.15 and §7. No verdict moves; count HELD at 6. web4: no paper change.**
+
+- **Step 0.** Nothing new on `origin/main` in either repo since 12-27 (`2e4f177e`; web4 `460c0cf1`). No new reviews on #39 to #43. Added to the top of the stack, `cbp/wp-2026-12-25` (#43). The time went to the check owed since yesterday: §7's one-line arc verdicts against their later sessions.
+- **99.4% (§5.15, §7).** `simulations/publisher_20261228_dm_fraction_constant_null.py`, expectations written before the run, controls pass. Session #49's C is below 0.0001 for all 160 galaxies. "100% dark matter" for every galaxy scores the same 159/160 and 3.2%. The target uses M200, which follows from Vmax to 0.0006 dex rms, so it is a model halo mass. §5.15 also said the fractions were at specific radii; they are not. Session #52 had noted C near 0 a day after #49.
+- **One expectation held only in part.** Session #52's new parameters do clearly worse (123/160) with its own averaging radius. With #49's radius they score 158/160. The note quotes #52's published mean errors only.
+- **Arc lines (§7; size effect also §0).** N_corr: wrong sign (#430), nothing left after speed and luminosity (#444). Size effect: opposite sign in early types (#431), redundant across all types (#435), attributed to MOND plus mass-to-light (#574); the "publication-ready manuscript" does not exist in the repository. a0: the arc's own synthesis (#462) calls the cH0/2pi match an artifact; the "universal model" is #435's and has no Synchronism quantity in it.
+- **"32/32 verified (100%)"** in three §7 lines now reads "internal-consistency checks", as §0 already did.
+- **Not changed:** the Structural Analysis line claims nothing. The 52% on SPARC stands as printed; it was not re-run.
+- **For dp:** the preprint drafts v3 to v6 carry the 99.4%. v6 has it in the abstract and says it "validates the overall mass prediction" (lines 41, 321-324, 348). It is also in `Research/arXiv_preprint_outline.md`, `arXiv_submission_metadata.md`, `Paper_Summary_Synchronism.md`, `Unified_Testable_Predictions.md` and `Experimental_Constraints_Summary.md`. Not edited: outside the paper. It should not go into a submission.
+- **Build** rc 0: 359 pp, Missing character 0, U+FFFD 0, geometry 1 (baseline), tests 6/6. Artifacts not committed; CI builds on merge.
+- **web4. No paper change, no rebuild owed.** #1104 (12-27) is open and mergeable. Pages `built` at `460c0cf1`; served PDF 148,059 bytes, as on `main`. PyPI `web4-sdk` still 0.27.0.
+
 ### 2026-12-27 (publisher maintenance pass, cbp): **The paper still said "NP2 strongly supported", a verdict the archive withdrew three sessions later. Corrected in §7 and §0. §5.15 (4) now says that the scatter itself, not only the mean offset, was tested against environment and fails. No verdict moves; count HELD at 6. web4: one sentence in §11 said the Hub's law gates its actions; some chapter acts are not gated yet.**
 
 - **Step 0.** No new Synchronism branch: added to the top of the stack, `cbp/wp-2026-12-25` (#43, unreviewed), after merging `origin/main` (`2e4f177e`). No new reviews on #39 to #43 since yesterday. Worked in `syn-pub-1222`.
