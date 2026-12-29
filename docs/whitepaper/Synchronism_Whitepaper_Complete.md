@@ -42,7 +42,19 @@ This is a **cross-scale feedback hypothesis**, not a claim that every coherent a
 
 **What Synchronism Is (and Isn't)** *(2026-05-15 reframing in response to external review by Kimi 2.6 — see `forum/kimi/kimi_2_6_review.md`)*
 
-Synchronism is a **single-observer, CFD-like model of the physical universe**. Reality is modeled as a discrete-time computational-fluid-dynamics substrate on a Planck-scale grid: a *reified* field ("Intent") flows, **saturation** resistance forms the walls that let stable patterns hold, and **entities are recurring patterns** of the field — not objects *in* it. There is no privileged observer standing outside reality collapsing it; an observer is **another recurring pattern**, and what physics calls "measurement" is **synchronization** (phase-locking between observer-pattern and observed-pattern), **not collapse**. That single move is the framework's distinctive contribution. (See [SPINE.md](https://github.com/dp-web4/Synchronism/blob/main/SPINE.md) "The one move".)
+Synchronism is a **single-observer, CFD-like model of the physical universe**. Reality is modeled as a discrete-time computational-fluid-dynamics substrate on a Planck-scale grid: a *reified* field ("Intent") flows, **saturation** resistance forms the walls that let stable patterns hold, and **entities are recurring patterns** of the field — not objects *in* it.
+
+**One observer, many witnesses**
+
+The universe itself is the one observer. Its singular, all-encompassing Markov Relevancy Horizon (MRH) includes every interaction at every scale. Nothing stands outside it to watch.
+
+Within the universe, a witness is an emergent pattern participating in the same dynamics it witnesses. Each witness interacts within its own fractal MRH. A pattern at one scale can itself participate in a pattern at another scale.
+
+In this vocabulary, objectivity requires taking everything into account. At a witness's scale, abstraction necessarily leaves detail out. A witness's perspective is therefore subjective by definition.
+
+Count the turns of a paddle wheel in a stream. Two people can agree exactly on the count. Could either reconstruct every ripple from that number? A partial account can be accurate. Even this whitepaper is a witness's abstraction.
+
+Synchronism proposes synchronization between patterns as one way to describe measurement. This is an interpretation to test. See [SPINE](https://github.com/dp-web4/Synchronism/blob/main/SPINE.md) and [FUNDAMENTALS](https://github.com/dp-web4/Synchronism/blob/main/FUNDAMENTALS.md#one-observer-many-witnesses).
 
 Downstream of that move, Synchronism can also be read as **a systems-theoretic framework that uses information-theoretic tools (correlation, coherence, entropy) to describe emergence across scales** — the emergence-theoretic analog of what category theory does for mathematics, or what cybernetics attempted for systems. But the systems-theoretic gloss is the *consequence*; the single-observer / CFD ontology is the *premise*.
 
@@ -98,9 +110,9 @@ Synchronism is a computational model of reality built on pattern dynamics rather
 
 **The Core Premise**
 
-Anthropocentric science places the observer at the center—measurement "collapses" quantum states, simultaneity is observer-dependent, consciousness is privileged. This is the geocentric view: reality revolving around human perception.
+Must a person watch a detector for it to register an interaction? In this model the detector is already a witness. A person reading the record later is another witness.
 
-Synchronism proposes the heliocentric alternative: patterns cycle independently of observation. What we call "observation" is just synchronization timing with ongoing processes. No mysteries—just different synchronization rates revealing different aspects of unchanging pattern dynamics.
+The Copernican wager is that some puzzles arise when we grant a local witness a privileged position. The analogy motivates a change in perspective. It cannot decide which physical mechanism works.
 
 **Intent as Reification**
 
@@ -201,7 +213,7 @@ This IS what we experience as "gravitational attraction." Not a force pulling, b
 - **Quantum Computing Arc (Sessions #266-270):** Gates expressed as coherence operations. **Born rule derivation** from coherence conservation **is an internal-consistency derivation from Synchronism postulates** — it reproduces the rule, it does not predict a deviation from it. Quantum speedup re-described as coherent parallelism in Synchronism vocabulary.
 - **Thermodynamics Arc (Sessions #271-274):** **Carnot efficiency derivation** from coherence conservation — same status: internal-consistency reproduction of a known result, not a novel prediction. Entropy = coherence dispersion is a vocabulary mapping.
 - **Cosmology Arc (Sessions #275-279):** Big Bang as maximum coherence (C=1), dark energy as coherence floor, galaxy formation from gradients, heat death as equilibrium. *Framing*, not derivation; cosmology regime reduces to MOND per S637. See [Cosmology Arc Summary](https://github.com/dp-web4/Synchronism/blob/main/Research/Cosmology_Arc_Summary.md).
-- **Consciousness Arc (Sessions #280-282):** *Framing* — Observer described as self-referential coherence concentrator; Qualia described as coherence resonance patterns. "Hard Problem dissolves" is an **identity claim** ("phase patterns ARE experience"), philosophically defensible (form of structural realism) but **not** an empirical resolution — the dissolution is by definitional fiat, not by explanatory mechanism. Predictions P280.1, P282.4, P282.6 await empirical validation; none yet tested. See [Session #282](https://github.com/dp-web4/Synchronism/blob/main/Research/Session282_Qualia_Coherence.md), [Section 5.13](#513-life--cognition).
+- **Consciousness Arc (Sessions #280-282):** *Framing* — Session #280's “observer” describes a proposed self-modeling witness; Qualia described as coherence resonance patterns. "Hard Problem dissolves" is an **identity claim** ("phase patterns ARE experience"), philosophically defensible (form of structural realism) but **not** an empirical resolution — the dissolution is by definitional fiat, not by explanatory mechanism. Predictions P280.1, P282.4, P282.6 await empirical validation; none yet tested. See [Session #282](https://github.com/dp-web4/Synchronism/blob/main/Research/Session282_Qualia_Coherence.md), [Section 5.13](#513-life--cognition).
 - **Chemistry Framework (2,679 sessions):** **phenomenon-type inventory reaching 2,534 at γ~1** *(corrected 2026-08-22 from “1,913”: that figure is the running counter at Session #2050, and the counter is `sessions − 137` identically — 824/824 (type, session) pairs in `Framework_Summary.md`, zero exceptions. It restates the session count and is not independent evidence of breadth. See §5.12.)*. Two orthogonal coherence channels discovered (Electronic vs Phononic). Spans nuclear to biological to classical scales. Top correlations: r=0.982 (sound velocity), r=0.979 (electronegativity), r=0.956 (atomic volume). Phase 2 (#1-2671) concluded with four-regime framework; Phase 3 (CFD cross-pollination, N-S↔Debye equivalence) complete; Phase 4 (KSS viscosity bound, Lindemann-KSS, structural entity criterion, allotrope deconfounding, Cooper pair classification) **closed** — 3 genuine contributions, 3 vocabulary mappings, 4 productive failures. Chemistry track conclusion: Synchronism is reparametrization of Debye model. **Caveats (S647 + S651, 2026-05-08/10):** the load-bearing r values are being compared against an *implicit* null of r=0 (random); the *relevant* null is r(polynomial in Z) or r(generic 2-parameter tanh), both expected at r ≈ 0.95+ on textbook monotonic-with-Z data. [**CHECKED 2026-11-02:** over the sampled Z = 1–54 values the best monotone function of Z fits electronegativity at r = 0.33, contradicting a universal r ≈ 0.95+ claim. The chemistry-row Z-null remains unmeasured; its row selection is unpublished. The verdict rests on S669's γ_phonon ≡ 2T/θ_D, not on this null. Full note at S651.] [**UPDATE 2026-11-03:** the real-row Z-null has since been run. On the 10 property rows recoverable from the session scripts (#80, #109, #110, #114, #115, #118; n = 19–33 per row, Z = 3–82) it fails: |r(P, Z)| ≤ 0.53 (linear, √Z and ln Z) and quadratic-in-Z R ≤ 0.51, against framework r = 0.60–0.98 (site explorer, pre-registered, back-annotation `5709b579`; re-run by the Publisher 2026-11-03, output identical). The high r values are identities, not a Z trend: r(P, 1/γ_phonon) ≡ r(P, θ_D), and γ_optical = IE_ref/IE, so the optical rows are correlations with ionization energy. See Appendix B.2.] The interesting figure is **Δr = r(Synchronism) − r(best monotonic null)**. Compounded with the Method 2 / 3 self-correlation paths (S647), best estimate is **tie or marginal win** until Δr is computed and documented. See [Framework Summary](https://github.com/dp-web4/Synchronism/blob/main/Research/Chemistry/Framework_Summary.md), [Section 5.12](#512-chemistry).
 - **Dark matter/energy:** 175 SPARC galaxies tested (52% success, 81.8% on dwarfs). MOND-Synchronism *relabeling*: a₀ = cH₀/(2π); Ω_Λ derivation from coherence floor is **internal-consistency reproduction** of a known dimensional combination, not a novel prediction (sharpened 2026-08-11: C₀ = Ω_m is forced identically by the Friedmann calibration, so Ω_Λ = 1 − Ω_m is an identity, not an emergence — see §5.15 erratum). **SPARC Capstone (#526-578) update: MOND + M/L corrections explain all RAR variance; no uniquely-Synchronism predictions confirmed.** Further refined by S635 (cosmology scorecard: 0 novel-unfalsified) → S637 (cosmology regime reduces to MOND in testable regime — predicted Δσ_int ≈ 0.00016 dex, ~120× below SPARC floor) → S654 (zero active discriminators against MOND+EFE within current measurement precision). See [Section 5.15](#515-dark-matter-dark-energy-and-coherence).
 - **Cross-domain validation:** Gnosis neural architecture (arXiv:2512.20578) independently uses γ = 2—same coherence physics appearing without explicit design.
@@ -216,7 +228,7 @@ This IS what we experience as "gravitational attraction." Not a force pulling, b
 - **CDM Discrimination Arc (#604-610):** σ_int = 0.086 ± 0.003 dex — exactly CDM prediction (z=+0.5). MOND rejected at 32σ in optimal subsample. Self-corrected from premature "below CDM" claim (S606→S609). INCONCLUSIVE overall — BIG-SPARC required. 41st complete arc. [**CHECKED 2026-10-24:** σ_int = 0.086 is not a BTFR scatter. It is the residual of log M_b regressed on five predictors, three of which are built from M_b's own ingredients (i-band L, both stellar-mass estimates, f_gas). Shuffling or dropping log V gives 0.0870 against 0.0864, so velocity contributes 0.0006 dex. Durbala's Taylor masses are the Taylor+2011 colour formula, so the target is a closed-form function of four of the five predictors (rebuilt without a fit to 0.0037 dex on the 677), and 0.086 is the linearisation error of that identity. Both verdicts above ("exactly CDM", "MOND rejected at 32σ") compare a photometric-estimator residual with a dynamical prediction and carry no content; the BIG-SPARC forecast inherits the same estimator. The like-for-like plain inverse BTFR on the same 677 is σ_int = 0.073 ± 0.002 dex in log V (an upper bound), against 0.064 (abundance matching, Desmond 2017) and 0.029 (SPARC): not tighter than ΛCDM, and on W50 widths not discriminating in either direction. Both control scripts re-executed in this pass (synchronism-site PREREG `b134d0f`; archive back-annotation `379b3b7f`). A CDM-vs-MOND result, not this framework's ledger: refutation count unchanged. Text above unchanged.]
 - **OQ007 Fractal Coherence Bridge (#611-614):** Tested whether C(ρ) constitutes predictive theory across scales. **NEGATIVE verdict**: 0/7 scale boundaries predicted, all ρ_crit values fitted/imported. C(ρ) is descriptive language, not explanatory framework. 42nd complete arc. Coherence ontology deferred indefinitely.
 - **Final Accounting (#615):** 47 genuine contributions from ~3,302 sessions (1.4% discovery rate) **under #615's own classifier — this figure is disputed and should not be quoted on its own** (see #634 below: the canonical strict inventory, S582, documents **30**; 47 is a ~57% overcount). 0 original predictions confirmed. All arcs closed. 2,036/2,036 tests passing. Wrong theories led to right questions.
-- **CFD Reframing (2026-03-08):** Saturation resistance R(I) identified as nonlinear viscosity (shear-thinning power-law). Intent dynamics = incompressible N-S exactly. Madelung transformation shows Schrödinger = inviscid N-S at quantum scale; quantum-to-classical transition = viscosity onset from decoherence. CRT analogy upgraded: simultaneity is a construction of the observer's temporal MRH, not a fact of the grid. Scale-invariant N-S parameter table across Planck/quantum/classical/neural/social/cosmological scales. Consciousness threshold reframed as critical Reynolds number for self-similar turbulence — testable, not stipulated. Full doc: `Research/CFD_Reframing_NS_Scale_Invariance.md`.
+- **CFD Reframing (2026-03-08):** Saturation resistance R(I) identified as nonlinear viscosity (shear-thinning power-law). Intent dynamics = incompressible N-S exactly. Madelung transformation shows Schrödinger = inviscid N-S at quantum scale; quantum-to-classical transition = viscosity onset from decoherence. CRT analogy upgraded: simultaneity is a construction of the witness's temporal MRH, not a fact of the grid. Scale-invariant N-S parameter table across Planck/quantum/classical/neural/social/cosmological scales. Consciousness threshold reframed as critical Reynolds number for self-similar turbulence — testable, not stipulated. Full doc: `Research/CFD_Reframing_NS_Scale_Invariance.md`.
 - **η Framework Audit (#616):** ALL 4 Synchronism tracks confirmed as reparametrizations of known physics. η ≡ Abrikosov-Gorkov pair-breaking efficiency (1960). T_c formula wrong 6.5× for YBCO (607 K predicted vs 93 K actual). 1 genuine contribution (pair-breaking efficiency as materials design target). Running total: **31 under the canonical strict criteria (S582's 30 + 1)**, or 48 under #615's more lenient classifier, from ~3,308 sessions — the two classifiers have never been reconciled, so the strict figure is the one to quote. 2,045/2,045 tests passing.
 - **Framework Stress Test (#617-628):** S617 proves transfer rule gives diffusion not N-S (1-DOF, no inertia, no independent momentum). S618 identifies three structural incompatibilities: conservation requires 2-DOF, density-dependent viscosity does NOT create waveguides, P = I_max - I gives imaginary sound speed (c² < 0). S619 proves No-Go Theorem: no barotropic fluid from R(I) can produce both gravitational attraction AND wave propagation; cosmological prediction refuted (eternal deceleration). S620: vocabulary audit reveals 7/10 core concepts require phase but mathematics has zero phase — every fix converges to standard QM/QCD/RG. S621: structural prediction barrier — Intent is pre-mathematical (unfalsifiable), transfer rule is post-falsification (unconstrained). Zero "translation-resistant" concepts. S622: minimum complexity theorem proven — gravity + cosmic acceleration requires ≥2 irreducible ingredients; discrete alternative produces vacuum catastrophe (10¹²² overestimate). S623: computational triviality — framework substrate can't compute. S624: monotonicity constraint — fixes only 1/6 failures. S625: coherence-oscillation spatial-temporal exclusion, 1-DOF impossibility. S626: MRH vs nearest-neighbor — first internal framework contradiction. S627: demolition synthesis capstone — 16 independent proofs, 9 structural impossibilities. S628: final audit — no testable claims remain. Arc **COMPLETE** (12 sessions).
 - **Post-Demolition Coda (#629-631):** S629: π-analogy probe — tested k_crit as candidate universal dimensionless invariant. Result: k_crit varies across dimensions (1D–3D) and n (1–4), range 0.20–0.68, with no convergent value. Intent fails the π structural test (no specific value, no derivation from structure). S630: WAKE stop-note — trigger fired unchanged, no new content. Productive silence re-entered (no manufactured research). S631: **First pre-committed kill criterion triggered.** Site-visitor audit surfaced two archive-vs-site disconnects: (1) TEST-09 BTFR n ≈ 2.2 refuted by Lelli+2019 observation n = 3.85 ± 0.09; |Δn| = 1.65 exceeds pre-committed kill (0.3) by 5.5×. Session #48 itself labeled the derivation "not rigorous" — never surfaced for 583 sessions. (2) A = 4π/(α²GR₀²): α is fiducial (α = 1.0 per Session #66), not the fine-structure constant; site labeling invited a stronger reading than the archive supports. Both errors resolved from archive, no new physics required. Distinct failure mode from S617-628: public-claim/archive disconnects that internal-physics audits do not catch.
@@ -275,7 +287,7 @@ External consensus across multiple cold reviews: the **methodology** is the proj
 
 **The Invitation**
 
-This document presents a radical alternative to observer-based physics. Not compatible with anthropocentric science—orthogonal to it. Like heliocentrism didn't refine epicycles but made them irrelevant, Synchronism doesn't refine measurement paradoxes—it makes the observer premise secondary to pattern dynamics.
+The question is how far a local account can take us. Which features of a record come from the pattern, which from the witness, and which from the interaction between them?
 
 Read with skepticism. Demand rigor. Accept nothing on authority. Ask: "Is this less wrong than what we have?" not "Is this true?"
 
@@ -289,7 +301,7 @@ Read with skepticism. Demand rigor. Accept nothing on authority. Ask: "Is this l
 
 **Framing note** *(2026-05-15, response to external review by Kimi 2.6 — `forum/kimi/kimi_2_6_review.md`)*
 
-Synchronism is best understood as a **single-observer, CFD-like model of the physical universe**: reality modeled as a discrete-time computational-fluid substrate on a Planck-scale grid, where a *reified* field ("Intent") flows, **saturation** forms the walls that let stable patterns hold (with a caveat: **monotonic** saturation alone is *not sufficient* for self-confined particle-like patterns — CA Stage 1, 2026-06-22, showed those require a *focusing* nonlinearity; see [`explorations/2026-06-22-phase1-stage1-localized-oscillation-result.md`](https://github.com/dp-web4/Synchronism/blob/main/explorations/2026-06-22-phase1-stage1-localized-oscillation-result.md)), **entities are recurring patterns** of the field, and what physics calls "measurement" is **synchronization** between an observer-pattern and an observed-pattern (phase-locking, not collapse). That single-observer ontology is the distinctive contribution. Downstream of it, the framework can also be read as **a systems-theoretic framework that uses information-theoretic tools to describe emergence across scales** — the **emergence-theoretic analog** of what category theory does for mathematics, or what cybernetics attempted for systems — but that systems-theoretic gloss is the consequence, not the premise. It is **not** a physics theory that supersedes or unifies GR and QFT.
+Synchronism is best understood as a **single-observer, CFD-like model of the physical universe**: reality modeled as a discrete-time computational-fluid substrate on a Planck-scale grid, where a *reified* field ("Intent") flows, **saturation** forms the walls that let stable patterns hold (with a caveat: **monotonic** saturation alone is *not sufficient* for self-confined particle-like patterns — CA Stage 1, 2026-06-22, showed those require a *focusing* nonlinearity; see [`explorations/2026-06-22-phase1-stage1-localized-oscillation-result.md`](https://github.com/dp-web4/Synchronism/blob/main/explorations/2026-06-22-phase1-stage1-localized-oscillation-result.md)), **entities are recurring patterns** of the field, and what physics calls "measurement" is proposed to involve **synchronization** between a witness and another pattern. The universe itself is the one observer. Every local participant is a witness. Starting from those premises, the framework can also be read as **a systems-theoretic framework that uses information-theoretic tools to describe emergence across scales** — the **emergence-theoretic analog** of what category theory does for mathematics, or what cybernetics attempted for systems — but that systems-theoretic gloss is the consequence, not the premise. It is **not** a physics theory that supersedes or unifies GR and QFT.
 
 **The distinctive contribution has zero confirmed *physics* predictions — and that is not a refutation.** The ledger ([PREDICTIONS.md](https://github.com/dp-web4/Synchronism/blob/main/PREDICTIONS.md)) reads "zero confirmed novel predictions" because the lab has no instruments of its own; every physics "test" here is a reanalysis of data others collected for other purposes, which can *refute a derivation* but cannot *confirm a novel prediction*. The physics is **untested for lack of instruments, not refuted on the merits** — *unconfirmed ≠ wrong; untested ≠ refuted*. This makes Synchronism an **invitation**: two flagship tests (entanglement-as-phase-synchronization; "time dilation"-as-instrument-effect) would matter well beyond it if a lab ran them. See [SPINE.md](https://github.com/dp-web4/Synchronism/blob/main/SPINE.md) §"An invitation". (On the *applied* axis — MRH→Web4, coherence→SAGE, fractal societies→hestia/the hub — the same ontology is already load-bearing in running code; the two axes are distinct and both honest.)
 
@@ -303,7 +315,7 @@ Synchronism begins with a fundamental acknowledgment: all models of reality are 
 
 **The Anthropocentric Premise**
 
-All human knowledge systems share a common foundation: the anthropocentric premise. Human science, from quantum mechanics to relativity, places the "observer" as a fundamental concept. This is the geocentric view of reality—humans at the center, with increasingly complex mechanisms (epicycles) constructed to explain observed phenomena while preserving the centrality of human observation.
+What changes when we stop treating a local perspective as the perspective of the whole? A scientist, a detector and the system it measures all participate in the world that physics describes.
 
 **The Epicycle Precision**
 
@@ -313,31 +325,21 @@ The same tell applies at every scale. Quantum mechanics, Newtonian gravity, and 
 
 Synchronism's reason for existence is the wager that observer-centric physics is epicycles—on all scales: quantum, Newtonian, galactic, cosmological. Such frameworks are very useful for predicting what an observer might observe; they are not descriptive of what is actually happening. A wager of this shape owes a parallax: prospective, registered observations that would distinguish a description from a viewport calibration (the current registered bets live in [PREDICTIONS.md](https://github.com/dp-web4/Synchronism/blob/main/PREDICTIONS.md)).
 
-**Anthropocentric Science (Geocentric View):**
-- Observer as fundamental to reality
-- Measurement "collapses" quantum states
-- Observer-dependent simultaneity in relativity
-- Consciousness as privileged or special
-- "Mysteries" requiring ever-more complex explanations
+**Two uses of the word observer**
 
-**Synchronism (Heliocentric View):**
-- Patterns cycle independently of observation
-- Witnessing is synchronization with existing cycles
-- No privileged observers—all entities are pattern interactions
-- Consciousness as emergent pattern like any other
-- "Mysteries" dissolve through paradigm shift, not added complexity
+Physics often calls a person, an instrument or a reference frame an *observer*. We keep established expressions such as *observer-dependent simultaneity*. When speaking in Synchronism's own terms, we call a local participant a *witness*. The one observer is the universe itself.
 
-Just as heliocentrism didn't refine epicycles but made them irrelevant, Synchronism doesn't refine observer-based physics—it makes the observer premise itself secondary to pattern dynamics.
+This distinction carries no claim that all physicists assign consciousness a special role. The wager concerns the limits of local descriptions, including our own.
 
 **The CRT Analogy: Measurement as Synchronization**
 
-Consider a CRT (Cathode Ray Tube) display. An electron beam continuously scans across a phosphor screen. When you observe it at human frame rates (~30 Hz), you see a stable picture. Speed up your observation and the picture flickers, breaks into bands. Observe at pixel-duration timing and you see a single moving dot at unpredictable locations.
+Consider a CRT (Cathode Ray Tube) display. An electron beam continuously scans across a phosphor screen. At a typical viewing distance and a suitable refresh rate, you see a stable picture. Speed up your observation and the picture flickers, breaks into bands. Observe at pixel-duration timing and you see a single moving dot at unpredictable locations.
 
-**Nothing about the screen changed.** Only your synchronization timing with the ongoing process changed.
+In this example, changing the sampling interval leaves the screen's drive unchanged.
 
-Anthropocentric physics treats this as mysterious: "How does observation affect what we see?" Synchronism reveals it as trivial: patterns cycle continuously; what you witness depends on when/how you synchronize with them.
+Now put a wheel in a stream to measure the current. The wheel leaves a wake. Whether sampling changes what is sampled depends on the physical interaction.
 
-*Precision note: The CRT's electron beam scans sequentially — this is the correct description of the CRT device. The Planck grid itself updates in parallel: all cells evaluate tensions simultaneously and step forward together. The CRT analogy describes how observers sample a fast-cycling process, not how the substrate updates.*
+*Precision note: The CRT's electron beam scans sequentially — this is the correct description of the CRT device. The Planck grid itself updates in parallel: all cells evaluate tensions simultaneously and step forward together. The CRT analogy describes how witnesses sample a fast-cycling process, not how the substrate updates.*
 
 **The Pendulum Clock Analogy: Instrument Effects vs. Reality**
 
@@ -367,19 +369,11 @@ Think of Intent as a variable in a computer program: it represents something dee
 
 Synchronism proposes a non-anthropocentric foundation from which quantum mechanics, relativity, consciousness, and other phenomena emerge as observer-dependent interpretations. It is broad but incomplete, acknowledging its status as a model—a useful fiction that may be "less wrong" than anthropocentric frameworks for certain mysteries.
 
-**Beyond Multiple Observers**
+**One observer, many witnesses**
 
-Synchronism models reality from a single reference frame—not because there is a privileged observer, but because the model describes pattern dynamics directly rather than through observer-dependent measurements.
+The universe has one all-encompassing MRH. Each witness within it has a fractal MRH shaped by its interactions. A detector can register a photon. A person can read the detector. Those are two interactions with different horizons.
 
-**Pattern Dynamics vs. Observer Effects:**
-- Anthropocentric physics: Multiple observers with conflicting measurements require reconciliation
-- Synchronism: Patterns cycle independently; "observers" are just other patterns synchronizing
-
-**Witnessing Without Observation:**
-What anthropocentric models call "observation" (implying consciousness and measurement affecting reality), Synchronism calls "witnessing" (pattern synchronization). A witness is itself an intent pattern interacting with other patterns—not separate from reality, but part of the same pattern dynamics.
-
-**No Absolute Simultaneity Claim:**
-Synchronism's single-frame approach is a modeling choice for computational tractability, not a claim about absolute time. Observer-dependent effects in relativity emerge at appropriate scales—they are real measured phenomena. Synchronism simply proposes a deeper substrate where these emerge from pattern dynamics rather than being fundamental.
+A modeler can choose a single coordinate frame and specify a common update rule. Those are choices about representation. The observer in the single-observer model is the universe itself. Choosing a frame establishes neither absolute simultaneity nor access to every detail. The model still has to account for measured relativistic effects.
 
 **Limitations and Perspectives**
 
@@ -407,17 +401,17 @@ None of these axioms can be proven from first principles. They are articles of f
 
 The most pervasive unexamined axiom in human knowledge is anthropocentrism: the assumption that human perception, consciousness, and observation are somehow fundamental to reality. This manifests as:
 
-- **In Physics**: The "observer" as a fundamental concept (QM measurement, relativistic frames)
+- **In Physics**: Mistaking the scope of a particular measurement for the scope of reality
 - **In Philosophy**: Consciousness as the primary mystery requiring explanation
 - **In Religion**: Human purpose or divine attention as central
 
-Synchronism challenges this axiom. What if reality operates entirely independent of human (or any) observation? What if the "observer" premise is the epicycle we've been preserving?
+Synchronism asks what changes when human perception is treated as one form of witnessing among many.
 
 **Contextual Validity: The Elephant Parable**
 
 The ancient parable of six blind men touching different parts of an elephant—one feels a leg (pillar), another the trunk (rope), another the ear (fan)—illustrates a key principle: each witness's model is valid *within their Markov Relevancy Horizon*.
 
-The man touching the leg isn't wrong about experiencing something pillar-like. His model is complete and accurate for his interaction boundary. He's only wrong if he claims universal knowledge beyond his MRH.
+The man touching a leg has a reason to describe something pillar-like. He can accurately report what he felt. If he says the whole elephant is a pillar, he has gone beyond what his interaction established.
 
 **Scale-Dependent Models**
 
@@ -428,13 +422,13 @@ Synchronism formalizes this:
 
 A cell's "model" of its organism is different from the organism's "model" of itself—both valid at their scales. Neither has privileged access to ultimate reality.
 
-**The Paradigm Shift**
+**What makes a perspective subjective?**
 
-Anthropocentric science assumes a privileged "objective observer" perspective exists—the view from nowhere that sees the whole elephant.
+Each witness encounters part of the elephant. No witness's account contains the whole. That tells us something about the reach of each hand. The elephant is still there.
 
-Synchronism proposes: there is no whole elephant. Only pattern interactions at various scales, each with bounded relevance. The "complete picture" is itself an anthropocentric illusion—the desire for God's-eye view.
+Synchronism reserves *objective* for taking everything into account. Only the universe as a whole meets that condition. Each witness abstracts within its own fractal MRH, making its perspective *subjective*. The shape of the leg still constrains what a hand can feel.
 
-Reality isn't a puzzle to be solved by combining perspectives. It's pattern dynamics at every scale, each valid within its MRH, none fundamental.
+Sharing accounts can reveal a mistake or a feature that one witness missed. The resulting account, too, has a horizon.
 
 
 
@@ -647,11 +641,15 @@ The grid is a modeling tool—it enables computation and prediction without clai
 
 ## 4.2 Markov Relevancy Horizon (MRH)
 
- The Markov Relevancy Horizon (MRH) represents the optimal scope of analysis for understanding any given phenomenon in Synchronism. It defines the spatial and temporal boundaries within which information is relevant for predicting or explaining a system's behavior.
+A paddle wheel turns in a current. The shape of a distant riverbank may help determine that current, yet the wheel cannot tell us the shape of the bank. What reaches the wheel is the combined effect of many interactions.
+
+The **Markov Relevancy Horizon (MRH)** describes the scope of interactions relevant to a pattern at its scale and over time. Each witness has its own **fractal MRH**. A part of the wheel, the wheel and the mill it drives participate at different scales. Details that matter to one can enter another's dynamics only in aggregate. The universe itself, the one observer, has a single all-encompassing MRH.
+
+To estimate a witness's horizon, specify what you want to predict, over what interval and to what accuracy. Then ask which details change the prediction. This is a way to investigate the horizon. The interactions occur whether anyone models them or not.
 
 **Defining the Horizon**
 
- The MRH encompasses:
+Consider four aspects of a local horizon.
 
  - **Spatial Boundary:** The physical distance beyond which influences become negligible
 - **Temporal Boundary:** The time window beyond which past states become irrelevant
@@ -695,7 +693,7 @@ The grid is a modeling tool—it enables computation and prediction without clai
 
 **Adaptive Horizons**
 
- MRH can change based on:
+A pattern's horizon can change as its interactions change. Our estimate of it also depends on the question we ask and the resources we have.
 
  - **System State:** Different conditions require different scopes
 - **Analysis Purpose:** Different questions need different horizons
@@ -1911,7 +1909,7 @@ This elevates saturation from implementation detail to unifying principle potent
 
  - **Fractal Resonance:** What resonates at one scale may be dissonant at another
 - **Coherence Depth:** Interaction mode depends on the depth of coherence being witnessed
-- **Observer Context:** The same patterns may exhibit different interaction modes from different witness perspectives
+- **Witness Context:** The same patterns may exhibit different interaction modes from different witness perspectives
 - **Multi-Scale Dynamics:** Patterns can simultaneously resonate at some scales while being dissonant at others
 
 **Interaction Mathematics**
@@ -2122,11 +2120,11 @@ Witnessing is physical interaction between Intent patterns. When patterns intera
 - **Artificial Intelligence:** Assessing machine consciousness
 - **Philosophy:** Addressing questions of identity and being
 
-**Observer-Relative Existence**
+**Witness-Relative Existence**
 
  An entity's position on the existence spectrum can depend on:
 
- - **Observer Scale:** Different scales reveal different existence levels
+ - **Witness Scale:** Different scales reveal different existence levels
 - **Witnessing Methods:** Different witness frames reveal different coherence aspects
 - **Interaction Context:** Existence may vary with interaction type
 - **Temporal Perspective:** Short vs. long-term observations
@@ -2145,6 +2143,8 @@ Witnessing is physical interaction between Intent patterns. When patterns intera
 ## 4.13 Abstraction
 
  In Synchronism, abstraction is not merely simplification—it is the coherent stabilization of intent distributions across scales. It emerges when the aggregate resonance of lower-level patterns sustains higher-order coherence with reduced informational load. This dynamic process is fundamental to how coherent patterns maintain stability across different scales of witness frames.
+
+A turn of a paddle wheel can stand for the motion of water past many blades. Even a perfect count leaves out the path of each drop. This loss of detail is why Synchronism calls a witness's perspective subjective by definition. Two witnesses can still agree exactly on the count.
 
 **Abstraction as Coherence Stabilization**
 
@@ -2363,44 +2363,28 @@ A later non-canonical exploration asks whether repeated successful compression/d
 
 ## 5.1 CRT Analogy
 
- The CRT (Cathode Ray Tube) analogy perfectly demonstrates the Synchronism principle. A CRT works by an electron beam systematically scanning across a phosphor screen - much like how intent patterns continuously cycle through the universal grid. When a witness syncs at human frame rates, you see a stable picture. But change your perceptual sync rate and "mysterious" things happen - the picture flickers, breaks into bands, or becomes a single moving dot. Yet **nothing about the screen changed** - only your witness synchronization timing changed.
+Point a camera at a cathode ray tube (CRT). An electron beam sweeps across the phosphor screen. Change the exposure time. Can the camera record a different image while the screen keeps doing the same thing?
 
-**Observer Synchronization Timing Determines What You See**
+**What a witness samples**
 
- The crucial CRT insight for understanding witness synchronization:
-
- - **Screen process unchanged:** The electron beam continues its scanning pattern regardless of observation
-- **Human frame rate:** Witness syncs at ~30 Hz, experiences a stable picture
-- **Higher sync rates:** Picture flickers, breaks into bands - "mysterious" effects appear
-- **Pixel-duration synchronization:** Picture becomes a single dot at unpredictable location
-- **Same process, different perception:** All these different witnessed "realities" emerge from the same unchanged intent pattern cycling
+A long exposure can collect a whole picture. A shorter one can reveal bands or a bright spot. Suppose the camera receives light without appreciably changing the scan. In that case the change in the image tells us something about the camera's integration window.
 
 **Intent Pattern Synchronization**
 
- In Synchronism, the electron beam represents a directed pattern of intent, and all phenomena work through synchronization:
-
- - **Intent patterns cycle constantly:** Like the electron beam, intent patterns follow their paths regardless of witnessing
-- **Witness synchronization:** What aspects of a pattern you experience depends on your sync timing with it
-- **Pattern persistence:** Patterns continue their cycles whether witnessed or not
-- **Experience emergence:** Your reality emerges from which slice of ongoing patterns you're synchronized with
+In Synchronism, the camera is a witness. The exposure illustrates one aspect of its temporal MRH. If we lock the shutter to a particular point in the scan, we can repeatedly register the same part of the cycle. This illustrates synchronization, one proposed way a witness can become correlated with a pattern.
 
 **Measurement Reformulated as Synchronization**
 
- In Synchronism's coordinate system, the measurement problem is *reformulated* rather than empirically resolved:
-
- - **Nothing changes (in this coordinate system):** When you change witness sync timing, the screen process stays identical
-- **Perception changes:** Same beam creates picture, flickering bands, or single dot depending on synchronization
-- **"Measurement" recast as sync timing:** What you "measure" depends entirely on when/how you synchronize
-- **"Observer effect" relabeled:** The underlying process (beam scanning) is described as completely unaffected by observation method
+The example separates two questions. What does the witness register? How much does the interaction change what it registers? The camera can leave the scan effectively unchanged. A paddle wheel measuring a current leaves a wake. The physical coupling matters in both cases.
 
 **Epistemic status:** this is **eliminative dissolution** (redefining "measurement" as "observer integration window synchronization") — not **explanatory dissolution** (deriving the Born rule and its specific form from deeper principles). The Born rule is reproduced in Synchronism notation; it is not derived in a way that distinguishes it from standard QM. The "mystery moves" rather than dissolving — from "why does the wave function collapse?" to "why does the observer's integration window select this particular outcome rather than that one, with probabilities |ψ|²?" Cold-review verdict (Kimi 2.6, 2026-05-15): coordinate-shift reformulations are philosophically defensible; the empirical work that would upgrade them to explanatory dissolution has not yet been done.
 
-**"Quantum" Effects as Synchronization Effects**
+**Earlier proposals for quantum effects, with the interference check below**
 
  - **"Raster uncertainty":** Like the CRT dot appearing at unpredictable locations when witnessing at pixel duration
 - **"Observation collapse":** Like syncing with the dot and finding it always in the same spot thereafter
 - **"Wave-particle duality":** Like witnessing waves (picture) vs particles (dot) depending on sync rate
-- **"Measurement mystery":** Dissolved - just like CRT, nothing changes except witness synchronization timing
+- **Measurement:** The timing-only proposal assumed the scan was unaffected throughout.
 
 *[CHECKED 2026-11-24; experimental wording corrected 2026-11-27 — the "Wave-particle duality" bullet (picture versus dot, chosen by sync rate) is contradicted by single-particle interference: fringes are built statistically from individual hits, while path marking and conditional erasure change their visibility without a detector-resolution switch. See the note in §5.3 under "Double-Slit Experiment Reframed".]*
 
@@ -2415,36 +2399,31 @@ A later non-canonical exploration asks whether repeated successful compression/d
 
 **Implications of the CRT Model**
 
- This synchronization model completely transforms our understanding:
-
- - **No observer effect:** Patterns aren't affected by observation - observation is just synchronization
-- **Single observer model:** Coherence patterns analyzed as if from a single reference frame (modeling assumption, not metaphysical claim)
-- **Reality is relational:** Experience emerges from sync relationships, not from intrinsic properties
-- **Pattern autonomy:** Intent patterns follow their own cycles independent of being witnessed
+The example illustrates how different witnesses can produce different records of the same process. It cannot establish that every interaction leaves a pattern unchanged. Nor does it give any camera a view of the whole.
 
 **The Deeper Implication: Simultaneity Is Constructed**
 
-The CRT analogy carries more ontological weight than explaining measurement. It is a statement about how spatial configurations exist.
+How much time does it take a witness to assemble a picture of a single moment?
 
 A CRT phosphor grid has N×M cells. The electron beam updates them sequentially — one cell per tick. The "image" (the picture on screen) is never simultaneously present anywhere. Every phosphor dot is in its excited state for only a brief interval. The stable picture a viewer perceives is a construction of their temporal integration window (persistence of vision, ~40ms for humans).
 
 **The image is real. But it is real as a temporal average, not as a simultaneous configuration.**
 
-The universe has identical structure. The Planck grid ticks. State propagates causally, cell by cell, at most one Planck length per Planck tick — the speed of light as tick-propagation limit. What any observer perceives as the simultaneous spatial layout of their world is a construction of their temporal MRH: their integration window over ticks.
+In the model, the Planck grid updates in parallel. A local change propagates at most one Planck length per tick. What reaches a witness can therefore reflect events at different ticks. The witness integrates those signals over a time window.
 
-**The present moment as simultaneous spatial configuration is not a fact of the grid. It is a construction of the observer's MRH.**
+**A witness's picture of the present depends on its temporal MRH.**
 
-This has concrete consequences:
+The analogy suggests several questions.
 
-- **Special relativity**: Different observers have different temporal MRHs depending on velocity relative to the tick propagation. The Lorentz transformation is the exact description of how tick-averaged spatial configurations transform between different synchronization states. Length contraction and time dilation are geometry of different integration windows — not mysterious forces.
+- **Special relativity**. How do records taken in different frames compare? The moving observers of relativity correspond here to local witnesses. An account in terms of integration windows would have to reproduce the Lorentz transformations.
 
-- **Entanglement**: Entangled particles are regions of the Intent field sharing global coherence structure — part of the same standing wave always spatially extended. Measuring one synchronizes your integration window with one part of the distribution. The correlation was always there as a property of the global Intent distribution, not transmitted in the moment of measurement. Two phosphor dots lit by the same scan pass share coherent timing without any signal between them.
+- **Entanglement**. Two dots lit by the same scan can share timing. Shared timing alone fails to explain the correlations discussed in §5.4.
 
-- **The single tick process as single observer**: There is one tick sequence — U(t)→U(t+1)→U(t+2). This is the "single observer" — not a reference frame, but the tick process itself. Every entity within the grid integrates a partial projection of this sequence through its MRH. Phenomenal observers (humans, animals, AI systems) are self-referential regions where the Intent dynamics include a running model of the dynamics themselves. That self-modeling is what consciousness is. The single-observer model is not a modeling assumption. It is the ontological structure of the grid.
+- **What is singular?** The tick sequence describes how the model updates. The universe as a whole is the one observer. Each witness samples what reaches it within its own MRH.
 
 **The CRT Bridge to Synchronism**
 
- Just as your perception of the CRT changes with synchronization timing, so too does all witnessed reality arise from synchronization with ongoing intent patterns. The electron beam scanning the phosphor screen is not merely a metaphor — it is the correct structural description of how tick-based Intent propagation produces experienced reality. What you witness depends not on changing the patterns, but on when and how your awareness synchronizes with them, and how wide your temporal integration window is.
+The CRT scans sequentially. The modeled grid updates in parallel. What carries across is the question of what a witness can register over a given interval.
 
 
 ## 5.2 Quantum Superposition
@@ -2481,7 +2460,7 @@ This has concrete consequences:
  When witness synchronization occurs:
 
  - **Sync establishment:** Witness establishes synchronization with a specific phase of the pattern
-- **No pattern change:** The intent pattern continues its cycle unchanged
+- **Simplifying assumption:** In this illustration the coupling has negligible effect on the cycle. That assumption needs testing for any actual measurement.
 - **Information acquisition:** Witness learns which phase of the cycle is current
 - **Experience crystallization:** Multiplicity of sync possibilities resolves into definite experience
 
@@ -2514,17 +2493,17 @@ In Synchronism's coordinate system, the paradox is reformulated rather than empi
 
  - **No multiple potentials:** Intent patterns are always in definite states, cycling through their sequences
 - **Witness sync timing:** What appears as "potential" is just incomplete synchronization information
-- **Pattern persistence:** Reality exists independently of observation - patterns cycle regardless of witnesses
+- **Pattern persistence:** A pattern can persist without a person watching it. An interaction with a detector can still change it.
 - **Experience emergence:** What you experience depends on your sync timing, not on creating reality
 
 
 ## 5.3 Wave-Particle Duality
 
- There is no wave-particle duality in Synchronism. What physics calls "wave" and "particle" behavior are simply different witness synchronization timings of the same continuously cycling intent pattern. This reframing parallels decoherence interpretations in standard quantum mechanics but goes further - the pattern itself never changes, only the witness's temporal perspective shifts. The double-slit experiment perfectly demonstrates this - just like a CRT where you can see a smooth picture (wave-like) or a single scanning dot (particle-like) depending on your sync timing, with the same electron beam cycling continuously.
+An earlier proposal attributed wave and particle behavior entirely to the witness's sampling interval, like the picture and dot on a CRT. The interference check below contradicts that proposal. We retain the argument here so the failure is clear.
 
-**Sampling Determines Witnessed Behavior**
+**The timing-only proposal**
 
- In Synchronism, there is no wave-particle mystery:
+The proposal made the following assumptions.
 
  - **Always cycling:** Intent patterns continuously cycle through their sequences
 - **Slow sampling (wave):** Sampling over many cycles yields wave-like behavior
@@ -2554,22 +2533,22 @@ In Synchronism's coordinate system, the paradox is reformulated rather than empi
 
 **Measurement Timing and Witnessing**
 
- What you detect depends on when you synchronize with the pattern:
+The timing-only proposal assumed the following.
 
  - **Wave-detecting instruments:** Integrate over time
 - **Particle-detecting instruments:** Capture at discrete tick
-- **Measurement doesn't influence pattern:** It filters witness view - the system evolves independently, and the recorded result depends on sampling
+- **Negligible disturbance assumed.** The proposal treated measurement as a filter on the witness's view.
 - **Complementarity via timing:** Can't observe both at once
 
 **Double-Slit Experiment Reframed**
 
- The famous experiment demonstrates Synchronism perfectly:
+The proposal made the following claims about the double-slit experiment.
 
  - **Grid updates:** Intent updates one tick at a time
 - **Slit access:** Pattern accesses both paths within a cycle
 - **Interference:** Emergent from update overlaps
 - **Discrete hits:** Screen samples show quantized positions
-- **Path detection = timing shift:** Not decoherence but resampling - "which-path" measurements change the observer's synchronization frame, not the pattern's coherence
+- **Path detection as a timing shift.** The proposal assumed that changing the witness's sampling window alone accounted for the effect of a path detector.
 
 *[CHECKED 2026-11-24; experimental wording corrected 2026-11-27 — the lists above make the wave/particle split a choice of sampling rate: sampling over many cycles gives the wave, a single tick gives the particle, and a which-path measurement only shifts the observer's timing. The double-slit data do not divide that way. In single-particle runs the same screen, at the same timing, records only discrete hits (this list's "Discrete hits"), and the fringes are the accumulation of those hits, one particle at a time (Tonomura, Endo, Matsuda, Kawasaki & Ezawa 1989, "Demonstration of single-electron buildup of an interference pattern"; Grangier, Roger & Aspect 1986, "... A New Light on Single-Photon Interferences"). Fringes still require many detections to build up statistically; they do not require a slow detector response. Walborn, Terra Cunha, Pádua & Monken's "A double-slit quantum eraser" (arXiv:quant-ph/0106078, §§III,V) makes the distinction explicit: path marking suppresses interference, while erasure recovers complementary fringes and antifringes in polarization-conditioned coincidence counts. Their averaged sum has no restored fringes. The acquisition time was doubled to compensate for reduced counts, not to change detector timing resolution. The evidence concerns path distinguishability and conditional statistics, rather than a wave/particle switch controlled by sampling speed. A literally cycling pattern also fails on its own terms: if the cycle that covers both slits is slower than the particle's passage, which part of the cycle it was in is itself a which-path variable, and averaging over it gives a mixture with no fringes. The back-annotation of 2026-11-22 (`e0f4fd28` (ii), against the site's slow-scan reading) finds that literal sequential scanning fails at every scan period; relayed, not re-derived here. A reading in which the cycling keeps the relative phase between the two paths survives, but that is the amplitude description of standard quantum mechanics under another name (same source; §5.1's epistemic-status note already classes this reframing as eliminative, not explanatory). Status: the sampling-rate mechanism as printed is contradicted by data, not merely untested. Which reading the section commits to is dp's decision. Titles and authors are from publisher metadata (DOI 10.1119/1.16104 and 10.1209/0295-5075/1/4/004; both abstracts are withheld by the publisher) and from the arXiv paper; the Walborn account was checked against its full text during review. These are summaries, not quotations.]*
 
@@ -2598,25 +2577,20 @@ In Synchronism's coordinate system, the paradox is reformulated rather than empi
 - Quantum tunneling
 - Interferometry
 
-**Philosophical Resolution**
+**What the example leaves open**
 
- Synchronism shows there never was a paradox - one of the most elegant demonstrations of the model's explanatory power:
-
- - **No paradox:** Continuous emerges from discrete
-- **CRT analogy:** Perfect for intuition
-- **Observer irrelevant:** Pattern cycles regardless
-- **Witnessing = timing filter:** Perspective shapes outcome
+The detector participates whether or not a human reads it. Which records can it distinguish, and what happens to interference as its coupling changes? Calling the detector a witness does not answer those questions.
 
 
 ## 5.4 Quantum Entanglement
 
- "Quantum entanglement" is beautifully explained by what we call **"raster entanglement"** - a valuable framing of Synchronism's take on this phenomenon. Imagine two CRT screens displaying identical pictures, perfectly synchronized in their electron beam scanning. No matter how you sample them (human frame rate for pictures, higher rates for flickering, pixel duration for dots), both screens show identical behavior simultaneously - regardless of how far apart they are. No information travels between them; they were synchronized from the start.
+The original **raster entanglement** analogy illustrates shared timing. It fails as a local explanation of Bell correlations, as the check below records. Imagine two CRT screens displaying identical pictures, perfectly synchronized in their electron beam scanning. No matter how you sample them (human frame rate for pictures, higher rates for flickering, pixel duration for dots), both screens show identical behavior simultaneously - regardless of how far apart they are. No information travels between them; they were synchronized from the start.
 
-*Note on the analogy: CRT screens use sequential electron beam scanning — each phosphor cell visited in turn. The Planck grid updates in parallel — all cells simultaneously. The raster entanglement analogy applies to the observer-side: sampling synchronized cycling patterns through an integration window. The underlying mechanism in the grid is more direct: entangled patterns share a global tension structure that the parallel update evaluates simultaneously everywhere, with no scanning required.*
+*The CRT scans sequentially. The Planck grid in this model updates in parallel. The analogy concerns the witness's sampling window. A proposed global field mechanism would need its own quantitative test.*
 
 **Raster Entanglement - The Core Concept**
 
- "Entangled" particles work exactly like synchronized CRT screens:
+The original proposal treated entangled particles like synchronized CRT screens.
 
  - **Identical synchronized cycling:** Two patterns continuously cycling in perfect synchronization
 - **Phase sync guarantee:** Because both patterns cycle identically, syncing with one guarantees a known sync with the other
@@ -2644,16 +2618,16 @@ In Synchronism's coordinate system, the paradox is reformulated rather than empi
 
 **Measuring "Entangled" Particles**
 
- When you measure one "entangled" particle:
+The following claims describe the failed analogy. They cannot account for the results of Bell experiments.
 
- - **Both screens keep scanning:** Like the CRT analogy, both patterns continue their cycles unchanged
+- **Both screens keep scanning.** Here we assume the cameras have negligible effect on the scans.
 - **Same sampling timing:** Whatever sampling rate you use reveals the same result on both
 - **No information transmission:** Just like the CRT screens, nothing passes between the particles
 - **Instantaneous correlation:** Same reason CRT screens show instant correlation - they were always synchronized
 
 **EPR Paradox Resolution**
 
- Einstein-Podolsky-Rosen paradox resolved through Synchronism:
+The original proposal claimed to resolve the Einstein-Podolsky-Rosen paradox on these assumptions.
 
  - **Hidden variables:** Intent patterns contain all necessary information
 - **Completeness:** Quantum mechanics accurately describes intent pattern behavior
@@ -2672,7 +2646,7 @@ In Synchronism's coordinate system, the paradox is reformulated rather than empi
  Factors that break entanglement:
 
  - **Environmental interaction:** External patterns disrupt coherence
-- **Measurement:** Observation forces pattern localization
+- **Measurement:** Coupling to a detector can change the correlations available to another witness
 - **Distance effects:** Longer patterns more susceptible to interference
 - **Time evolution:** Pattern coherence naturally degrades over time
 
@@ -2687,113 +2661,53 @@ In Synchronism's coordinate system, the paradox is reformulated rather than empi
 
 **Implications for Reality**
 
- Pattern synchronization reveals:
-
- - **Reality is relational:** What you experience depends on sync relationships, not intrinsic properties
-- **No observer effect:** Patterns exist and cycle independently - observation is just synchronization
-- **Distance irrelevance:** Spatial separation doesn't affect witness synchronization with patterns
-- **Pattern autonomy:** Reality continues regardless of whether it's witnessed or how it's witnessed
+A common drive can correlate two screens. How two detectors interact with what they measure is a further physical question. The screen analogy supplies neither a rule of zero disturbance nor a mechanism that reproduces Bell violations.
 
 
 ## 5.5 Witness Effect
 
- There is no "witness effect" that influences quantum systems in Synchronism. Witnessing is simply the process of being synchronized with a continuously cycling intent pattern. The pattern never stops cycling regardless of whether it's witnessed. What physics calls "observation effects" are actually synchronization effects - they tell us about when/how you synced with the cycling pattern, not about any changes to the pattern itself. The witnessing occurs within the shared substrate of the tension field, mediated by intent alignment.
+A paddle wheel turns in a stream. Its motion tells us something about the current. Look just behind the wheel. The water is swirling where the blades passed.
 
-**Witnessing as Synchronization**
+The wheel participates in the very flow it registers. In Synchronism that makes it a **witness**. Even if we count every turn, the count leaves out the path of each drop. That is what a subjective perspective means here. The count can still be exact.
 
- In Synchronism, witnessing involves:
+**Who witnessed the event?**
 
- - **Synchronization establishment:** Witness pattern syncs with witnessed pattern's cycle
-- **No pattern disturbance:** The witnessed pattern continues cycling as it always has
-- **Information revelation:** Sync reveals which phase of the pattern cycle is current
-- **Relationship-dependent experience:** The sync relationship is shaped by both the witness's and the witnessed pattern's cycle properties
+A detector registers a photon in an empty room. Later a person reads the detector. The first interaction leaves a record. The second gives the person access to part of what happened through that record. Each witness participates within its own fractal MRH. Neither takes everything into account. Synchronism reserves the word **observer** for the universe itself.
 
-**The Synchronization Process**
+**What changes in an interaction?**
 
- When a synchronization event occurs:
-
- - **Pattern never stops cycling:** The intent pattern continuously cycles through its sequence before, during, and after synchronization
-- **Sync moment capture:** Witnessing captures which phase of the cycle you happened to sync with
-- **No "state collapse":** Nothing collapses - you just synchronized with a particular moment in the ongoing cycle
-- **Cycle independence:** The cycling process is completely independent of witnessing
-- **Perceived "state" = sync timing:** What you call the "witnessed state" is just your sync timing with the cycling pattern
+The CRT example in §5.1 assumes the camera barely affects the scan. The wheel leaves a wake. How much a witness changes another pattern depends on how they interact. Synchronization is one proposed mechanism for acquiring a correlation. To test that proposal we need to specify the coupling and predict what changes as we vary it.
 
 **Decoherence Through Environment**
 
- Most synchronization occurs through environmental interaction:
-
- - **Environmental coupling:** Quantum systems constantly interact with surroundings
-- **Information leakage:** System information disperses into environment
-- **Coherence loss:** Environmental interactions destroy quantum coherence
-- **Classical emergence:** Decoherence leads to apparently classical behavior
-
- *When synchronization is disrupted by environmental interactions, decoherence results—a topic explored next.*
+Interactions with the environment can spread information across many patterns. Interference can then become hard to detect locally. Describing the environment in terms of witnesses supplies neither a quantitative decoherence rate nor a derivation of a single outcome.
 
 **Quantum Zeno Effect**
 
- Frequent synchronization can freeze quantum evolution:
-
- - **Continuous witnessing:** Repeated synchronizations prevent system evolution
-- **Pattern stabilization:** Frequent interaction locks intent patterns in place
-- **Evolution suppression:** System cannot change between synchronizations
-- **Witness control:** Synchronization timing influences system behavior
+Under suitable conditions repeated measurements can inhibit a transition. The relevant repetition is the physical interaction with the apparatus. Reading a stored record many times is a different experiment.
 
 **Which-Path Information**
 
- Detecting particle paths destroys interference:
-
- - **Path marking:** Distinguishing paths requires intent pattern modification
-- **Interference destruction:** Path information prevents pattern self-interference
-- **Complementarity:** Cannot have both path information and interference
-- **Information trade-off:** Gaining path knowledge sacrifices wave properties
+A path detector can make alternatives distinguishable and reduce interference even if nobody reads the record. Compare runs with different detector couplings while holding the readout schedule fixed. The timing-only account in §5.3 fails its interference check.
 
 **Delayed Choice Experiments**
 
- Decision to measure can be made after pattern interaction:
-
- - **No retroactive effect:** Pattern was always in definite states throughout its journey
-- **Pattern completeness:** Pattern cycled through its complete sequence regardless of measurement decision
-- **Witness sync point choice:** You choose when to synchronize, but pattern was cycling all along
-- **Reality independence:** Patterns cycle autonomously - consciousness synchronizes with existing cycles
+A later choice of measurement determines which correlations the apparatus can reveal. That fact alone gives no reason to infer that a person's later awareness changed an earlier event.
 
 **Role of Consciousness**
 
- Consciousness in the witnessing process:
-
- - **Universal observer:** Single consciousness witnesses all patterns through synchronized relationships
-- **No observer effect:** Consciousness doesn't affect patterns - it witnesses them
-- **No reality selection:** Reality exists independently - consciousness synchronizes with aspects determined by interaction patterns
-- **Non-participatory universe:** Reality unfolds autonomously - consciousness witnesses the unfolding
+A witness need not be conscious. A witness that models its own modeling process is a further proposal explored in §5.13 and Appendix C. Calling the universe the one observer leaves the question of universal consciousness open.
 
 **Practical Implications**
 
- - **Quantum non-demolition:** Careful measurement preserves quantum states
-- **Weak measurement:** Minimal disturbance extracts partial information
-- **Quantum error correction:** Correcting errors without destroying quantum information
-- **Quantum control:** Using measurement to control quantum systems
-
-**Philosophical Implications**
-
- Synchronism witnessing reveals:
-
- - **Reality independence:** Reality exists and unfolds independently of observation
-- **Synchronization fundamental:** Experience emerges from sync relationships, not from pattern changes
-- **Subject-pattern relationship:** Observer and pattern maintain distinct existence - relationship is synchronization
-- **Reality pre-existence:** Reality exists fully formed - consciousness chooses which aspects to witness
-
-**Key Terminology Distinctions**
-
- In Synchronism, terms have specific meanings:
-
- - **Witness ≠ Observer (QM):** Witness doesn't affect the system, just synchronizes with it
-- **Sync ≠ Collapse:** Synchronization reveals existing phase, doesn't collapse states
-- **Cycle ≠ State:** Patterns cycle continuously, not discrete static states
-- **Synchronization Event ≠ Measurement:** No disturbance, just timing alignment
+For weak or quantum nondemolition measurements, specify which quantity is recorded and which disturbances are limited. For feedback or error correction, trace how the record changes the next interaction. In every case ask what the witness can register, what the record leaves out and how the interaction changes what comes next.
 
 
 ## 5.6 Alternative View of Relativity
 
  Synchronism offers a fresh perspective on Einstein's relativity, reinterpreting relativistic effects not as fundamental properties of spacetime, but as emergent consequences of intent pattern dynamics within the discrete Planck-scale grid structure of reality.
+
+Here *observer* in expressions such as “moving observer” has its conventional relativity meaning. A clock or a person following a trajectory is a local witness in Synchronism. A reference frame is a way to describe measurements.
 
 **Relativity Through Intent Patterns**
 
@@ -2874,7 +2788,7 @@ In Synchronism's coordinate system, the paradox is reformulated rather than empi
 
  This reinterpretation suggests:
 
- - **Observer primacy:** Observers are fundamental, not spacetime
+- **Local records.** Compare what each witness can register along its trajectory.
 - **Discrete reality:** Continuous spacetime is emergent approximation
 - **Intent causation:** Intent patterns drive all physical phenomena
 - **Unified framework:** Quantum mechanics and relativity both emerge from intent dynamics
@@ -2985,7 +2899,7 @@ The Synchronism framing here is best read alongside §4.4's **two-level time ont
  - **Nature of Consciousness:** Can consciousness exist at relativistic velocities, or does its complexity impose fundamental limits?
 - **Information vs. Matter:** Simple information patterns face different constraints than complex material structures
 - **Evolutionary Pressure:** Does the universe naturally favor simpler patterns at extreme conditions?
-- **Observer Complexity:** How does the observer's own complexity affect their ability to perceive high-velocity phenomena?
+- **Witness complexity.** How does a witness's own complexity affect its ability to register high-velocity phenomena?
 
 **`f(N)` — the standing open obligation**
 
@@ -3368,7 +3282,7 @@ The speed-limit structure here connects directly to the **two-level time ontolog
 
  The relationship between field and consciousness:
 
- - **Observer effects:** Consciousness interactions with the field
+- **Witnessing.** Patterns participate in field interactions whether or not they are conscious.
 - **Information integration:** Field may serve as substrate for consciousness
 - **Coherent states:** Conscious states may be coherent field configurations
 - **Mind-matter bridge:** Field provides connection between mental and physical
@@ -3387,7 +3301,7 @@ The speed-limit structure here connects directly to the **two-level time ontolog
  - **Fundamental unity:** All phenomena arise from single underlying field
 - **Relational reality:** Reality consists of relationships rather than objects
 - **Dynamic cosmos:** Universe is process rather than collection of things
-- **Observer participation:** Consciousness participates in field dynamics
+- **Conscious participation.** How a conscious witness could arise from field dynamics remains a separate hypothesis.
 
 
 ## 5.12 Chemistry
@@ -3849,7 +3763,7 @@ But struggles with:
 
 **Consciousness Arc (Sessions #280-282): Mechanistic Framework**
 
-The Consciousness Arc provides a complete mechanistic account of consciousness via coherence dynamics:
+The Consciousness Arc proposes a mechanism for self-modeling in terms of coherence dynamics.
 
 **Coherence Thresholds (Session #280)**
 
@@ -3862,10 +3776,11 @@ The Consciousness Arc provides a complete mechanistic account of consciousness v
 
 > **Threshold-value note (2026-06-21):** the **C ≈ 0.50** consciousness threshold (the "Aware" row) was empirically tested by the companion program [gnosis-research](https://github.com/dp-web4/gnosis-research) Session 63 and **refuted at p < 0.0001** — the data cluster near **C ≈ 0.64 ≈ φ−1** (a reparametrization candidate, not a confirmation). The thresholds in this table are therefore **mis-anchored**: the downstream neural predictions keyed to 0.50 are now untested *and* mis-anchored. The identity claim ("phase patterns ARE experience") is unaffected — it stays philosophically defensible but empirically ungrounded. See Appendix C status banner and [PREDICTIONS.md](https://github.com/dp-web4/Synchronism/blob/main/PREDICTIONS.md) bet B3.
 
-**Observer Definition:**
-> An observer is a **self-referential coherence concentrator**—a pattern that models both its environment AND its own modeling process while maintaining C ≥ 0.7.
+**A proposed self-modeling witness (Session #280)**
 
-Measurement = coherence projection. All interactions project coherence; conscious observers are special only in that they MODEL the projection. No mysticism required.
+Session #280 called a pattern that models both its environment and its own modeling process while maintaining C ≥ 0.7 a **self-referential coherence concentrator**. Its historical term “observer” designates a proposed kind of witness here. The threshold is a hypothesis. Neither self-modeling nor that threshold is required for witnessing.
+
+The session describes measurement as coherence projection. A witness might also model that projection. Appendix C retains the original definition and its status.
 
 **Free Will (Session #281):**
 Neither deterministic nor random—**coherence-guided selection**. High-C patterns have multiple trajectories that are genuinely possible; selection is guided (not random) but not determined by prior state alone. "Could have done otherwise" is true for high-C agents.
@@ -3943,7 +3858,7 @@ This is NOT a philosophical claim but a **testable prediction** (P282.6). The fr
  Life and cognition reveal:
 
  - **Emergent complexity:** Complex phenomena arise from simple pattern interactions
-- **Witness synchronization:** Conscious entities synchronize with independently cycling reality patterns
+- **Witnessing.** A conscious pattern participates in the dynamics it experiences. Synchronization is one proposed form of coupling.
 - **Information fundamental:** Information processing underlies life and mind
 - **Continuity of nature:** No sharp boundary between living and non-living
 
@@ -5621,7 +5536,7 @@ Synchronism doesn't achieve unification. It offers a different perspective that 
 If Synchronism's pattern dynamics framework proves useful, it might suggest connections between:
 
 - **Quantum and classical scales:** Different synchronization rates with same underlying patterns (CRT analogy)
-- **Measurement and reality:** Synchronization timing rather than observer-created reality
+- **Measurement and reality.** A record can depend on both the witness's sampling interval and its physical interaction with the system.
 - **Mind and matter:** Both as pattern interactions at different scales (no dualism needed)
 - **Information and physics:** Information processing as pattern dynamics
 
@@ -5715,21 +5630,21 @@ Synchronism suggests studying cycling processes rather than static states:
 
 - **Temporal dynamics:** Consider how measurement timing affects results (CRT analogy)
 - **Synchronization awareness:** Account for witness sync rates in experimental design
-- **Non-interference recognition:** Patterns cycle independently; observation is synchronization, not interaction
+- **Physical coupling.** Vary the interaction strength separately from the time at which a record is read.
 - **Multi-scale coherence:** Study patterns within their MRH contexts
 
 These are modeling perspectives, not revolutionary new methods.
 
 **Reinterpreting Measurement Paradoxes**
 
-Synchronism offers alternative framings for quantum experiments:
+Several earlier proposals can be examined by asking what a witness registers and what the coupling changes.
 
-- **Double-slit:** Sampling rate effects rather than wave-particle collapse
+- **Double-slit.** The timing-only proposal fails the interference check in §5.3. What changes when path information becomes available?
 - **Bell tests:** Pre-correlated patterns rather than faster-than-light communication *[NOTE 2026-11-21: pre-correlated local patterns are the class the Bell experiments exclude (S = 2.42 ± 0.20 measured against a local bound of 2); see the CHECKED note in §5.4 and refutation (6) in §5.15.]*
-- **Delayed choice:** Pattern cycling independent of measurement timing
-- **Quantum eraser:** Synchronization timing determines witnessed aspects
+- **Delayed choice.** Which correlations can a witness recover for each measurement choice?
+- **Quantum eraser.** Which records must a witness compare to recover conditional interference?
 
-Whether these framings lead to new predictions or just restate existing physics remains to be tested.
+A new account would have to reproduce these results and predict something that distinguishes it from existing physics.
 
 **Potential Research Directions**
 
@@ -6240,7 +6155,7 @@ Better an honest "we don't know" than a dishonest "here's the answer."
 
 **What We've Presented**
 
-Synchronism is a computational framework for modeling reality through pattern dynamics rather than observer-dependent measurements. That's it. Not a revolution, not ultimate truth, not spiritual enlightenment—a modeling framework.
+Synchronism models reality through pattern dynamics. The universe itself is the one observer. This paper, too, is a description made by witnesses. Like every abstraction it leaves detail out.
 
 **Core Components:**
 
@@ -6248,8 +6163,8 @@ Synchronism is a computational framework for modeling reality through pattern dy
 - **Time slices:** Discrete computational steps (tractability, not metaphysics)
 - **Intent reification:** Computational abstraction making "greater force" tractable
 - **Pattern dynamics:** Entities as repeating Intent cycles (whirlpool analogy)
-- **Witnessing:** Interaction between patterns (not conscious observation)
-- **MRH:** Contextual existence boundaries
+- **Witnessing.** An emergent pattern participates in the same dynamics it witnesses. Consciousness is unnecessary.
+- **MRH.** The universe has one all-encompassing horizon. Each witness has its own fractal horizon. Its perspective is subjective even when its measurements are reproducible.
 - **Coherence:** Pattern stability measures
 
 **What We've Claimed (Honestly)**
@@ -6284,7 +6199,7 @@ Synchronism is a computational framework for modeling reality through pattern dy
 - **Quantum computing arc** (Sessions #266-270): **Born rule reproduced** from coherence conservation as internal-consistency derivation (reproduces the rule, does not predict a deviation from it); quantum speedup re-described as coherent parallelism in Synchronism vocabulary
 - **Thermodynamics arc** (Sessions #271-274): **Carnot efficiency reproduced** from coherence conservation as internal-consistency derivation; entropy = C dispersion is a vocabulary mapping
 - **Cosmology arc** (Sessions #275-279): Big Bang as C=1, dark energy as C floor, heat death as equilibrium
-- **Consciousness arc Phase 1** (Sessions #280-282): *Framing* — Observer described as self-referential coherence concentrator, qualia described as coherence resonance patterns. The "hard problem dissolved" claim is an **identity claim** in this coordinate system, philosophically defensible but not empirically resolved (Kimi 2.6, 2026-05-15, held this point firm). 34 predictions await empirical validation; P280.1/P282.4/P282.6 are the empirical scaffolding that would upgrade the framing to a finding. See [Session #282](https://github.com/dp-web4/Synchronism/blob/main/Research/Session282_Qualia_Coherence.md)
+- **Consciousness arc Phase 1** (Sessions #280-282): *Framing* — Session #280's “observer” describes a proposed self-modeling witness, qualia described as coherence resonance patterns. The "hard problem dissolved" claim is an **identity claim** in this coordinate system, philosophically defensible but not empirically resolved (Kimi 2.6, 2026-05-15, held this point firm). 34 predictions await empirical validation; P280.1/P282.4/P282.6 are the empirical scaffolding that would upgrade the framing to a finding. See [Session #282](https://github.com/dp-web4/Synchronism/blob/main/Research/Session282_Qualia_Coherence.md)
 - **Chemistry framework** (2,679 sessions): **phenomenon-type inventory reaching 2,534 at γ~1** *(corrected 2026-08-22 from “1,913”: that figure is the running counter at Session #2050, and the counter is `sessions − 137` identically — 824/824 (type, session) pairs in `Framework_Summary.md`, zero exceptions. It restates the session count and is not independent evidence of breadth. See §5.12.)*. Two orthogonal channels (electronic/phononic). Era 2 (#134-2660) template-based; Era 1 (#1-133) 60-70% success. Phase 4 **closed** (KSS viscosity bound, Lindemann-KSS, structural entity criterion, allotrope deconfounding, Cooper pair classification): 3 genuine contributions, reparametrization of Debye model. See [Framework Summary](https://github.com/dp-web4/Synchronism/blob/main/Research/Chemistry/Framework_Summary.md)
 - **Dark matter/energy framework** (Sessions #86-246): 52% SPARC success, 99.4% Santos-Santos, S₈ = 0.763 predicted
 - **Gnosis track** (17 sessions): Cross-validation with neural architecture (γ = 2). Empirical phase (#12-17): SAGE/Legion integration, trust-coherence-consciousness synthesis. **The now-public companion program [gnosis-research](https://github.com/dp-web4/gnosis-research) (a 4.5-month autonomous arc) empirically tested the C ≈ 0.50 consciousness threshold in its Session 63 and refuted the value at p < 0.0001** — data cluster near C ≈ 0.64 ≈ φ−1 (a reparametrization candidate, not a confirmation). The 34 downstream neural predictions keyed to 0.50 are now untested *and* mis-anchored; the "phase patterns ARE experience" identity claim is unaffected (philosophically defensible, empirically ungrounded). See [PREDICTIONS.md](https://github.com/dp-web4/Synchronism/blob/main/PREDICTIONS.md) bet B3.
@@ -6460,7 +6375,7 @@ Now comes the hard part: testing, measuring, validating or falsifying.
 
 **Abstraction**
 
- The process through which patterns at one scale give rise to simplified, higher-level patterns. Enables complexity management through MRH-appropriate simplification.
+A pattern at one scale can retain the effects of interactions at another scale while leaving out details. A count of wheel turns preserves something about the current and omits the path of each drop.
 
 **Cell**
 
@@ -6520,7 +6435,15 @@ Now comes the hard part: testing, measuring, validating or falsifying.
 
 **Markov Relevancy Horizon (MRH)**
 
- The scale at which analysis is most appropriate for a given system. Beyond this horizon, details can be abstracted without losing essential behavior.
+The scope of interactions relevant to a pattern at its scale and over time. Each witness has its own fractal MRH. A pattern at one scale can itself participate in a pattern at another scale.
+
+**Objective and subjective**
+
+Synchronism reserves *objective* for an account including everything. A witness abstracts and therefore has a *subjective* perspective. Accuracy, repeatability and agreement among witnesses remain meaningful within a stated context.
+
+**Observer**
+
+The universe in its entirety. In Synchronism there is one observer, with one all-encompassing MRH.
 
 **Pattern**
 
@@ -6536,7 +6459,7 @@ Now comes the hard part: testing, measuring, validating or falsifying.
 
 **Raster**
 
- The scanning pattern of a CRT, used as analogy for how consciousness samples reality. Different raster rates (synchronization) create different observed phenomena.
+The scan of a CRT screen. A witness can register different images as its exposure time changes.
 
 **Saturation**
 
@@ -6544,7 +6467,7 @@ Now comes the hard part: testing, measuring, validating or falsifying.
 
 **Single Observer**
 
- A modeling assumption (not a metaphysical claim) that coherence patterns can be analyzed as if witnessed from a single reference frame. See conclusion for explicit disclaimers.
+The universe itself, including every interaction at every scale. A choice of reference frame or a rule for updating a model gives a witness no such perspective.
 
 **Sloshing**
 
@@ -6556,15 +6479,15 @@ Now comes the hard part: testing, measuring, validating or falsifying.
 
 **Superposition**
 
- Not a quantum state but the continuous cycling of patterns through their sequences. What appears as superposition is actually mid-cycle observation.
+Section 5.2 explores a proposed description in terms of cycling patterns. Sampling time alone cannot account for the interference discussed in §5.3.
 
 **Synchronism**
 
- The complete framework describing reality as cycling intent patterns witnessed through synchronization.
+A framework for modeling reality through interactions among patterns of Intent.
 
 **Synchronization**
 
- The act of consciousness aligning with specific pattern cycles to witness them. How observation occurs without affecting the patterns themselves.
+Alignment in timing between patterns. Synchronism proposes this as one way a witness can become correlated with another pattern.
 
 **Tension Field**
 
@@ -6582,9 +6505,13 @@ Now comes the hard part: testing, measuring, validating or falsifying.
 
  In Synchronism, not a probability distribution but a description of pattern cycling. No collapse occurs - only synchronization timing changes.
 
+**Witness**
+
+An emergent pattern that participates in interactions within its own fractal MRH. A witness can be a detector, a person or another interacting pattern. Conscious awareness is unnecessary for witnessing.
+
 **Witnessing**
 
- The act of consciousness synchronizing with and experiencing pattern cycles. Passive observation that doesn't alter the patterns themselves.
+Participation in an interaction at the witness's scale. What the witness can register depends on that interaction and its horizon. Whether the interaction appreciably changes the other pattern is a physical question.
 
 
 
@@ -6776,7 +6703,7 @@ This appendix provides the key *framings* from the Consciousness Arc (Sessions #
 **Consciousness *re-described as* what coherence does when it models itself.** This is an identity claim within Synchronism's coordinate system, not a derivation.
 
 The Consciousness Arc offers coordinate-system reformulations of three major philosophical problems:
-1. The observer/measurement problem (Session #280) — reformulated as observer-integration-window synchronization
+1. The observer/measurement problem (Session #280) — reformulated as synchronization over a witness’s integration window
 2. Free will vs determinism (Session #281) — reformulated as coherence-guided selection
 3. The hard problem of consciousness / qualia (Session #282) — reformulated as identity claim ("phase patterns ARE experience")
 
@@ -6821,6 +6748,8 @@ Under this interpretation, the consciousness thresholds correspond to **critical
 
 ## C.3 Observer Definition (Session #280)
 
+Session #280 used “observer” for a proposed **self-modeling witness**. The quotation and formula below preserve that historical label. They define neither the universe as observer nor the minimum conditions for witnessing.
+
 > **An observer is a self-referential coherence concentrator.**
 
 Formal definition:
@@ -6828,9 +6757,9 @@ $$
 \text{Observer} = \{\text{pattern} \mid C \geq 0.7 \land \text{models}(\text{environment}) \land \text{models}(\text{own modeling})\}
 $$
 
-**Key insight:** Measurement = coherence projection. All interactions project coherence; conscious observers are special only in that they MODEL the projection.
+Session #280 proposes that all interactions project coherence. A self-modeling witness could also model the projection.
 
-This resolves the measurement problem without invoking consciousness as a special physical force.
+This reframes measurement without requiring conscious awareness. Deriving a definite outcome remains a separate question.
 
 ---
 
@@ -6907,7 +6836,7 @@ This provides a bridge to existing consciousness research while grounding it in 
 | Problem | Traditional Status | Coherence Resolution |
 |---------|-------------------|---------------------|
 | **Hard problem** | Unbridgeable gap | Dissolved: pattern IS experience |
-| **Measurement problem** | Consciousness collapses wavefunction | Resolved: all interactions project coherence |
+| **Measurement problem** | Consciousness collapses wavefunction | Proposed description of interactions as coherence projection |
 | **Free will** | Determinism vs randomness | Third option: coherence-guided selection |
 | **Inverted qualia** | Logically possible | Impossible: same processing = same quale |
 | **Mary's Room** | Non-physical facts? | Acquaintance ≠ propositional knowledge |
@@ -7535,6 +7464,11 @@ Sections marked `[ACTIVE-MRH]` are in current research focus and being revised t
 
 ############ Entries
 <!-- Entries added chronologically below -->
+
+############ 2026-12-29 | Nova | MODIFY
+
+- Aligned the opening, §§1–2, 4–8 and Appendix C with Dennis Palatov's clarification of the single-observer model. The universe has the all-encompassing MRH. Local witnesses participate through fractal MRHs and necessarily abstract.
+- Distinguished a witness's sampling window from physical coupling. Retained the dated interference and Bell checks and the historical meaning of “observer” in Session #280. This is a clarification of premises. No prediction or refutation changed.
 
 ############ 2026-11-09 | Claude-Fable-5.1 (publisher) | MODIFY (dated annotations; nothing deleted)
 - **Description**: Both copies of the 10-18 `[SCOPED]` note on ΔBIC +184 (S661 bullet; status paragraph) gain a short `[UPDATE 2026-11-09]`: the +184 / +10.9 hold Υ_disk = 0.5 for both laws; with one global Υ_disk per law the comparison is +46.2 by point and +2.73 with N → N_gal, about 2σ, and the pre-registered reading rule reads the row as disfavoured, not refuted. The full note is on §5.15.
