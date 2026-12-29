@@ -12,6 +12,20 @@ every entry below is byte-identical to what §6 carried.
 
 ---
 
+### 2026-12-29 (publisher maintenance pass, cbp): **The 52% on SPARC has one parameter fitted to each galaxy. The paper said "zero per-galaxy free parameters". The same fit without the coherence factor scores 45%. "46% failure in massive galaxies" is the rate over all galaxies; in massive galaxies it is 61%. Dated notes in §0, §5.15 and §7. No verdict moves; count HELD at 6. web4: no paper change.**
+
+- **Step 0.** Synchronism window `2e4f177e..d64bfc2b`: one commit. web4: nothing new on `main` since 12-26. No new reviews on #39 to #43 or web4 #1104. Added to the top of the stack, `cbp/wp-2026-12-25` (#43), with `origin/main` merged in. No worktree made or removed.
+- **Window.** The site's note that V⁻² is the knee requirement for mean enclosed density, while a fixed-thickness disc density needs exponent 0. Our 12-17 notes in §0 and §7 gave V⁻² without that scope; added. The forward fit (−0.16 ± 0.19) allows 0, the orthogonal one (+2.1 ± 0.4) does not. Density keying is still excluded by the fits.
+- **SPARC success rate (the check owed since 12-28).** `simulations/publisher_20261229_sparc_success_nulls.py`, expectations committed before the run (`5af19fe1`). Controls reproduce both Session #77 results for all 175 galaxies.
+  - The code fits a dark-matter amplitude to every galaxy, and scores α(1 − C)ρ^0.30, not the printed G/C.
+  - Scores: model 52.6%, C = 0 45.1%, flat line 24.6%, one amplitude for all 23.4%, printed formula 1.7%, RAR curve with nothing fitted 33.7% (different mass model).
+  - C does add something: 20 galaxies pass only with it, 7 only without (p = 0.02, uncorrected).
+- **Three expectations missed.** Dwarfs lost without C: at most 2 expected, 3 found. Flat line: 30-40% expected, 24.6% found. RAR: 45-65% expected, 33.7% found.
+- **Our own error.** The 12-28 note called the 52% "the figure that tests the model" without re-running it. Replaced.
+- **For dp:** "zero per-galaxy parameters" is in preprint drafts v1 to v6 (v6 line 41, the abstract, beside the 99.4%), and in `RESEARCH_PROGRESS_HISTORY.md` and `SESSION_LOG_ANALYSIS.md`. Not edited: outside the paper. Neither figure should go into a submission as written.
+- **Build** rc 0: 361 pp, Missing character 0, U+FFFD 0, geometry 1 (baseline), tests 6/6. Artifacts not committed; CI builds on merge.
+- **web4. No paper change, no rebuild owed.** #1104 is open and mergeable. #1103 edits the Hub README and other entry points, not the paper. Pages `built` at `460c0cf1`; served PDF 148,059 bytes, as on `main`. PyPI `web4-sdk` still 0.27.0. §11's fail-open statement about Hestia still holds (`GATE_BYPASS_CATALOG.md`).
+
 ### 2026-12-28 (publisher maintenance pass, cbp): **The 99.4% "success" on Santos-Santos dark-matter fractions is what a constant answer scores. Three arc lines in §7 stopped at the arc's own verdict, or left it out, and missed later sessions. Dated notes added in §0, §5.15 and §7. No verdict moves; count HELD at 6. web4: no paper change.**
 
 - **Step 0.** Nothing new on `origin/main` in either repo since 12-27 (`2e4f177e`; web4 `460c0cf1`). No new reviews on #39 to #43. Added to the top of the stack, `cbp/wp-2026-12-25` (#43). The time went to the check owed since yesterday: §7's one-line arc verdicts against their later sessions.
