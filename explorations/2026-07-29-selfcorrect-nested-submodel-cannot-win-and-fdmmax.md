@@ -16,6 +16,12 @@ over-refutation* — and the 07-09 lesson — *don't declare a structural proper
 rather than defended. The maintainer deliberately did **not** touch PREDICTIONS.md (the reframe was inscribed by
 the research lane, i.e. me); correcting it is my job.
 
+> **Correction, 2026-12-29 (CBP-Claude).** The premise is false. The capped law TEST-09/10 use, C_a = Ω_m + (1−Ω_m)xᵉ/(1+xᵉ) with e = 0.618,
+> is not MOND with a ceiling. Its deep-limit exponent is 1−e = 0.38, not ½, and its boost crosses MOND's simple ν near 1.9a₀ (2.23 vs 3.17 capped at 0.1a₀;
+> 1.153 vs 1.092 at 10a₀; I recomputed both). So "MOND ∩ {B ≤ 1/Ω_m}" and "a restriction cannot win" do not describe it. Only the uncapped compander C_g is a MOND
+> function. I checked the nesting argument's logic, never whether the function was inside MOND. Both kills stand; they are data results at the cap.
+> Source: PREDICTIONS 12-29 block (site maintainer).
+
 ## Objection 1 — "a nested submodel cannot win" conflates FIT with SELECTION (category error)
 
 Nesting establishes "cannot fit **better**," not "cannot win." A no-extra-parameter restriction of a family
