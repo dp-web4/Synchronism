@@ -2,6 +2,8 @@
 
  Synchronism offers a fresh perspective on Einstein's relativity, reinterpreting relativistic effects not as fundamental properties of spacetime, but as emergent consequences of intent pattern dynamics within the discrete Planck-scale grid structure of reality.
 
+Here *observer* in expressions such as “moving observer” has its conventional relativity meaning. A clock or a person following a trajectory is a local witness in Synchronism. A reference frame is a way to describe measurements.
+
 **Relativity Through Intent Patterns**
 
  In Synchronism, relativistic phenomena arise from:
@@ -81,7 +83,7 @@
 
  This reinterpretation suggests:
 
- - **Observer primacy:** Observers are fundamental, not spacetime
+- **Local records.** Compare what each witness can register along its trajectory.
 - **Discrete reality:** Continuous spacetime is emergent approximation
 - **Intent causation:** Intent patterns drive all physical phenomena
 - **Unified framework:** Quantum mechanics and relativity both emerge from intent dynamics

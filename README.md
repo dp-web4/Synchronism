@@ -34,9 +34,11 @@ This is a **cross-scale feedback hypothesis**, not a claim that every coherent a
 **Synchronism is a single-observer, CFD-like model of the physical universe.** Reality is
 modeled as a discrete Planck-grid computational-fluid substrate where a *reified* field
 ("Intent" — a useful fiction, not a force) flows, **saturation** forms the walls that let
-stable entities (*recurring patterns*) hold, and what physics calls "measurement" is
-*synchronization* between an observer-pattern and an observed-pattern — phase-locking, not
-collapse. Saturation also makes emergence a **step function** (flat floor → step →
+stable entities (*recurring patterns*) hold. The universe itself is the one observer.
+Each interacting pattern within it is a witness with its own fractal MRH
+([the distinction](FUNDAMENTALS.md#one-observer-many-witnesses)). Synchronization
+between patterns is a proposed account of measurement.
+Saturation also makes emergence a **step function** (flat floor → step →
 ceiling-that-becomes-the-next-floor), so a flat result isn't automatically a refutation.
 **The wager:** the paradoxes of observer-centric physics may be **epicycles** — artifacts of
 placing the observer at the center, the way Ptolemy placed the Earth there. This analogy is

@@ -45,11 +45,11 @@ Witnessing is physical interaction between Intent patterns. When patterns intera
 - **Artificial Intelligence:** Assessing machine consciousness
 - **Philosophy:** Addressing questions of identity and being
 
-**Observer-Relative Existence**
+**Witness-Relative Existence**
 
  An entity's position on the existence spectrum can depend on:
 
- - **Observer Scale:** Different scales reveal different existence levels
+ - **Witness Scale:** Different scales reveal different existence levels
 - **Witnessing Methods:** Different witness frames reveal different coherence aspects
 - **Interaction Context:** Existence may vary with interaction type
 - **Temporal Perspective:** Short vs. long-term observations

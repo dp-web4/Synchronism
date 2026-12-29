@@ -10,21 +10,21 @@ Synchronism suggests studying cycling processes rather than static states:
 
 - **Temporal dynamics:** Consider how measurement timing affects results (CRT analogy)
 - **Synchronization awareness:** Account for witness sync rates in experimental design
-- **Non-interference recognition:** Patterns cycle independently; observation is synchronization, not interaction
+- **Physical coupling.** Vary the interaction strength separately from the time at which a record is read.
 - **Multi-scale coherence:** Study patterns within their MRH contexts
 
 These are modeling perspectives, not revolutionary new methods.
 
 **Reinterpreting Measurement Paradoxes**
 
-Synchronism offers alternative framings for quantum experiments:
+Several earlier proposals can be examined by asking what a witness registers and what the coupling changes.
 
-- **Double-slit:** Sampling rate effects rather than wave-particle collapse
+- **Double-slit.** The timing-only proposal fails the interference check in §5.3. What changes when path information becomes available?
 - **Bell tests:** Pre-correlated patterns rather than faster-than-light communication *[NOTE 2026-11-21: pre-correlated local patterns are the class the Bell experiments exclude (S = 2.42 ± 0.20 measured against a local bound of 2); see the CHECKED note in §5.4 and refutation (6) in §5.15.]*
-- **Delayed choice:** Pattern cycling independent of measurement timing
-- **Quantum eraser:** Synchronization timing determines witnessed aspects
+- **Delayed choice.** Which correlations can a witness recover for each measurement choice?
+- **Quantum eraser.** Which records must a witness compare to recover conditional interference?
 
-Whether these framings lead to new predictions or just restate existing physics remains to be tested.
+A new account would have to reproduce these results and predict something that distinguishes it from existing physics.
 
 **Potential Research Directions**
 

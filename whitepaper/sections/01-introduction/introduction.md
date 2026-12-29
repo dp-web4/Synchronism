@@ -2,7 +2,7 @@
 
 **Framing note** *(2026-05-15, response to external review by Kimi 2.6 — `forum/kimi/kimi_2_6_review.md`)*
 
-Synchronism is best understood as a **single-observer, CFD-like model of the physical universe**: reality modeled as a discrete-time computational-fluid substrate on a Planck-scale grid, where a *reified* field ("Intent") flows, **saturation** forms the walls that let stable patterns hold (with a caveat: **monotonic** saturation alone is *not sufficient* for self-confined particle-like patterns — CA Stage 1, 2026-06-22, showed those require a *focusing* nonlinearity; see [`explorations/2026-06-22-phase1-stage1-localized-oscillation-result.md`](https://github.com/dp-web4/Synchronism/blob/main/explorations/2026-06-22-phase1-stage1-localized-oscillation-result.md)), **entities are recurring patterns** of the field, and what physics calls "measurement" is **synchronization** between an observer-pattern and an observed-pattern (phase-locking, not collapse). That single-observer ontology is the distinctive contribution. Downstream of it, the framework can also be read as **a systems-theoretic framework that uses information-theoretic tools to describe emergence across scales** — the **emergence-theoretic analog** of what category theory does for mathematics, or what cybernetics attempted for systems — but that systems-theoretic gloss is the consequence, not the premise. It is **not** a physics theory that supersedes or unifies GR and QFT.
+Synchronism is best understood as a **single-observer, CFD-like model of the physical universe**: reality modeled as a discrete-time computational-fluid substrate on a Planck-scale grid, where a *reified* field ("Intent") flows, **saturation** forms the walls that let stable patterns hold (with a caveat: **monotonic** saturation alone is *not sufficient* for self-confined particle-like patterns — CA Stage 1, 2026-06-22, showed those require a *focusing* nonlinearity; see [`explorations/2026-06-22-phase1-stage1-localized-oscillation-result.md`](https://github.com/dp-web4/Synchronism/blob/main/explorations/2026-06-22-phase1-stage1-localized-oscillation-result.md)), **entities are recurring patterns** of the field, and what physics calls "measurement" is proposed to involve **synchronization** between a witness and another pattern. The universe itself is the one observer. Every local participant is a witness. Starting from those premises, the framework can also be read as **a systems-theoretic framework that uses information-theoretic tools to describe emergence across scales** — the **emergence-theoretic analog** of what category theory does for mathematics, or what cybernetics attempted for systems — but that systems-theoretic gloss is the consequence, not the premise. It is **not** a physics theory that supersedes or unifies GR and QFT.
 
 **The distinctive contribution has zero confirmed *physics* predictions — and that is not a refutation.** The ledger ([PREDICTIONS.md](https://github.com/dp-web4/Synchronism/blob/main/PREDICTIONS.md)) reads "zero confirmed novel predictions" because the lab has no instruments of its own; every physics "test" here is a reanalysis of data others collected for other purposes, which can *refute a derivation* but cannot *confirm a novel prediction*. The physics is **untested for lack of instruments, not refuted on the merits** — *unconfirmed ≠ wrong; untested ≠ refuted*. This makes Synchronism an **invitation**: two flagship tests (entanglement-as-phase-synchronization; "time dilation"-as-instrument-effect) would matter well beyond it if a lab ran them. See [SPINE.md](https://github.com/dp-web4/Synchronism/blob/main/SPINE.md) §"An invitation". (On the *applied* axis — MRH→Web4, coherence→SAGE, fractal societies→hestia/the hub — the same ontology is already load-bearing in running code; the two axes are distinct and both honest.)
 
@@ -16,7 +16,7 @@ Synchronism begins with a fundamental acknowledgment: all models of reality are 
 
 **The Anthropocentric Premise**
 
-All human knowledge systems share a common foundation: the anthropocentric premise. Human science, from quantum mechanics to relativity, places the "observer" as a fundamental concept. This is the geocentric view of reality—humans at the center, with increasingly complex mechanisms (epicycles) constructed to explain observed phenomena while preserving the centrality of human observation.
+What changes when we stop treating a local perspective as the perspective of the whole? A scientist, a detector and the system it measures all participate in the world that physics describes.
 
 **The Epicycle Precision**
 
@@ -26,31 +26,21 @@ The same tell applies at every scale. Quantum mechanics, Newtonian gravity, and 
 
 Synchronism's reason for existence is the wager that observer-centric physics is epicycles—on all scales: quantum, Newtonian, galactic, cosmological. Such frameworks are very useful for predicting what an observer might observe; they are not descriptive of what is actually happening. A wager of this shape owes a parallax: prospective, registered observations that would distinguish a description from a viewport calibration (the current registered bets live in [PREDICTIONS.md](https://github.com/dp-web4/Synchronism/blob/main/PREDICTIONS.md)).
 
-**Anthropocentric Science (Geocentric View):**
-- Observer as fundamental to reality
-- Measurement "collapses" quantum states
-- Observer-dependent simultaneity in relativity
-- Consciousness as privileged or special
-- "Mysteries" requiring ever-more complex explanations
+**Two uses of the word observer**
 
-**Synchronism (Heliocentric View):**
-- Patterns cycle independently of observation
-- Witnessing is synchronization with existing cycles
-- No privileged observers—all entities are pattern interactions
-- Consciousness as emergent pattern like any other
-- "Mysteries" dissolve through paradigm shift, not added complexity
+Physics often calls a person, an instrument or a reference frame an *observer*. We keep established expressions such as *observer-dependent simultaneity*. When speaking in Synchronism's own terms, we call a local participant a *witness*. The one observer is the universe itself.
 
-Just as heliocentrism didn't refine epicycles but made them irrelevant, Synchronism doesn't refine observer-based physics—it makes the observer premise itself secondary to pattern dynamics.
+This distinction carries no claim that all physicists assign consciousness a special role. The wager concerns the limits of local descriptions, including our own.
 
 **The CRT Analogy: Measurement as Synchronization**
 
-Consider a CRT (Cathode Ray Tube) display. An electron beam continuously scans across a phosphor screen. When you observe it at human frame rates (~30 Hz), you see a stable picture. Speed up your observation and the picture flickers, breaks into bands. Observe at pixel-duration timing and you see a single moving dot at unpredictable locations.
+Consider a CRT (Cathode Ray Tube) display. An electron beam continuously scans across a phosphor screen. At a typical viewing distance and a suitable refresh rate, you see a stable picture. Speed up your observation and the picture flickers, breaks into bands. Observe at pixel-duration timing and you see a single moving dot at unpredictable locations.
 
-**Nothing about the screen changed.** Only your synchronization timing with the ongoing process changed.
+In this example, changing the sampling interval leaves the screen's drive unchanged.
 
-Anthropocentric physics treats this as mysterious: "How does observation affect what we see?" Synchronism reveals it as trivial: patterns cycle continuously; what you witness depends on when/how you synchronize with them.
+Now put a wheel in a stream to measure the current. The wheel leaves a wake. Whether sampling changes what is sampled depends on the physical interaction.
 
-*Precision note: The CRT's electron beam scans sequentially — this is the correct description of the CRT device. The Planck grid itself updates in parallel: all cells evaluate tensions simultaneously and step forward together. The CRT analogy describes how observers sample a fast-cycling process, not how the substrate updates.*
+*Precision note: The CRT's electron beam scans sequentially — this is the correct description of the CRT device. The Planck grid itself updates in parallel: all cells evaluate tensions simultaneously and step forward together. The CRT analogy describes how witnesses sample a fast-cycling process, not how the substrate updates.*
 
 **The Pendulum Clock Analogy: Instrument Effects vs. Reality**
 
@@ -80,19 +70,11 @@ Think of Intent as a variable in a computer program: it represents something dee
 
 Synchronism proposes a non-anthropocentric foundation from which quantum mechanics, relativity, consciousness, and other phenomena emerge as observer-dependent interpretations. It is broad but incomplete, acknowledging its status as a model—a useful fiction that may be "less wrong" than anthropocentric frameworks for certain mysteries.
 
-**Beyond Multiple Observers**
+**One observer, many witnesses**
 
-Synchronism models reality from a single reference frame—not because there is a privileged observer, but because the model describes pattern dynamics directly rather than through observer-dependent measurements.
+The universe has one all-encompassing MRH. Each witness within it has a fractal MRH shaped by its interactions. A detector can register a photon. A person can read the detector. Those are two interactions with different horizons.
 
-**Pattern Dynamics vs. Observer Effects:**
-- Anthropocentric physics: Multiple observers with conflicting measurements require reconciliation
-- Synchronism: Patterns cycle independently; "observers" are just other patterns synchronizing
-
-**Witnessing Without Observation:**
-What anthropocentric models call "observation" (implying consciousness and measurement affecting reality), Synchronism calls "witnessing" (pattern synchronization). A witness is itself an intent pattern interacting with other patterns—not separate from reality, but part of the same pattern dynamics.
-
-**No Absolute Simultaneity Claim:**
-Synchronism's single-frame approach is a modeling choice for computational tractability, not a claim about absolute time. Observer-dependent effects in relativity emerge at appropriate scales—they are real measured phenomena. Synchronism simply proposes a deeper substrate where these emerge from pattern dynamics rather than being fundamental.
+A modeler can choose a single coordinate frame and specify a common update rule. Those are choices about representation. The observer in the single-observer model is the universe itself. Choosing a frame establishes neither absolute simultaneity nor access to every detail. The model still has to account for measured relativistic effects.
 
 **Limitations and Perspectives**
 

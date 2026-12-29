@@ -4,7 +4,7 @@
 
 **Abstraction**
 
- The process through which patterns at one scale give rise to simplified, higher-level patterns. Enables complexity management through MRH-appropriate simplification.
+A pattern at one scale can retain the effects of interactions at another scale while leaving out details. A count of wheel turns preserves something about the current and omits the path of each drop.
 
 **Cell**
 
@@ -64,7 +64,15 @@
 
 **Markov Relevancy Horizon (MRH)**
 
- The scale at which analysis is most appropriate for a given system. Beyond this horizon, details can be abstracted without losing essential behavior.
+The scope of interactions relevant to a pattern at its scale and over time. Each witness has its own fractal MRH. A pattern at one scale can itself participate in a pattern at another scale.
+
+**Objective and subjective**
+
+Synchronism reserves *objective* for an account including everything. A witness abstracts and therefore has a *subjective* perspective. Accuracy, repeatability and agreement among witnesses remain meaningful within a stated context.
+
+**Observer**
+
+The universe in its entirety. In Synchronism there is one observer, with one all-encompassing MRH.
 
 **Pattern**
 
@@ -80,7 +88,7 @@
 
 **Raster**
 
- The scanning pattern of a CRT, used as analogy for how consciousness samples reality. Different raster rates (synchronization) create different observed phenomena.
+The scan of a CRT screen. A witness can register different images as its exposure time changes.
 
 **Saturation**
 
@@ -88,7 +96,7 @@
 
 **Single Observer**
 
- A modeling assumption (not a metaphysical claim) that coherence patterns can be analyzed as if witnessed from a single reference frame. See conclusion for explicit disclaimers.
+The universe itself, including every interaction at every scale. A choice of reference frame or a rule for updating a model gives a witness no such perspective.
 
 **Sloshing**
 
@@ -100,15 +108,15 @@
 
 **Superposition**
 
- Not a quantum state but the continuous cycling of patterns through their sequences. What appears as superposition is actually mid-cycle observation.
+Section 5.2 explores a proposed description in terms of cycling patterns. Sampling time alone cannot account for the interference discussed in §5.3.
 
 **Synchronism**
 
- The complete framework describing reality as cycling intent patterns witnessed through synchronization.
+A framework for modeling reality through interactions among patterns of Intent.
 
 **Synchronization**
 
- The act of consciousness aligning with specific pattern cycles to witness them. How observation occurs without affecting the patterns themselves.
+Alignment in timing between patterns. Synchronism proposes this as one way a witness can become correlated with another pattern.
 
 **Tension Field**
 
@@ -126,6 +134,10 @@
 
  In Synchronism, not a probability distribution but a description of pattern cycling. No collapse occurs - only synchronization timing changes.
 
+**Witness**
+
+An emergent pattern that participates in interactions within its own fractal MRH. A witness can be a detector, a person or another interacting pattern. Conscious awareness is unnecessary for witnessing.
+
 **Witnessing**
 
- The act of consciousness synchronizing with and experiencing pattern cycles. Passive observation that doesn't alter the patterns themselves.
+Participation in an interaction at the witness's scale. What the witness can register depends on that interaction and its horizon. Whether the interaction appreciably changes the other pattern is a physical question.

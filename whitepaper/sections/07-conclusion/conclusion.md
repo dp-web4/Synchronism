@@ -2,7 +2,7 @@
 
 **What We've Presented**
 
-Synchronism is a computational framework for modeling reality through pattern dynamics rather than observer-dependent measurements. That's it. Not a revolution, not ultimate truth, not spiritual enlightenment—a modeling framework.
+Synchronism models reality through pattern dynamics. The universe itself is the one observer. This paper, too, is a description made by witnesses. Like every abstraction it leaves detail out.
 
 **Core Components:**
 
@@ -10,8 +10,8 @@ Synchronism is a computational framework for modeling reality through pattern dy
 - **Time slices:** Discrete computational steps (tractability, not metaphysics)
 - **Intent reification:** Computational abstraction making "greater force" tractable
 - **Pattern dynamics:** Entities as repeating Intent cycles (whirlpool analogy)
-- **Witnessing:** Interaction between patterns (not conscious observation)
-- **MRH:** Contextual existence boundaries
+- **Witnessing.** An emergent pattern participates in the same dynamics it witnesses. Consciousness is unnecessary.
+- **MRH.** The universe has one all-encompassing horizon. Each witness has its own fractal horizon. Its perspective is subjective even when its measurements are reproducible.
 - **Coherence:** Pattern stability measures
 
 **What We've Claimed (Honestly)**
@@ -46,7 +46,7 @@ Synchronism is a computational framework for modeling reality through pattern dy
 - **Quantum computing arc** (Sessions #266-270): **Born rule reproduced** from coherence conservation as internal-consistency derivation (reproduces the rule, does not predict a deviation from it); quantum speedup re-described as coherent parallelism in Synchronism vocabulary
 - **Thermodynamics arc** (Sessions #271-274): **Carnot efficiency reproduced** from coherence conservation as internal-consistency derivation; entropy = C dispersion is a vocabulary mapping
 - **Cosmology arc** (Sessions #275-279): Big Bang as C=1, dark energy as C floor, heat death as equilibrium
-- **Consciousness arc Phase 1** (Sessions #280-282): *Framing* — Observer described as self-referential coherence concentrator, qualia described as coherence resonance patterns. The "hard problem dissolved" claim is an **identity claim** in this coordinate system, philosophically defensible but not empirically resolved (Kimi 2.6, 2026-05-15, held this point firm). 34 predictions await empirical validation; P280.1/P282.4/P282.6 are the empirical scaffolding that would upgrade the framing to a finding. See [Session #282](https://github.com/dp-web4/Synchronism/blob/main/Research/Session282_Qualia_Coherence.md)
+- **Consciousness arc Phase 1** (Sessions #280-282): *Framing* — Session #280's “observer” describes a proposed self-modeling witness, qualia described as coherence resonance patterns. The "hard problem dissolved" claim is an **identity claim** in this coordinate system, philosophically defensible but not empirically resolved (Kimi 2.6, 2026-05-15, held this point firm). 34 predictions await empirical validation; P280.1/P282.4/P282.6 are the empirical scaffolding that would upgrade the framing to a finding. See [Session #282](https://github.com/dp-web4/Synchronism/blob/main/Research/Session282_Qualia_Coherence.md)
 - **Chemistry framework** (2,679 sessions): **phenomenon-type inventory reaching 2,534 at γ~1** *(corrected 2026-08-22 from “1,913”: that figure is the running counter at Session #2050, and the counter is `sessions − 137` identically — 824/824 (type, session) pairs in `Framework_Summary.md`, zero exceptions. It restates the session count and is not independent evidence of breadth. See §5.12.)*. Two orthogonal channels (electronic/phononic). Era 2 (#134-2660) template-based; Era 1 (#1-133) 60-70% success. Phase 4 **closed** (KSS viscosity bound, Lindemann-KSS, structural entity criterion, allotrope deconfounding, Cooper pair classification): 3 genuine contributions, reparametrization of Debye model. See [Framework Summary](https://github.com/dp-web4/Synchronism/blob/main/Research/Chemistry/Framework_Summary.md)
 - **Dark matter/energy framework** (Sessions #86-246): 52% SPARC success, 99.4% Santos-Santos, S₈ = 0.763 predicted
 - **Gnosis track** (17 sessions): Cross-validation with neural architecture (γ = 2). Empirical phase (#12-17): SAGE/Legion integration, trust-coherence-consciousness synthesis. **The now-public companion program [gnosis-research](https://github.com/dp-web4/gnosis-research) (a 4.5-month autonomous arc) empirically tested the C ≈ 0.50 consciousness threshold in its Session 63 and refuted the value at p < 0.0001** — data cluster near C ≈ 0.64 ≈ φ−1 (a reparametrization candidate, not a confirmation). The 34 downstream neural predictions keyed to 0.50 are now untested *and* mis-anchored; the "phase patterns ARE experience" identity claim is unaffected (philosophically defensible, empirically ungrounded). See [PREDICTIONS.md](https://github.com/dp-web4/Synchronism/blob/main/PREDICTIONS.md) bet B3.

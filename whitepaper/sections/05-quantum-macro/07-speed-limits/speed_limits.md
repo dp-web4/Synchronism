@@ -94,7 +94,7 @@
  - **Nature of Consciousness:** Can consciousness exist at relativistic velocities, or does its complexity impose fundamental limits?
 - **Information vs. Matter:** Simple information patterns face different constraints than complex material structures
 - **Evolutionary Pressure:** Does the universe naturally favor simpler patterns at extreme conditions?
-- **Observer Complexity:** How does the observer's own complexity affect their ability to perceive high-velocity phenomena?
+- **Witness complexity.** How does a witness's own complexity affect its ability to register high-velocity phenomena?
 
 **`f(N)` — the standing open obligation**
 

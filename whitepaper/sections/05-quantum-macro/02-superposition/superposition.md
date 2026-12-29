@@ -32,7 +32,7 @@
  When witness synchronization occurs:
 
  - **Sync establishment:** Witness establishes synchronization with a specific phase of the pattern
-- **No pattern change:** The intent pattern continues its cycle unchanged
+- **Simplifying assumption:** In this illustration the coupling has negligible effect on the cycle. That assumption needs testing for any actual measurement.
 - **Information acquisition:** Witness learns which phase of the cycle is current
 - **Experience crystallization:** Multiplicity of sync possibilities resolves into definite experience
 
@@ -65,5 +65,5 @@ In Synchronism's coordinate system, the paradox is reformulated rather than empi
 
  - **No multiple potentials:** Intent patterns are always in definite states, cycling through their sequences
 - **Witness sync timing:** What appears as "potential" is just incomplete synchronization information
-- **Pattern persistence:** Reality exists independently of observation - patterns cycle regardless of witnesses
+- **Pattern persistence:** A pattern can persist without a person watching it. An interaction with a detector can still change it.
 - **Experience emergence:** What you experience depends on your sync timing, not on creating reality
