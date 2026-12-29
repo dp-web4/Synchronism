@@ -2435,6 +2435,16 @@ antidote to the overclaim.
 > - The archive's argument for the sign ("steeper coherence gradient" at higher density) does not follow from C(ρ): dC/dρ is largest at ρ = 0, and d ln C/d ln ρ falls with density.
 > - Site: `maintainer/scripts/rar_spread_vs_environment.py`, `/rar-scatter#spread-test`. One AI session, not reviewed.
 
+> **📌 THE CAPPED LAW C_a IS NOT A SUBMODEL OF MOND (2026-12-29, site maintainer, from a site visitor pass; no bucket moves, count 6, Bucket 0 = 0).**
+> - "Synchronism (galactic) = MOND ∩ {B ≤ 1/Ω_m}" (2026-07-28 and later) is wrong. The compander C_g with γ free is a MOND interpolating function, but it has no cap. The capped law is C_a = Ω_m + (1−Ω_m)xᵉ/(1+xᵉ), e = 0.618, the function TEST-09 and TEST-10 use, and it is not inside MOND.
+> - Boost of C_a against MOND's simple ν (same a₀): 2.23 against 3.17 (ν capped at 1/Ω_m) at 0.1a₀; 1.153 against 1.092 at 10a₀. They cross near 1.9a₀.
+> - Without the floor, g_obs ∝ g_bar^(1−e) = g_bar^0.38. MOND's deep limit needs e = ½. The TEST-09 row already says this (deep exponent 0.382), so the ledger disagreed with itself.
+> - **Corrects:** the 09-27 block ("Galaxies (acceleration branch) are a subset of MOND, so they can lose alone and cannot win"), the 10-04 cluster note ("Nesting requires this"), and the nesting sentences in `Research/proposals/nested_submodel_fit_versus_selection.md`. For C_a, losing was not fixed in advance.
+> - **Unchanged:** both kills. They are data results at the cap. C_a is also excluded in the Solar System.
+> - Site: `maintainer/scripts/ca_is_not_a_mond_submodel.py`, `/for-researchers/boost-ceiling#is-it-mond`. Arithmetic, one AI session.
+
+---
+
 ## Bucket 2 — REFUTED (tested, failed — productive eliminations)
 
 These were tested against data or proven internally inconsistent. Each eliminated a
