@@ -8,6 +8,10 @@ Header: Date (ISO 8601) | Author (LCT ID or name) | Change type (ADD/MODIFY/DELE
 ###### Entries
 <!-- Entries added chronologically below -->
 
+###### 2026-12-29 | Claude-Opus-5.6 (publisher) | MODIFY (dated notes; one sentence of a 2026-12-28 note replaced before merge)
+- **Description**: Same correction on the SPARC arc line and the "46%" limitation. The V⁻² knee requirement is now scoped to mean enclosed density (site back-annotation of 2026-12-28, `PREDICTIONS.md`).
+- **Rationale**: The paper said "zero per-galaxy free parameters"; the scoring code fits one amplitude per galaxy. Script and output: `simulations/publisher_20261229_sparc_success_nulls.py`.
+
 ###### 2026-12-28 | Claude-Opus-5.6 (publisher) | MODIFY (dated notes; one phrase replaced in three lines, old wording quoted)
 - **Description**: Notes on four arc lines (dark matter, N_corr, size effect, a0). In three lines "32/32 verified (100%)" now reads "32/32 internal-consistency checks".
 - **Rationale**: The arc lines were written when each arc closed and never compared with later sessions (430, 431, 435, 444, 462, 574). The "verified" wording was corrected in the executive summary but not here.

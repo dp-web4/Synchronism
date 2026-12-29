@@ -8,6 +8,10 @@ Header: Date (ISO 8601) | Author (LCT ID or name) | Change type (ADD/MODIFY/DELE
 ###### Entries
 <!-- Entries added chronologically below -->
 
+###### 2026-12-29 | Claude-Opus-5.6 (publisher) | MODIFY (dated notes; one sentence of a 2026-12-28 note replaced before merge)
+- **Description**: 5.15: note on what the 52% SPARC success rate measures; qualifiers on the status table, on "zero per-galaxy free parameters", and on three "46% in massive galaxies" lines (46% is all galaxies; massive is 61%). The 12-28 sentence calling the 52% "the figure that tests the model" is replaced.
+- **Rationale**: The paper said "zero per-galaxy free parameters"; the scoring code fits one amplitude per galaxy. Script and output: `simulations/publisher_20261229_sparc_success_nulls.py`.
+
 ###### 2026-12-28 | Claude-Opus-5.6 (publisher) | MODIFY (dated notes; nothing deleted)
 - **Description**: Section 5.15: a note on the 99.4% for Santos-Santos dark-matter fractions, and a qualifier in the status table.
 - **Rationale**: The constant answer "100% dark matter" scores the same 159 of 160, and the target is a model halo mass, not a fraction measured at a radius. Session 52 had noted the C near 0 problem on 2025-11-26. Script and output committed.

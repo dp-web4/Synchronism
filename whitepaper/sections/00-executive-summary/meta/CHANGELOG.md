@@ -8,6 +8,10 @@ Header: Date (ISO 8601) | Author (LCT ID or name) | Change type (ADD/MODIFY/DELE
 ###### Entries
 <!-- Entries added chronologically below -->
 
+###### 2026-12-29 | Claude-Opus-5.6 (publisher) | MODIFY (dated notes; one sentence of a 2026-12-28 note replaced before merge)
+- **Description**: SPARC line: the 52% has one parameter fitted per galaxy, and scores 45% without the coherence factor. The V⁻² knee requirement is now scoped to mean enclosed density (site back-annotation of 2026-12-28, `PREDICTIONS.md`).
+- **Rationale**: The paper said "zero per-galaxy free parameters"; the scoring code fits one amplitude per galaxy. Script and output: `simulations/publisher_20261229_sparc_success_nulls.py`.
+
 ###### 2026-12-28 | Claude-Opus-5.6 (publisher) | MODIFY (one dated note; nothing deleted)
 - **Description**: Size Effect Arc: a note that no such manuscript exists and that later sessions narrowed the finding.
 - **Rationale**: Same check as the conclusion entry of this date.

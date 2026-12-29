@@ -14,7 +14,7 @@ Autonomous research sessions tested whether coherence dynamics can re-describe a
 | γ = 2 parameter | **DERIVED** | N/A | From thermal decoherence — **but not the value the galaxy sector runs at**; SPARC selects γ ≈ 0.489 ≈ ½ and fitting γ is out-of-sample *harmful* (2026-08-21, below) *[at fixed Υ; SPARC cannot tell ½ from the RAR function's 0.595, CHECKED 2026-11-17 below]* |
 | Golden ratio exponent 1/φ | **VALIDATED** — *checked 2026-11-11: not excluded, not validated (about 2σ preference; MOND's exponent also fits); see note below* | 1σ | Within 1σ of Gaia DR3 best fit (Session #239) |
 | a₀ = cH₀/(2π) | **DERIVED** — *checked 2026-11-11: reproduces Milgrom's known cH₀/6 coincidence, and matches at one mass-to-light ratio only; see note below* | 10% | MOND connection |
-| SPARC rotation curves | **TESTED** | 52% | 46% failure in massive galaxies |
+| SPARC rotation curves | **TESTED** — *checked 2026-12-29: with one parameter fitted per galaxy; see note under "Galactic Scale Validation"* | 52% | 46% failure in massive galaxies *(46% is all galaxies; massive: 61%)* |
 | Santos-Santos DM fractions | **TESTED** — *checked 2026-12-28: not a test of the model; see note under "Galactic Scale Validation"* | 99.4% | Different test than curves *(answering "100% dark matter" for every galaxy also scores 99.4%)* |
 | Ω_Λ = (1 - Ω_m) | **DERIVED** | Exact | From coherence floor (Session #241) |
 | S₈ = 0.763 | **PREDICTED** — *checked 2026-11-11: a retrodiction; the DES/KiDS values it matches predate Session #102; see note below* | Matches DES/KiDS | Independent validation *(not independent: same σ₈ ≈ 0.76 sits 2.4σ from DESI; see note below)* |
@@ -311,7 +311,18 @@ The golden ratio appears because it represents the optimal balance between local
 - **52% success rate** overall
 - **81.8% success** on dwarf galaxies (where effect is strongest)
 - **46% failure** in massive galaxies (known limitation)
-- Zero per-galaxy free parameters
+- Zero per-galaxy free parameters *(checked 2026-12-29: wrong, one is fitted per galaxy; see the note below)*
+
+> **[CHECKED 2026-12-29] What the 52% on SPARC measures.** A galaxy counts as a success when its reduced χ² is below 5 (Sessions #43, #44 and #77). Four statements in the list above, or implied by it, need correcting.
+>
+> - **One parameter is fitted per galaxy.** The code fits a dark-matter amplitude α to each galaxy's own rotation curve, over a range of 0.01 to 100. The critical density also uses that galaxy's measured maximum speed, through two coefficients (0.25 and 1.62) that were themselves fitted to SPARC. With one α for all galaxies, chosen as the best single value, the score is 23%.
+> - **The formula scored is not the one printed in this section.** It is ρ_DM = α(1 − C)ρ^0.30^. The printed G/C(ρ), with the same coefficients and nothing fitted, scores 2%.
+> - **The 46% is the failure rate over all 175 galaxies** in Session #43 (53.7% success). In massive galaxies (V_max of 100 km/s or more) 61% fail.
+> - **The 81.8% on dwarfs is 18 of 22 galaxies** below 50 km/s, with the same fitted α.
+>
+> **How much of the score is coherence?** Setting C = 0 and keeping the fit scores 45% (15 of 22 dwarfs). 20 galaxies succeed only with C and 7 only without it (p = 0.02, not corrected for the two extra coefficients). So the coherence factor helps a little, and most of the score comes from the fitted amplitude and the ρ^0.30^ profile. A flat line with one fitted speed scores 25%. The standard acceleration relation with nothing fitted per galaxy scores 34%, though with a different mass model, so that comparison is indicative only. Replacing the two fitted coefficients with the derived ones (0.028 and 0.5) drops the score from 52.6% to 2.9%, as Session #77 already found.
+>
+> Expectations were committed before the run; three of the six did not hold in full. Script: `simulations/publisher_20261229_sparc_success_nulls.py`.
 
 **Santos-Santos Database:**
 - Tests integrated dark matter fractions at specific radii
@@ -323,7 +334,7 @@ The golden ratio appears because it represents the optimal balance between local
 >
 > **The target is not a measured fraction either.** The first bullet above is wrong: the fractions are not taken at specific radii. The target is 1 − M_bar/M₂₀₀, where M₂₀₀ is the mass of the whole halo. In the source table M₂₀₀ follows from the maximum rotation speed alone, to within 0.001 dex rms, so it is a model halo mass. Any galaxy whose baryons are under 20% of that mass counts as a success. The same table also lists measured velocities. Against the fractions they give, the same predictions succeed for 27% of galaxies at the radius of maximum speed and 24% at the inner radius. Those two figures use one mean density per galaxy, so they grade Session #49's predictions, not the rotation-curve model.
 >
-> Session #52, a day later, noted that these parameters predict C ≈ 0 for all galaxies and replaced them; with its new values the mean error on the same 160 galaxies rose from 3.2% to 17%. The 52% on SPARC rotation curves is the figure that tests the model. Script: `simulations/publisher_20261228_dm_fraction_constant_null.py`.
+> Session #52, a day later, noted that these parameters predict C ≈ 0 for all galaxies and replaced them; with its new values the mean error on the same 160 galaxies rose from 3.2% to 17%. The 52% on SPARC rotation curves is a different kind of test, with its own limits (note of 2026-12-29 above). Script: `simulations/publisher_20261228_dm_fraction_constant_null.py`.
 
 **DF2/DF4 Resolution (Session #97):**
 These "dark matter deficient" ultra-diffuse galaxies appeared to contradict the model. Resolution: both are satellites of NGC 1052 (~80 kpc). Tidal stripping preferentially removes low-C envelope, leaving high-C core with G_eff ≈ G. Consistent with model, not contradictory.
@@ -339,7 +350,7 @@ These "dark matter deficient" ultra-diffuse galaxies appeared to contradict the 
 > **Consequence, stated narrowly.** The claim inscribed 2026-08-23 in `PREDICTIONS.md` — that "admitting ANY non-local C-contribution invalidates the `C local ⇒ EFE = 0` derivation *globally*" — is **withdrawn**: it is refuted by the computation above. What the DF2 repairs refute is the one-line gloss *"(C depends only on local ρ)"* carried on the site's `/mond-unification` page, not the derivation, which this section states correctly and which the site's own earlier findings also state correctly. **EFE = 0 is therefore doubly, not triply, compromised**: mutually exclusive with RAR-viability (2026-08-15 — and that exclusivity holds precisely because the one viable coupling is ∇Φ-keyed, per 2026-08-22, which *is* Φ-dependence), and screened from clean test by the boost ceiling on pressure-supported dwarfs (2026-08-23). Refutation count **unchanged at 6**; Bucket 0 unchanged (0). Verification script `simulations/efe_locality_vs_phi_dependence.py`.
 
 **Honest Assessment:**
-The 46% SPARC failure rate in massive galaxies is informative—the model has boundaries. We're exploring whether coherence explains apparent dark matter, not claiming proof.
+The 46% SPARC failure rate in massive galaxies *(2026-12-29: 46% is the rate over all galaxies; in massive galaxies it is 61%)* is informative—the model has boundaries. We're exploring whether coherence explains apparent dark matter, not claiming proof.
 
 ---
 
@@ -510,7 +521,7 @@ Current high-z stellar TFR shows evolution in the right direction (KMOS³D, MOSD
 - Connection between galactic tanh(log ρ) and cosmic C(a) forms
 
 **Empirical:**
-- 46% SPARC failure rate in massive galaxies unexplained
+- 46% SPARC failure rate in massive galaxies unexplained *(2026-12-29: 46% is the rate over all galaxies; in massive galaxies it is 61%, §5.15 note)*
 - High-z BTFR needs more data for definitive test
 - GW amplification in MOND regime untested
 
@@ -524,7 +535,7 @@ Current high-z stellar TFR shows evolution in the right direction (KMOS³D, MOSD
 
 **With Confidence:**
 - Coherence function form derived from information theory
-- Empirical validation on dwarf galaxies (81.8%)
+- Empirical validation on dwarf galaxies (81.8%) *(2026-12-29: 18 of 22 galaxies, one parameter fitted to each; 15 of 22 without the coherence factor)*
 - MOND-Synchronism mathematical equivalence
 - Golden ratio exponent validated (1σ of Gaia DR3) *[CHECKED 2026-12-16: not excluded by DR3, not validated; the first DR4 analysis disagrees with the formula. See the 2026-12-16 update under the status table.]*
 - Ω_Λ = (1 - Ω_m) derived from coherence floor
