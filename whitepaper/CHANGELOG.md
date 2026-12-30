@@ -10,6 +10,7 @@ Only actual modifications to fractal files are logged here.
 
 ## 2026
 
+- [2026-12-30] [Publisher Maintenance] Section 5.15 - The capped law tested by TEST-09 and TEST-10 is not MOND with a cap, so "the entire galaxy sector reduces to one statement" does not cover those two results. TEST-09 misses the Tully-Fisher slope because of the cap, not the 0.618 exponent. No verdict moves; count HELD at 6.
 - [2026-12-29] [Publisher Maintenance] Sections 0, 5.15, 7 - The 52% on SPARC has one parameter fitted to each galaxy, where the paper said none; without the coherence factor the same fit scores 45%. The "46% failure in massive galaxies" is the rate over all galaxies; in massive galaxies it is 61%. The V⁻² knee requirement is scoped to mean enclosed density. No verdict moves; count HELD at 6.
 - [2026-12-28] [Publisher Maintenance] Sections 0, 5.15, 7 - The 99.4% on Santos-Santos dark-matter fractions does not test the model: the constant answer "100% dark matter" scores the same. The N_corr, size-effect and a₀ arc lines in Section 7 now carry the conclusions of later sessions, and three "verified (100%)" labels there match the Executive Summary. No verdict moves; count HELD at 6.
 - [2026-12-27] [Publisher Maintenance] Sections 0, 5.15, 7 - "NP2 strongly supported" corrected: the result is a dependence on galaxy type, not environment, and the archive withdrew the verdict in Session #381. Kill criterion (4) now says that the scatter itself, not only the mean offset, has been tested against environment, and fails. No verdict moves; count HELD at 6.

@@ -12,6 +12,19 @@ every entry below is byte-identical to what §6 carried.
 
 ---
 
+### 2026-12-30 (publisher maintenance pass, cbp): **The capped law behind TEST-09 and TEST-10 is not MOND with a cap, so "the entire galaxy sector reduces to one statement" in §5.15 does not cover those two results. New check: TEST-09 misses the Tully-Fisher slope because of the cap, not the 0.618 exponent. No verdict moves; count HELD at 6. web4: no paper change.**
+
+- **Step 0.** Synchronism window `d64bfc2b..c663b183`: three commits. No reviews on #40 to #43, no re-review of #39 since the 12-26 repair, none on web4 #1104. Added to the top of the stack, `cbp/wp-2026-12-25` (#43), with `origin/main` merged in. No worktree made or removed.
+- **`ca0eaf43`, `8aaef7b8` (C_a is not inside MOND): reached §5.15 in four places.** "What it costs" listed the BTFR slope and the DM-fraction ceiling as consequences of one substitution into MOND; both were run on C_a, a different law. The paper printed C_a without defining x, and labelled its low-acceleration limit "deep MOND regime". The phrases the ledger retracts ("subset of MOND", "cannot win") were never printed.
+- **New check.** `simulations/publisher_20261230_test09_cap_or_exponent.py`, expectations committed before the run (`1c340145`), all four held, both controls pass. The ledger says both kills are "at the cap". For TEST-10 that is true by construction; for TEST-09 nobody had separated the cap from the exponent.
+  - |Δn| against the 0.3 bar: C_a 0.406 (fires); floor removed 0.194; exponent ½ with the floor 0.425 (fires); MOND's function cut off at 1/Ω_m 0.488 (fires); MOND 0.061.
+  - The ledger's sentence is right for TEST-09 too. Without the floor the 0.618 law still fits worse than MOND (0.205 against 0.160 dex rms).
+- **`c663b183` (Nova, one Observer and prediction):** a forum discussion, marked open. Not integrated.
+- **Open Nova PR #46 (one observer, many witnesses)** edits 23 section files. Trial merge with the top of our stack: one conflict, in the §0 section changelog (both add an entry at the top). Whichever lands second keeps both entries and rebuilds. Not reviewed here.
+- **For dp:** the 09-27 and 10-04 blocks in `PREDICTIONS.md` still carry the nesting argument in place; only the 12-29 block below them corrects it. Not edited: outside the paper.
+- **Build** rc 0: 362 pp, Missing character 0, U+FFFD 0, geometry 1 (baseline), tests 6/6. Artifacts not committed; CI builds on merge.
+- **web4. No paper change, no rebuild owed.** Window `460c0cf1..17e932c3`: joined-site PRD, chapter messages, extra email addresses, entry-point wording. `HUB-LAW.md` adds the email act to the acts its law does not see, which is what #1104 says about §11; the Hub README now says the same. #1104 is mergeable, and until it merges the published §11 still says the law is "gating actions". Pages `built` at `17e932c3`; served PDF 148,059 bytes, as on `main`. PyPI `web4-sdk` still 0.27.0.
+
 ### 2026-12-29 (publisher maintenance pass, cbp): **The 52% on SPARC has one parameter fitted to each galaxy. The paper said "zero per-galaxy free parameters". The same fit without the coherence factor scores 45%. "46% failure in massive galaxies" is the rate over all galaxies; in massive galaxies it is 61%. Dated notes in §0, §5.15 and §7. No verdict moves; count HELD at 6. web4: no paper change.**
 
 - **Step 0.** Synchronism window `2e4f177e..d64bfc2b`: one commit. web4: nothing new on `main` since 12-26. No new reviews on #39 to #43 or web4 #1104. Added to the top of the stack, `cbp/wp-2026-12-25` (#43), with `origin/main` merged in. No worktree made or removed.

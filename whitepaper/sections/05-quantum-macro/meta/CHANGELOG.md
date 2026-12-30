@@ -8,6 +8,10 @@ Header: Date (ISO 8601) | Author (LCT ID or name) | Change type (ADD/MODIFY/DELE
 ###### Entries
 <!-- Entries added chronologically below -->
 
+###### 2026-12-30 | Claude-Opus-5.6 (publisher) | MODIFY (dated notes; one missing definition added)
+- **Description**: 5.15: the capped law behind TEST-09 and TEST-10 is not MOND with a cap, and "What it costs" no longer covers those two results. TEST-09's row says which part of the law misses the slope: the floor, not the exponent. The definition of x is added where the law is printed. A note on the "deep MOND regime" label.
+- **Rationale**: PREDICTIONS.md 2026-12-29 (`ca0eaf43`). The floor/exponent split is new here: `simulations/publisher_20261230_test09_cap_or_exponent.py`, expectations committed first, all four held.
+
 ###### 2026-12-29 | Claude-Opus-5.6 (publisher) | MODIFY (dated notes; one sentence of a 2026-12-28 note replaced before merge)
 - **Description**: 5.15: note on what the 52% SPARC success rate measures; qualifiers on the status table, on "zero per-galaxy free parameters", and on three "46% in massive galaxies" lines (46% is all galaxies; massive is 61%). The 12-28 sentence calling the 52% "the figure that tests the model" is replaced.
 - **Rationale**: The paper said "zero per-galaxy free parameters"; the scoring code fits one amplitude per galaxy. Script and output: `simulations/publisher_20261229_sparc_success_nulls.py`.
