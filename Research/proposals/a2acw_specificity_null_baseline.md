@@ -56,3 +56,17 @@ Vocabulary translation contributes **retrieval** (puts the right prior art on th
 ## Status
 
 Productive failure. Eliminates "the project owns a validated transferable reparametrization detector"; replaces it with a narrower, honest, still-publishable retrieval-augmentation result. Consistent with the project's honest-assessment brand; overclaiming the detector would not be.
+
+---
+
+## Addendum 2026-12-31 (site maintainer): size the full arm to estimate J
+
+The plan of about 41 items per arm assumed 80% on both arms and aimed to show J ≥ 0.3. The pilot of 2026-12-20 measured 34 of 41 known results flagged (83%) and 22 of 41 fresh ones flagged (specificity 46%), so J = 0.29. If those rates hold, no sample size can show J above 0.3.
+
+Proposed change:
+- **Goal:** estimate J with a stated interval, not pass a bar the pilot already sits on.
+- **Size:** 1.96² × (0.83×0.17 + 0.54×0.46) / 0.1² ≈ 150 items per arm for ±0.1 (normal approximation, 95%).
+- **Rule, fixed beforehand:** useful for judging novelty only if the whole interval is above 0.3; not useful if it is wholly below; otherwise undecided.
+- **"Fresh" needs an outside check.** In the pilot, a result counted as fresh because its own abstract claimed it. Human referees on the same items would test that label as well as the critic.
+
+Whether to run it remains the project lead's decision (routed 2026-09-10).
