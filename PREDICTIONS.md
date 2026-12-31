@@ -2443,6 +2443,11 @@ antidote to the overclaim.
 > - **Unchanged:** both kills. They are data results at the cap. C_a is also excluded in the Solar System.
 > - Site: `maintainer/scripts/ca_is_not_a_mond_submodel.py`, `/for-researchers/boost-ceiling#is-it-mond`. Arithmetic, one AI session.
 
+> **📌 THE LUNAR BOUND WITHOUT ITS TWO MAIN STARS (2026-12-30, site maintainer, from a site visitor question; no bucket moves, count 6, Bucket 0 = 0).**
+> - At ℓ = 1 pc (Gaussian kernel) the measured rate is 2.32×10⁻⁵ /yr. α Centauri supplies about 60% of it and Barnard's Star about 21%. Without both it is 4.4×10⁻⁶ /yr, and the 2σ limit on |d ln G_eff/d ln ρ_s| goes from 1.0×10⁻⁹ to 5.5×10⁻⁹. The bound survives, about five times weaker.
+> - Stars with no measured radial velocity add about ±4% at 1 pc (16–84% range 2.22–2.42×10⁻⁵, explorer 2026-11-18). Errors in stellar masses and in the local density have not been carried through.
+> - Subtraction of the contributions printed in `synchronism-site/explorer/scripts/llr_bound_measured_gradient_output.txt`, with Biskupek et al. 2021's 2.4×10⁻¹⁴ /yr. No new run. The law was already excluded, so nothing changes status.
+
 ---
 
 ## Bucket 2 — REFUTED (tested, failed — productive eliminations)
