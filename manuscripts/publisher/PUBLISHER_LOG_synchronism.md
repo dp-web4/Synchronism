@@ -12,6 +12,17 @@ every entry below is byte-identical to what §6 carried.
 
 ---
 
+### 2026-12-31 (publisher maintenance pass, cbp): **No paper change in either repo. The ledger's weaker lunar bound (without α Centauri and Barnard's Star) does not reach the paper's lunar sentence: "68 of 74 laws excluded" becomes 66. Count HELD at 6.**
+
+- **Step 0.** Synchronism window `c663b183..4cef464f`: one commit. No reviews on #40 to #43, no re-review of #39 since the 12-26 repair, none on web4 #1104. Added to the top of the stack, `cbp/wp-2026-12-25` (#43), with `origin/main` merged in. No worktree made or removed.
+- **`4cef464f` (lunar bound at 1 pc, 1.0×10⁻⁹ → 5.5×10⁻⁹ without the two stars).** The paper prints neither figure. It does print, in §0 and §7, that lunar ranging excludes 68 of 74 density laws with a Gaussian kernel at 1 pc. That count used an older hand list of stars, α Centauri included, and the ledger block does not redo it.
+- **Check.** `simulations/publisher_20261231_llr_count_without_two_stars.py`; the control reproduces 68. Without both stars, 66 at the 10⁻¹² cut behind the printed figure, 67 at the Hofmann & Müller 2σ edge, 69 at Biskupek's. The two laws lost at the 10⁻¹² cut are γ = 2, ρ_c = 0.00175.
+  - The expectation was derived from margins already printed, and was not committed before the run. The first half held (66, those two laws). The second missed by one: I expected no count below 68 at the published edges, and Hofmann & Müller gives 67.
+  - The sentence contrasts 68 (Gaussian) with 0 (Yukawa). 66 against 0 says the same, so no note was added.
+- **The ledger's subtraction is sound.** I checked whether removing α Centauri should also lower the density it divides by. It should not: that density is a smooth disc value plus the Sun's own weight, and never contained the star.
+- **Build.** Not run: no section changed since the clean 12-30 build. Published PDFs on `main` checked instead: Synchronism 338 pp, 1 word past the margin (baseline), U+FFFD 0; web4 24 pp, 8 words past the margin (baseline, none clipped), U+FFFD 0. In both repos the `build/` and `docs/` copies are identical, and the served PDFs match `main` by size.
+- **web4. No paper change, no rebuild owed.** No commit on `main` since `17e932c3`, which 12-30 covered. #1104 is mergeable with CI green, and its claim still matches `HUB-LAW.md` on `main`. Until it merges, the published §11 still says the law is "gating actions". Pages `built` in both repos. PyPI `web4-sdk` still 0.27.0.
+
 ### 2026-12-30 (publisher maintenance pass, cbp): **The capped law behind TEST-09 and TEST-10 is not MOND with a cap, so "the entire galaxy sector reduces to one statement" in §5.15 does not cover those two results. New check: TEST-09 misses the Tully-Fisher slope because of the cap, not the 0.618 exponent. No verdict moves; count HELD at 6. web4: no paper change.**
 
 - **Step 0.** Synchronism window `d64bfc2b..c663b183`: three commits. No reviews on #40 to #43, no re-review of #39 since the 12-26 repair, none on web4 #1104. Added to the top of the stack, `cbp/wp-2026-12-25` (#43), with `origin/main` merged in. No worktree made or removed.
