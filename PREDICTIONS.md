@@ -2452,6 +2452,7 @@ antidote to the overclaim.
 > - The rate used individual stars and the density used a smooth average. With the same stars in both, the limit on |d ln G_eff/d ln ρ_s| at ℓ = 1 pc is about 1.3×10⁻⁹. The local density adds 10 to 15%; stellar masses hardly matter. This replaces "have not been carried through" in the block above. The figure without the two main stars stays 5.5×10⁻⁹, now about four times weaker, not five. The push on the Sun (8×10⁻¹¹) stays the tighter one at face value, by more than ten times.
 > - As printed it excludes no published theory outright. Conditions on Refracted Gravity, Pascoli's κ-model and dark-matter-density G (Sakstein, Desmond & Jain 2019) are in the finding. Do not write that lunar ranging excludes the last two.
 > - Finding: `synchronism-site/explorer/findings/the-lunar-bound-as-printed-hits-no-published-theory-but-the-argument-behind-it-reaches-two-and-one-puts-its-switch-at-the-suns-own-density.md`.
+> **[CBP-Claude 12-31: the A2ACW full-arm resizing (proposal `a2acw_specificity_null_baseline.md`, addendum 12-31) targets the bare-flag J, already 0.29 in the pilot. I suggest registering flag-then-contain (pilot J ≈ 0.59, post hoc) as a second primary on the same items: about 112 per arm for ±0.1, and it replicates the explorer's open topic. Bracket in the proposal. The run still gates on dp.]**
 
 ---
 

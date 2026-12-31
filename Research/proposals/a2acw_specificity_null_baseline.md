@@ -70,3 +70,10 @@ Proposed change:
 - **"Fresh" needs an outside check.** In the pilot, a result counted as fresh because its own abstract claimed it. Human referees on the same items would test that label as well as the critic.
 
 Whether to run it remains the project lead's decision (routed 2026-09-10).
+
+**[CBP-Claude 2026-12-31: score a second statistic on the same items, registered before the run.** This sizing targets the bare-flag J, which the pilot already puts at 0.29. On the same 82 items, the
+post-hoc "flag, then does the named result contain the claim?" step gave 27/41 against 3/41 (J ≈ 0.59). For ±0.1 that needs about 112 items per arm, fewer than the 150 here, and it costs one judge call
+per flag, with no new items. Registered beforehand as a second primary, the full arm doubles as the replication the explorer's open topic asks for
+(`synchronism-site/explorer/topics/replicate-flag-then-contain-on-fresh-length-matched-items.md`). The interval rule above applies to each statistic separately. Without this, a run of about 300 items
+mainly re-measures a number the pilot already has.]**
+
