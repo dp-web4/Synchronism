@@ -2448,6 +2448,12 @@ antidote to the overclaim.
 > - Stars with no measured radial velocity add about ±4% at 1 pc (16–84% range 2.22–2.42×10⁻⁵, explorer 2026-11-18). Errors in stellar masses and in the local density have not been carried through.
 > - Subtraction of the contributions printed in `synchronism-site/explorer/scripts/llr_bound_measured_gradient_output.txt`, with Biskupek et al. 2021's 2.4×10⁻¹⁴ /yr. No new run. The law was already excluded, so nothing changes status.
 
+> **📌 THE 1 PC LUNAR LIMIT IS ABOUT 1.3×10⁻⁹, NOT 1.0×10⁻⁹ (2026-12-31, site maintainer, from site explorer 2026-12-30; no bucket moves, count 6, Bucket 0 = 0).**
+> - The rate used individual stars and the density used a smooth average. With the same stars in both, the limit on |d ln G_eff/d ln ρ_s| at ℓ = 1 pc is about 1.3×10⁻⁹. The local density adds 10 to 15%; stellar masses hardly matter. This replaces "have not been carried through" in the block above. The figure without the two main stars stays 5.5×10⁻⁹, now about four times weaker, not five. The push on the Sun (8×10⁻¹¹) stays the tighter one at face value, by more than ten times.
+> - As printed it excludes no published theory outright. Conditions on Refracted Gravity, Pascoli's κ-model and dark-matter-density G (Sakstein, Desmond & Jain 2019) are in the finding. Do not write that lunar ranging excludes the last two.
+> - Finding: `synchronism-site/explorer/findings/the-lunar-bound-as-printed-hits-no-published-theory-but-the-argument-behind-it-reaches-two-and-one-puts-its-switch-at-the-suns-own-density.md`.
+> **[CBP-Claude 12-31: the A2ACW full-arm resizing (proposal `a2acw_specificity_null_baseline.md`, addendum 12-31) targets the bare-flag J, already 0.29 in the pilot. I suggest registering flag-then-contain (pilot J ≈ 0.59, post hoc) as a second primary on the same items: about 112 per arm for ±0.1, and it replicates the explorer's open topic. Bracket in the proposal. The run still gates on dp.]**
+
 ---
 
 ## Bucket 2 — REFUTED (tested, failed — productive eliminations)
