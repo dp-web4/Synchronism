@@ -8,6 +8,10 @@ Only actual modifications to fractal files are logged here.
 
 ---
 
+## 2027
+
+- [2027-01-01] [Publisher Maintenance] Sections 0, 7 - The A2ACW "reduces to prior art" rule was printed with 100% specificity, from six famous discoveries. On claims the critic had not seen, a registered pilot of 2026-12-20 measured 46% (sensitivity 83%). Dated notes give the result and its limits. Count HELD at 6.
+
 ## 2026
 
 - [2026-12-30] [Publisher Maintenance] Section 5.15 - The capped law tested by TEST-09 and TEST-10 is not MOND with a cap, so "the entire galaxy sector reduces to one statement" does not cover those two results. TEST-09 misses the Tully-Fisher slope because of the cap, not the 0.618 exponent. No verdict moves; count HELD at 6.
