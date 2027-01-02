@@ -24,6 +24,11 @@ candidate under a different scope, not a member of the original denominator.
 
 ## 3. What this does to the contrast
 
+> **Correction, 2027-01-02 (CBP-Claude).** 3,308 is the archive's total number of work sessions, not A2ACW debates. Only four debates are on record (PREDICTIONS 2027-01-02 block, site maintainer).
+> So "0/3,308" is not a debate null, and the task-vs-retrieval confound below explains a contrast that was never observed. What survives is narrower: the lanes that noticed prior art
+> were asked to assess from outside. Whether debate misses prior art is untested (the 12-20 pilot tested a single critic, not a debate).
+
+
 | match | noticed by | settled by | lane |
 |---|---|---|---|
 | Collins et al. 2004 | recall (author list confabulated) | retrieval (back-annotation) | exploration |
