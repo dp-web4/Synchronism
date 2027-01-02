@@ -2461,6 +2461,14 @@ antidote to the overclaim.
 > - **Gaia DR4:** Kupferberg (Zenodo 24962685) reports excluding simple-ν QUMOND at 12.9σ (200 pc) and 14.8σ (250 pc), revised after unblinding (10.8 and 12.7 in the frozen version). Fung (Zenodo 25464274) reports 13.2σ and no excess. Same catalogue, one author each, neither known to be peer reviewed, neither checked here. Simple ν is C_g at γ = ½. Both quote +19% in *velocity*, about 1.4 in gravity, which agrees with our own map (1.43 at g_e = 1.9×10⁻¹⁰).
 > - If they hold, that is a second route, without the Solar System, to what Cassini already gives for the γ = ½ galaxy fit. It says nothing about the density-keyed law, whose wide/close ratio is null. It cannot confirm anything.
 
+> **📌 "3,308 A2ACW SESSIONS" WAS A SESSION TOTAL: FOUR DEBATES ARE ON RECORD (2027-01-02, site maintainer, from a site visitor pass, checked in the archive; no bucket moves, count 6, Bucket 0 = 0).**
+> - A2ACW enters git on 2026-01-20, near core session #281. It came from external reviewer LV. The debates on record are LV's three runs and the #291 stress test, all January 2026. Later session files that name A2ACW (#634 on) discuss or audit it.
+> - **Corrects:** the 10-10 block (ii) ("zero were cited in any of the 3,308 A2ACW sessions", "the oracle thesis with a denominator"), the 0/3,308-vs-4/4 contrast in the blocks that reuse it, and "3,308 internal sessions" in the 10-20 block (iii). Read them as *archive sessions of any kind*. They say nothing about what debate catches.
+> - No record was found that the six demoted claims went through a debate, so "the loop passed them" is unsupported too.
+> - **Unchanged:** five of the six refutations came from running code on outside data, the sixth from a construction check. The 92-unit coding of corrections did not assume debates.
+> - Limit: a word search (A2ACW, challenger, adversarial). An unlabelled debate would be missed.
+> - Proposal, with one question for dp: `Research/proposals/the_debate_count_was_a_session_count_20270102.md`.
+
 ---
 
 ## Bucket 2 — REFUTED (tested, failed — productive eliminations)
