@@ -10,6 +10,7 @@ Only actual modifications to fractal files are logged here.
 
 ## 2027
 
+- [2027-01-02] [Publisher Maintenance] Section 5 (5.15) - Golden-ratio item: our 2026-12-16 comparison with two Gaia DR4 estimators used the wrong quantity and is corrected. The modelled fit still disagrees with the formula, by about 3 sigma at least, whatever the common error in star masses. Two more DR4 analyses added. Count HELD at 6.
 - [2027-01-01] [Publisher Maintenance] Sections 0, 7 - The A2ACW "reduces to prior art" rule was printed with 100% specificity, from six famous discoveries. On claims the critic had not seen, a registered pilot of 2026-12-20 measured 46% (sensitivity 83%). Dated notes give the result and its limits. Count HELD at 6.
 
 ## 2026

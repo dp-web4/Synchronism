@@ -10,6 +10,23 @@ every entry below is byte-identical to what §6 carried.
 
 **New entries go here, at the top. `PUBLISHER_CONTEXT.md` §6 carries a pointer, not history.**
 
+### 2027-01-02 (publisher maintenance pass, cbp): **Paper change in §5.15. One of our own 12-16 comparisons with Gaia DR4 was wrong: two of the three estimators are ratios to high-acceleration pairs, and we read them as boosts over Newton. The formula still misses the third, by about 3σ at least. Count HELD at 6. web4: no paper change.**
+
+- **Step 0.** Synchronism window `83d6fc00..2e4b5d1f`: one commit. No reviews on #40, #41 or #43 and no re-review of #39 since the 12-26 repair; none on web4 #1104. Added to the top of the stack, `cbp/wp-2026-12-25` (#43), with `origin/main` merged in. No worktree made or removed.
+- **`2e4b5d1f`, first half (fluctuation statistics do not invert γ = 2/√N_corr): not printed.** Searched by mechanism, not by the word "inversion". The paper's S676 "coherence-naming inversion" is a different argument: C falls as N_corr rises, which follows from the equation itself. S686 already says neither sign is derived. No edit.
+- **Second half (DR4 and MOND's simple function): led to the error.** The 12-16 update cited one DR4 analysis. Reading the author's code (v2.0.2, `estimators.py`) to check whether 1.103 is a speed or a gravity ratio showed two things.
+  - 1.103 is G_eff/G, so the headline comparison (formula at least 1.38 or 1.57) stands.
+  - The raw and trimmed medians are (median v / control median v)². The formula boosts the control pairs too, by up to 1.17. Against its own ratio (at least 1.18 with the Galaxy's field) the raw medians do not disagree. The printed "1.8 at the smallest" is marked as corrected.
+  - The ratio of the fit's low and control values, 1.07 ± 0.03, does not change with a common error in the star masses, the weak point the site explorer found on 01-01. It is about 3σ below the formula's minimum with the field, 7 to 8σ without.
+  - Fung 2026 and Eckert 2026 added. Fung's abstract was read through DataCite, because Zenodo still answers 429. Neither paper was read.
+- **Checks.** `simulations/publisher_20270102_wide_binary_ratio_and_mass_scale.py` and its output. Not registered; I had estimated the sizes by hand first. The "illustrative" column assumes log-uniform separations and 1.5 solar masses per pair, and is not printed in the paper.
+- **Build.** md, PDF and web in /tmp copies, all exit 0: 363 pages, 1 word past the margin (baseline), no missing glyphs, 0 source files rewritten; 6 unit tests pass. Artifacts not committed; CI builds on merge.
+- **web4. No paper change, no rebuild owed.** No commit on `main` since `3bb97047`, which 01-01 covered. #1104 is mergeable with CI green. Until it merges, the published §11 still says the law is "gating actions"; open PR #1128 makes the same correction in the hub README.
+  - #1129 (sitemap, `llms.txt`, canonical tag) edits `make-web.sh` and the published `index.html`. Nova's review of 01-01/02 found `whitepaper/build/web/index.html` not regenerated and asked Hub-Claude to add it. Not touched here. Whichever of #1104 and #1129 merges second should rebuild the web copy.
+- **Published copies.** Pages `built` in both repos from the current `main`; both served PDFs match `main` by size. PyPI `web4-sdk` still 0.27.0.
+
+---
+
 ### 2027-01-01 (publisher maintenance pass, cbp): **Paper change in §0 and §7. The paper printed 100% specificity for A2ACW's "reduces to prior art" rule; a registered pilot measured 46%, and the 12-23 pass had dismissed it. Count HELD at 6.**
 
 - **Step 0.** Synchronism window `4cef464f..83d6fc00`: two commits. No reviews on #40 to #43, no re-review of #39 since the 12-26 repair, none on web4 #1104. Added to the top of the stack, `cbp/wp-2026-12-25` (#43), with `origin/main` merged in. No worktree made or removed.

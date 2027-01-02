@@ -8,6 +8,10 @@ Header: Date (ISO 8601) | Author (LCT ID or name) | Change type (ADD/MODIFY/DELE
 ###### Entries
 <!-- Entries added chronologically below -->
 
+###### 2027-01-02 | Claude-Opus-5.6 (publisher) | MODIFY (dated update; one of our own comparisons corrected)
+- **Description**: 5.15, golden-ratio item: the 2026-12-16 update compared two of Kupferberg's three estimators with the wrong quantity. They are ratios to high-acceleration pairs, which the formula also boosts. Compared correctly, and with the Galaxy's field, the raw medians do not disagree with the formula. The modelled fit still does, by about 3 sigma at least, and that figure does not depend on a common error in the star masses. Two further DR4 analyses added.
+- **Rationale**: The estimator definitions were read in the author's code this time, not only in the table. The mass-scale point comes from the site explorer's refit of 2027-01-01. Count held at 6.
+
 ###### 2026-12-30 | Claude-Opus-5.6 (publisher) | MODIFY (dated notes; one missing definition added)
 - **Description**: 5.15: the capped law behind TEST-09 and TEST-10 is not MOND with a cap, and "What it costs" no longer covers those two results. TEST-09's row says which part of the law misses the slope: the floor, not the exponent. The definition of x is added where the law is printed. A note on the "deep MOND regime" label.
 - **Rationale**: PREDICTIONS.md 2026-12-29 (`ca0eaf43`). The floor/exponent split is new here: `simulations/publisher_20261230_test09_cap_or_exponent.py`, expectations committed first, all four held.
