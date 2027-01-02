@@ -93,32 +93,50 @@ nonlinearity; monotonic R(I) is defocusing and disperses at a 0% pass rate. See
 [`explorations/2026-06-22-phase1-stage1-localized-oscillation-result.md`](explorations/2026-06-22-phase1-stage1-localized-oscillation-result.md)
 and [PREDICTIONS.md](PREDICTIONS.md) Bucket 2.*
 
-### Saturation makes emergence a *step function*, not a hockey stick
+### Saturation and the onset of emergence are separate questions
 
-This is the most-misread consequence, and it is a reading guide for the whole program.
-Emergence and phase change are **steps**, and a step has three parts:
+Saturation can limit accumulation, transfer, or response. It does not by
+itself establish a flat floor followed by a steep rise. A bounded rise
+with diminishing returns, a smooth switch, and a phase transition are
+different behaviors. Which occurs depends on the complete dynamics,
+the measured quantity, and the conditions of the experiment.
 
-- **The flat floor.** Before the threshold, almost nothing moves. *This can look like
-  refutation* — "no signal, it doesn't work." It isn't; it's the pre-step regime.
-- **The step.** Past the threshold the change is steep and fast. *This can look like
-  unstable, unbounded growth* — a runaway hockey stick. It isn't; it's bounded.
-- **The ceiling.** Saturation arrives, the rise plateaus — **and the ceiling becomes the
-  next floor.** A new stable baseline, from which a later step can rise again.
+The program's Coupling-Coherence experiment supports an early benefit
+from sharing followed by diminishing returns, with no resolved
+floor-before-rise in the tested regimes. Its original Hill exponent
+was 0.608; allowing a free baseline and ceiling gives about 0.91.
+Neither fitted Hill curve has a sigmoid onset on a linear sharing
+axis. Fine-grid and isolated-message tests also find that very sparse
+sharing already helps at the tested group sizes. Hill outperforming
+the compared logarithmic-tanh curve is therefore not evidence that
+"the data preferred the step."
 
-Floor → step → ceiling-that-becomes-the-next-floor is the *signature* of saturation, and it
-is everywhere: phase transitions, emergence, the program's own Coupling-Coherence result (a
-Hill/**step** function beat a smooth tanh by ΔAIC = 4 — the data preferred the step), and
-well outside physics — model capability vs. parameter count (flat, then a sudden jump at a
-scale threshold, then a plateau that becomes the new floor).
+Threshold-like responses require a specified explanation. Candidate
+mechanisms include requirements for several contacts, self-sustaining
+feedback competing with loss, collective connectivity, preferential
+sequestration, and opposing saturable processes. These are examples,
+not a complete list or a claim that every emergence uses one mechanism.
 
-**Why it matters for reading the ledger:** a **bounded plateau is the mechanism working,
-not failing.** (The CHSH result below is a clean case — the local single-observer
-construction *saturates* at S = 2, the classical ceiling, and cannot pass it: a saturation
-wall, drawn honestly.) So in [PREDICTIONS.md](PREDICTIONS.md), keep two things apart that a
-flat curve can blur: a genuine **refutation** (tested against data, failed, eliminated —
-those stay refuted) versus a **flat floor** mistaken for one. The step-function lens is a
-reading guide, not a license to un-refute — but "nothing yet" and "it failed" are different
-claims, and saturation is why.
+"The ceiling becomes the next floor" remains a cross-scale hypothesis:
+a stabilized organization may become a constituent or alter the
+conditions for later organization. A plateau alone does not establish
+that causal relationship.
+
+A flat result is neither automatically a refutation nor automatically
+an unobserved pre-threshold regime. Interpret it against a stated
+prediction, sensitivity, parameter range, system size, and observation
+time. Existing refutations remain refutations. In particular, the
+Bell/CHSH construction's S ≤ 2 ceiling remains a failure to reproduce
+the targeted quantum correlations; calling it saturation does not
+rescue that claim. The substrate and self-confinement refutations
+recorded elsewhere also remain unchanged.
+
+*Status: the universal floor → step → ceiling claim is withdrawn.
+The coupling results characterize the tested learning systems; they
+do not validate the physics substrate or a universal emergence law.*
+
+Research record:
+[reanalysis and correction](Research/proposals/the_step_evidence_has_no_step_20261223.md).
 
 ---
 

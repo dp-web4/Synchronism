@@ -1,0 +1,24 @@
+Retrospective audit; no prediction counts or ledger verdicts change.
+Input: 900 archived rows, 45 sharing levels
+Zero-sharing mean: 0.338860
+Published weighted fit: Hill k=0.608293 half=0.01510619; tanh gamma=0.260955 scale=0.00213316
+Published unweighted RSS score, tanh minus Hill: 4.036788
+Zero-sharing contribution to Hill RSS: 0.906970
+Free endpoints, weighted Hill (baseline, ceiling, k, half): [0.34038268 0.96727198 0.91200124 0.04866709]
+Free endpoints, weighted tanh (baseline, ceiling, gamma, scale): [0.34268318 0.97271844 0.41676768 0.01817362]
+Unweighted RSS score at weighted fits, tanh minus Hill: 7.287833
+Fixed-SE Gaussian residual criterion, tanh minus Hill: 4.194634
+Note: the last criterion omits cross-level covariance and uncertainty in SE estimates.
+Largest sampled slope 14.829000, interval 0.000000 to 0.005000
+Within-level bootstrap k, 1000 resamples, percentile interval: [0.86948965 0.9525677 ]
+Distinct seed values: 149 of 900 rows; maximum reuse: 15
+Seed 142 occurrences: [(0.0, 1), (0.01, 0)]
+Exploratory shared-seed bootstrap k, 1000 completed resamples, percentile interval: [0.83902108 0.98078273]
+This is a sensitivity check, not a calibrated replacement confidence interval.
+PR #42 reproduction: unweighted independent-residual AIC convention; descriptive only.
+45 means | fixed zero baseline, ceiling 1   | Hill k=0.595664 | tanh-Hill=+3.799109
+45 means | free baseline, ceiling 1         | Hill k=0.797362 | tanh-Hill=-17.646285
+45 means | free baseline and ceiling        | Hill k=0.904825 | tanh-Hill=+6.512527
+900 rows | fixed zero baseline, ceiling 1   | Hill k=0.595664 | tanh-Hill=+57.234191
+900 rows | free baseline, ceiling 1         | Hill k=0.797362 | tanh-Hill=-16.059395
+900 rows | free baseline and ceiling        | Hill k=0.904825 | tanh-Hill=+3.680875
