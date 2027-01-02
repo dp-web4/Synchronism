@@ -49,7 +49,7 @@
 
  - **Fractal Resonance:** What resonates at one scale may be dissonant at another
 - **Coherence Depth:** Interaction mode depends on the depth of coherence being witnessed
-- **Observer Context:** The same patterns may exhibit different interaction modes from different witness perspectives
+- **Witness Context:** The same patterns may exhibit different interaction modes from different witness perspectives
 - **Multi-Scale Dynamics:** Patterns can simultaneously resonate at some scales while being dissonant at others
 
 **Interaction Mathematics**

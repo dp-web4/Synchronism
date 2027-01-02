@@ -21,7 +21,7 @@ This appendix provides the key *framings* from the Consciousness Arc (Sessions #
 **Consciousness *re-described as* what coherence does when it models itself.** This is an identity claim within Synchronism's coordinate system, not a derivation.
 
 The Consciousness Arc offers coordinate-system reformulations of three major philosophical problems:
-1. The observer/measurement problem (Session #280) — reformulated as observer-integration-window synchronization
+1. The observer/measurement problem (Session #280) — reformulated as synchronization over a witness’s integration window
 2. Free will vs determinism (Session #281) — reformulated as coherence-guided selection
 3. The hard problem of consciousness / qualia (Session #282) — reformulated as identity claim ("phase patterns ARE experience")
 
@@ -66,6 +66,8 @@ Under this interpretation, the consciousness thresholds correspond to **critical
 
 ## C.3 Observer Definition (Session #280)
 
+Session #280 used “observer” for a proposed **self-modeling witness**. The quotation and formula below preserve that historical label. They define neither the universe as observer nor the minimum conditions for witnessing.
+
 > **An observer is a self-referential coherence concentrator.**
 
 Formal definition:
@@ -73,9 +75,9 @@ $$
 \text{Observer} = \{\text{pattern} \mid C \geq 0.7 \land \text{models}(\text{environment}) \land \text{models}(\text{own modeling})\}
 $$
 
-**Key insight:** Measurement = coherence projection. All interactions project coherence; conscious observers are special only in that they MODEL the projection.
+Session #280 proposes that all interactions project coherence. A self-modeling witness could also model the projection.
 
-This resolves the measurement problem without invoking consciousness as a special physical force.
+This reframes measurement without requiring conscious awareness. Deriving a definite outcome remains a separate question.
 
 ---
 
@@ -152,7 +154,7 @@ This provides a bridge to existing consciousness research while grounding it in 
 | Problem | Traditional Status | Coherence Resolution |
 |---------|-------------------|---------------------|
 | **Hard problem** | Unbridgeable gap | Dissolved: pattern IS experience |
-| **Measurement problem** | Consciousness collapses wavefunction | Resolved: all interactions project coherence |
+| **Measurement problem** | Consciousness collapses wavefunction | Proposed description of interactions as coherence projection |
 | **Free will** | Determinism vs randomness | Third option: coherence-guided selection |
 | **Inverted qualia** | Logically possible | Impossible: same processing = same quale |
 | **Mary's Room** | Non-physical facts? | Acquaintance ≠ propositional knowledge |

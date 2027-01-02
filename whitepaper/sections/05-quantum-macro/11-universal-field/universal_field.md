@@ -77,7 +77,7 @@
 
  The relationship between field and consciousness:
 
- - **Observer effects:** Consciousness interactions with the field
+- **Witnessing.** Patterns participate in field interactions whether or not they are conscious.
 - **Information integration:** Field may serve as substrate for consciousness
 - **Coherent states:** Conscious states may be coherent field configurations
 - **Mind-matter bridge:** Field provides connection between mental and physical
@@ -96,4 +96,4 @@
  - **Fundamental unity:** All phenomena arise from single underlying field
 - **Relational reality:** Reality consists of relationships rather than objects
 - **Dynamic cosmos:** Universe is process rather than collection of things
-- **Observer participation:** Consciousness participates in field dynamics
+- **Conscious participation.** How a conscious witness could arise from field dynamics remains a separate hypothesis.

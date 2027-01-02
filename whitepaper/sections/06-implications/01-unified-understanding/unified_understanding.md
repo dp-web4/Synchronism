@@ -26,7 +26,7 @@ Synchronism doesn't achieve unification. It offers a different perspective that 
 If Synchronism's pattern dynamics framework proves useful, it might suggest connections between:
 
 - **Quantum and classical scales:** Different synchronization rates with same underlying patterns (CRT analogy)
-- **Measurement and reality:** Synchronization timing rather than observer-created reality
+- **Measurement and reality.** A record can depend on both the witness's sampling interval and its physical interaction with the system.
 - **Mind and matter:** Both as pattern interactions at different scales (no dualism needed)
 - **Information and physics:** Information processing as pattern dynamics
 

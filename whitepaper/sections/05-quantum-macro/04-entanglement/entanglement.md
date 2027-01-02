@@ -1,12 +1,12 @@
 ## 5.4 Quantum Entanglement
 
- "Quantum entanglement" is beautifully explained by what we call **"raster entanglement"** - a valuable framing of Synchronism's take on this phenomenon. Imagine two CRT screens displaying identical pictures, perfectly synchronized in their electron beam scanning. No matter how you sample them (human frame rate for pictures, higher rates for flickering, pixel duration for dots), both screens show identical behavior simultaneously - regardless of how far apart they are. No information travels between them; they were synchronized from the start.
+The original **raster entanglement** analogy illustrates shared timing. It fails as a local explanation of Bell correlations, as the check below records. Imagine two CRT screens displaying identical pictures, perfectly synchronized in their electron beam scanning. No matter how you sample them (human frame rate for pictures, higher rates for flickering, pixel duration for dots), both screens show identical behavior simultaneously - regardless of how far apart they are. No information travels between them; they were synchronized from the start.
 
-*Note on the analogy: CRT screens use sequential electron beam scanning — each phosphor cell visited in turn. The Planck grid updates in parallel — all cells simultaneously. The raster entanglement analogy applies to the observer-side: sampling synchronized cycling patterns through an integration window. The underlying mechanism in the grid is more direct: entangled patterns share a global tension structure that the parallel update evaluates simultaneously everywhere, with no scanning required.*
+*The CRT scans sequentially. The Planck grid in this model updates in parallel. The analogy concerns the witness's sampling window. A proposed global field mechanism would need its own quantitative test.*
 
 **Raster Entanglement - The Core Concept**
 
- "Entangled" particles work exactly like synchronized CRT screens:
+The original proposal treated entangled particles like synchronized CRT screens.
 
  - **Identical synchronized cycling:** Two patterns continuously cycling in perfect synchronization
 - **Phase sync guarantee:** Because both patterns cycle identically, syncing with one guarantees a known sync with the other
@@ -34,16 +34,16 @@
 
 **Measuring "Entangled" Particles**
 
- When you measure one "entangled" particle:
+The following claims describe the failed analogy. They cannot account for the results of Bell experiments.
 
- - **Both screens keep scanning:** Like the CRT analogy, both patterns continue their cycles unchanged
+- **Both screens keep scanning.** Here we assume the cameras have negligible effect on the scans.
 - **Same sampling timing:** Whatever sampling rate you use reveals the same result on both
 - **No information transmission:** Just like the CRT screens, nothing passes between the particles
 - **Instantaneous correlation:** Same reason CRT screens show instant correlation - they were always synchronized
 
 **EPR Paradox Resolution**
 
- Einstein-Podolsky-Rosen paradox resolved through Synchronism:
+The original proposal claimed to resolve the Einstein-Podolsky-Rosen paradox on these assumptions.
 
  - **Hidden variables:** Intent patterns contain all necessary information
 - **Completeness:** Quantum mechanics accurately describes intent pattern behavior
@@ -62,7 +62,7 @@
  Factors that break entanglement:
 
  - **Environmental interaction:** External patterns disrupt coherence
-- **Measurement:** Observation forces pattern localization
+- **Measurement:** Coupling to a detector can change the correlations available to another witness
 - **Distance effects:** Longer patterns more susceptible to interference
 - **Time evolution:** Pattern coherence naturally degrades over time
 
@@ -77,9 +77,4 @@
 
 **Implications for Reality**
 
- Pattern synchronization reveals:
-
- - **Reality is relational:** What you experience depends on sync relationships, not intrinsic properties
-- **No observer effect:** Patterns exist and cycle independently - observation is just synchronization
-- **Distance irrelevance:** Spatial separation doesn't affect witness synchronization with patterns
-- **Pattern autonomy:** Reality continues regardless of whether it's witnessed or how it's witnessed
+A common drive can correlate two screens. How two detectors interact with what they measure is a further physical question. The screen analogy supplies neither a rule of zero disturbance nor a mechanism that reproduces Bell violations.

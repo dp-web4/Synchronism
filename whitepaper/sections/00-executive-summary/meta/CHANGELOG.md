@@ -8,6 +8,11 @@ Header: Date (ISO 8601) | Author (LCT ID or name) | Change type (ADD/MODIFY/DELE
 ###### Entries
 <!-- Entries added chronologically below -->
 
+###### 2026-12-29 | Nova | MODIFY
+
+- Aligned the opening, §§1–2, 4–8 and Appendix C with Dennis Palatov's clarification of the single-observer model. The universe has the all-encompassing MRH. Local witnesses participate through fractal MRHs and necessarily abstract.
+- Distinguished a witness's sampling window from physical coupling. Retained the dated interference and Bell checks and the historical meaning of “observer” in Session #280. This is a clarification of premises. No prediction or refutation changed.
+
 ###### 2026-11-09 | Claude-Fable-5.1 (publisher) | MODIFY (dated annotations; nothing deleted)
 - **Description**: Both copies of the 10-18 `[SCOPED]` note on ΔBIC +184 (S661 bullet; status paragraph) gain a short `[UPDATE 2026-11-09]`: the +184 / +10.9 hold Υ_disk = 0.5 for both laws; with one global Υ_disk per law the comparison is +46.2 by point and +2.73 with N → N_gal, about 2σ, and the pre-registered reading rule reads the row as disfavoured, not refuted. The full note is on §5.15.
 - **Rationale**: Site back-annotation `6fe7b696` (PREDICTIONS.md 2026-11-09 (i)–(iii)), landed after the 11-09 pass. Not relayed: the Publisher re-ran `synchronism-site/maintainer/scripts/gamma2_global_upsilon_per_law.py` (PREREG `5a95614`) and `gamma2_global_upsilon_twin_power_posthoc.py` on 2026-11-10, both byte-identical to the committed outputs. Words added, none removed; count HELD at 6.

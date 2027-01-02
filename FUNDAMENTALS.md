@@ -95,15 +95,23 @@ This is not a separate interaction mechanism. Quantum interference, chemical bon
 
 ### Markov Relevancy Horizon (MRH)
 
-The boundary beyond which correlations become negligible for a given pattern's dynamics. The scale at which a pattern can treat "everything else" as averaged bulk behavior.
+For an interacting pattern, the MRH is the scope of interactions relevant to its dynamics at its scale and over time. Beyond it, a pattern may respond to an aggregate effect while individual contributions go unresolved. Its horizon is **fractal**. A pattern built of interacting parts can itself participate in a larger pattern, whose horizon differs from those of the parts.
 
-What matters depends on who's asking. MRH must match complexity — wrong MRH gives either too much detail (can't compute) or too little (miss key dynamics).
+A test of how much information improves a prediction over a chosen time and tolerance can help us locate a horizon. The interactions occur whether or not an analyst runs that test.
 
-### Witnessing (Not Observation)
+### One observer, many witnesses
 
-What anthropocentric models call "observation," Synchronism calls "witnessing" — pattern synchronization. A witness is itself an intent pattern interacting with other patterns. Not separate from reality, but part of the same pattern dynamics.
+**Observer.** Synchronism is a single-observer model. The universe itself is the one observer. Its single, all-encompassing MRH includes every interaction at every scale. Neither the reference frame we choose nor the tick sequence of our model has that role.
 
-The CRT analogy: nothing about the screen changes — only your synchronization timing with the ongoing process changes. **Precision**: CRT sequential scan describes observer sampling. The Planck grid updates in parallel.
+**Witness.** An emergent pattern participating in the same dynamics it witnesses. Each witness interacts within its own fractal MRH. A detector can witness an interaction without a person reading its record. Conscious awareness is a separate question.
+
+**Objective and subjective.** Synchronism reserves *objective* for taking everything into account. A witness necessarily abstracts. Because its abstraction leaves detail out, its perspective is subjective by definition. A count of a paddle wheel's turns can be exact and reproducible while omitting the shape of every ripple. Even a model of the entire universe is a witness's abstraction.
+
+### Witnessing
+
+Witnessing is participation in an interaction. Synchronization is one proposed way patterns can acquire a correlation. How strongly an interaction changes either pattern depends on the coupling.
+
+In the CRT example, changing a camera's exposure can change its image while the screen keeps scanning. That special case gives no general rule of zero disturbance. The CRT's sequential scan illustrates witness sampling. The modeled Planck grid updates in parallel.
 
 ### Gravity
 

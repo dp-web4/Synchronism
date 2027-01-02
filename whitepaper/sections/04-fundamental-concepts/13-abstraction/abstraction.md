@@ -2,6 +2,8 @@
 
  In Synchronism, abstraction is not merely simplification—it is the coherent stabilization of intent distributions across scales. It emerges when the aggregate resonance of lower-level patterns sustains higher-order coherence with reduced informational load. This dynamic process is fundamental to how coherent patterns maintain stability across different scales of witness frames.
 
+A turn of a paddle wheel can stand for the motion of water past many blades. Even a perfect count leaves out the path of each drop. This loss of detail is why Synchronism calls a witness's perspective subjective by definition. Two witnesses can still agree exactly on the count.
+
 **Abstraction as Coherence Stabilization**
 
  Abstraction manifests through resonance-based processes:

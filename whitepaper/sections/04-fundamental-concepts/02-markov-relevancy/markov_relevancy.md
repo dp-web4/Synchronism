@@ -1,10 +1,14 @@
 ## 4.2 Markov Relevancy Horizon (MRH)
 
- The Markov Relevancy Horizon (MRH) represents the optimal scope of analysis for understanding any given phenomenon in Synchronism. It defines the spatial and temporal boundaries within which information is relevant for predicting or explaining a system's behavior.
+A paddle wheel turns in a current. The shape of a distant riverbank may help determine that current, yet the wheel cannot tell us the shape of the bank. What reaches the wheel is the combined effect of many interactions.
+
+The **Markov Relevancy Horizon (MRH)** describes the scope of interactions relevant to a pattern at its scale and over time. Each witness has its own **fractal MRH**. A part of the wheel, the wheel and the mill it drives participate at different scales. Details that matter to one can enter another's dynamics only in aggregate. The universe itself, the one observer, has a single all-encompassing MRH.
+
+To estimate a witness's horizon, specify what you want to predict, over what interval and to what accuracy. Then ask which details change the prediction. This is a way to investigate the horizon. The interactions occur whether anyone models them or not.
 
 **Defining the Horizon**
 
- The MRH encompasses:
+Consider four aspects of a local horizon.
 
  - **Spatial Boundary:** The physical distance beyond which influences become negligible
 - **Temporal Boundary:** The time window beyond which past states become irrelevant
@@ -48,7 +52,7 @@
 
 **Adaptive Horizons**
 
- MRH can change based on:
+A pattern's horizon can change as its interactions change. Our estimate of it also depends on the question we ask and the resources we have.
 
  - **System State:** Different conditions require different scopes
 - **Analysis Purpose:** Different questions need different horizons

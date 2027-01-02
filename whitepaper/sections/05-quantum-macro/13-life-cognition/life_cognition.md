@@ -54,7 +54,7 @@
 
 **Consciousness Arc (Sessions #280-282): Mechanistic Framework**
 
-The Consciousness Arc provides a complete mechanistic account of consciousness via coherence dynamics:
+The Consciousness Arc proposes a mechanism for self-modeling in terms of coherence dynamics.
 
 **Coherence Thresholds (Session #280)**
 
@@ -67,10 +67,11 @@ The Consciousness Arc provides a complete mechanistic account of consciousness v
 
 > **Threshold-value note (2026-06-21):** the **C ≈ 0.50** consciousness threshold (the "Aware" row) was empirically tested by the companion program [gnosis-research](https://github.com/dp-web4/gnosis-research) Session 63 and **refuted at p < 0.0001** — the data cluster near **C ≈ 0.64 ≈ φ−1** (a reparametrization candidate, not a confirmation). The thresholds in this table are therefore **mis-anchored**: the downstream neural predictions keyed to 0.50 are now untested *and* mis-anchored. The identity claim ("phase patterns ARE experience") is unaffected — it stays philosophically defensible but empirically ungrounded. See Appendix C status banner and [PREDICTIONS.md](https://github.com/dp-web4/Synchronism/blob/main/PREDICTIONS.md) bet B3.
 
-**Observer Definition:**
-> An observer is a **self-referential coherence concentrator**—a pattern that models both its environment AND its own modeling process while maintaining C ≥ 0.7.
+**A proposed self-modeling witness (Session #280)**
 
-Measurement = coherence projection. All interactions project coherence; conscious observers are special only in that they MODEL the projection. No mysticism required.
+Session #280 called a pattern that models both its environment and its own modeling process while maintaining C ≥ 0.7 a **self-referential coherence concentrator**. Its historical term “observer” designates a proposed kind of witness here. The threshold is a hypothesis. Neither self-modeling nor that threshold is required for witnessing.
+
+The session describes measurement as coherence projection. A witness might also model that projection. Appendix C retains the original definition and its status.
 
 **Free Will (Session #281):**
 Neither deterministic nor random—**coherence-guided selection**. High-C patterns have multiple trajectories that are genuinely possible; selection is guided (not random) but not determined by prior state alone. "Could have done otherwise" is true for high-C agents.
@@ -148,6 +149,6 @@ This is NOT a philosophical claim but a **testable prediction** (P282.6). The fr
  Life and cognition reveal:
 
  - **Emergent complexity:** Complex phenomena arise from simple pattern interactions
-- **Witness synchronization:** Conscious entities synchronize with independently cycling reality patterns
+- **Witnessing.** A conscious pattern participates in the dynamics it experiences. Synchronization is one proposed form of coupling.
 - **Information fundamental:** Information processing underlies life and mind
 - **Continuity of nature:** No sharp boundary between living and non-living

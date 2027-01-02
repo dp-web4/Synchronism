@@ -49,11 +49,18 @@ That sentence is the whole thing. Unpack it:
   let stable patterns hold. Entities are not objects *in* the field; they are **recurring
   patterns** *of* the field — standing oscillations that persist across ticks.
 
-- **Single-observer** — there is no privileged "observer" standing outside reality
-  collapsing it. An observer is just **another recurring pattern**. What physics calls
-  "measurement" is **synchronization** between the observer-pattern and the
-  observed-pattern — phase-locking, not collapse. There is no view from nowhere; there is
-  only one substrate ticking, and every observer is a pattern inside it.
+- **Single-observer** — the universe itself is the one observer. Its single,
+  all-encompassing Markov Relevancy Horizon (MRH) includes every interaction at
+  every scale. Nothing stands outside it. The grid is our model of the universe.
+  The tick describes how that model updates.
+
+- **Many witnesses** — each interacting pattern within the universe is a witness,
+  participating in the same dynamics it witnesses. Each has its own fractal MRH.
+  A pattern at one scale can itself participate in a larger pattern with a different
+  horizon. A witness abstracts, leaving detail out. Its perspective is therefore
+  subjective. In this vocabulary only taking *everything* into account is objective.
+  Our model, too, is a witness's abstraction. Synchronism proposes that a witness
+  can acquire a record by synchronizing with another pattern (phase-locking).
 
 Everything else — the γ coherence parameter, the chemistry work, the MOND/galaxy work,
 the consciousness threshold — is **downstream probing** of this one move. The probes have
@@ -192,12 +199,11 @@ complex and more accurate — and was fundamentally wrong. Heliocentrism didn't 
 epicycles; it made them vanish, by removing the assumption that put the observer at the
 center.
 
-**The wager:** modern physics may place *the observer* at the center the same way Ptolemy
-placed *the Earth* there.
-
-- Quantum measurement "collapses" the wavefunction — around an observer.
-- Simultaneity is observer-dependent.
-- The observer is treated as separate from the observed; consciousness is privileged.
+**The wager:** what happens if we give up the privileged position of a local
+witness? Physics often uses *observer* for an apparatus, a person or a reference
+frame. We keep conventional terms such as *observer-dependent simultaneity*.
+In Synchronism's own vocabulary the apparatus and the person are witnesses.
+Neither has the perspective of the whole.
 
 Synchronism asks: **what if the paradoxes are epicycles?** What if they are artifacts of
 the observer-centric frame, not features of nature — and removing that assumption makes
@@ -220,7 +226,7 @@ test that matters," below.*
 These are the project's geocentric→heliocentric vehicles. They are **intuition pumps**,
 not derivations.
 
-### CRT: measurement is synchronization, not observation
+### CRT sampling and the synchronization hypothesis
 
 An old cathode-ray-tube screen draws its image by sweeping a single electron beam across
 phosphor, dot by dot. The whole image is *never* simultaneously present — it is a temporal
@@ -230,14 +236,15 @@ average constructed by the viewer's integration window.
 - Watch at millisecond timing: it breaks into scanning bands.
 - Watch at pixel-duration timing: a single dot moving "unpredictably."
 
-**Nothing about the screen changed — only your synchronization timing changed.**
+In this example the screen keeps scanning as you change your sampling interval.
+That assumption belongs to the example. A physical interaction can also change the
+pattern a witness samples.
 
-The claim: "wave-particle duality" is an artifact of *when* you synchronize with an
-unchanging cycling process, not a property of the process. Superposition is *incomplete
-synchronization* with a pattern cycling faster than your sample rate. Entanglement is
-*correlated cycles holding coherence*, not spooky action. (Note the precision in
-FUNDAMENTALS §Witnessing: the CRT's *sequential* scan models the **observer's sampling**;
-the Planck grid itself updates in **parallel**.)
+The proposed extensions to wave-particle duality, superposition and entanglement
+are separate hypotheses. Timing alone fails the interference check in whitepaper
+§5.3. A shared cycle alone fails the Bell test below. As in FUNDAMENTALS §Witnessing,
+the CRT's *sequential* scan illustrates a **witness's sampling**. The modeled
+Planck grid updates in **parallel**.
 
 ### Pendulum clock: relativistic effects may be instrument effects
 
@@ -265,12 +272,12 @@ attacks).*
 Inside the single-observer / pattern-dynamics frame, several "mysteries" become
 restatements rather than paradoxes:
 
-- **Measurement problem** → synchronization timing between observer-pattern and
-  observed-pattern. No collapse; a phase-lock event.
-- **Wave-particle duality** → sampling artifact (the CRT).
+- **Measurement problem** → a witness interacts with another pattern. Synchronization
+  is a proposed mechanism. Naming it supplies no derivation of a definite outcome.
+- **Wave-particle duality** → the timing-only CRT proposal fails the interference check.
 - **Superposition** → incomplete synchronization with a faster cycle.
-- **Entanglement** → two patterns sharing a coherent cycle relative to the one grid; no
-  signal crosses space because "distance" is scan-delay, not a gap.
+- **Entanglement** → a proposed shared coherent cycle. Local pre-synchronization
+  fails the Bell check. See the tested substrate below.
 - **Gravity** → asymmetric Intent-transfer probability down saturation gradients (a
   statistical drift toward saturated cores), not a pulling force; "curvature" → phase/
   frequency shift of surrounding patterns relative to your frame.
@@ -286,15 +293,16 @@ PREDICTIONS.md). That is the honest state, stated up front, not buried.*
 
 ## The one test that matters
 
-A standard coupled-oscillator or digital-physics model is *observer-free* — computed from
-a God's-eye view. The single thing that makes Synchronism **structurally different** is the
-single-observer constraint: **there is no God's-eye view; all measurement is what one
-pattern can reconstruct of another via their mutual phase-lock.**
+A simulation may expose every variable to its programmer. Does a pattern inside
+that simulation have access to the same information? The single-observer model
+requires us to specify what a **local witness** can reconstruct through its own
+interactions. In the test below the proposed channel is mutual phase-lock.
+The programmer's complete state dump still describes only a model.
 
 That constraint is also the only place a **novel, distinguishing prediction** can live. The
 sharp form of the question:
 
-> Can a purely **local** substrate, measured **only** through an observer-pattern's
+> Can a purely **local** substrate, measured **only** through a witness pattern's
 > phase-lock to a target-pattern (with freely chosen measurement settings, à la CHSH),
 > reproduce the **quantum** correlations — *without* superluminal signaling?
 
