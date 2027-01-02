@@ -1,0 +1,85 @@
+n=1024 seed=20261226 dt=0.01 window=0.45
+k=0 reach=0.3 candidates=40/1024
+  passes_with_initial_offset_within_0.02_of_0.5=0
+  intact: steering=0/40 median_min_signed_turn=-0.00001 rad
+  pooled: steering=0/40 median_min_signed_turn=-0.00001 rad
+  ghost: steering=0/40 median_min_signed_turn=-0.00000 rad
+k=12 reach=0.3 candidates=20/1024
+  passes_with_initial_offset_within_0.02_of_0.5=0
+  intact: steering=0/20 median_min_signed_turn=0.04074 rad
+  pooled: steering=0/20 median_min_signed_turn=-0.00000 rad
+  ghost: steering=0/20 median_min_signed_turn=-0.00000 rad
+  repulsion_only: steering=0/20 median_min_signed_turn=-0.00000 rad
+k=12 reach=0.15 candidates=33/1024
+  passes_with_initial_offset_within_0.02_of_0.5=0
+  intact: steering=0/33 median_min_signed_turn=0.02879 rad
+  pooled: steering=0/33 median_min_signed_turn=-0.00000 rad
+  ghost: steering=0/33 median_min_signed_turn=-0.00000 rad
+  repulsion_only: steering=0/33 median_min_signed_turn=-0.00000 rad
+n=1024 seed=20261226 dt=0.01 window=0.65
+k=0 reach=0.3 candidates=182/1024
+  passes_with_initial_offset_within_0.02_of_0.5=0
+  intact: steering=0/182 median_min_signed_turn=-0.00004 rad
+  pooled: steering=0/182 median_min_signed_turn=-0.00005 rad
+  ghost: steering=0/182 median_min_signed_turn=-0.00000 rad
+k=12 reach=0.3 candidates=237/1024
+  passes_with_initial_offset_within_0.02_of_0.5=217
+  intact: steering=217/237 median_min_signed_turn=0.17091 rad
+  pooled: steering=0/237 median_min_signed_turn=-0.00000 rad
+  ghost: steering=0/237 median_min_signed_turn=-0.00000 rad
+  repulsion_only: steering=0/237 median_min_signed_turn=-0.00000 rad
+k=12 reach=0.15 candidates=209/1024
+  passes_with_initial_offset_within_0.02_of_0.5=176
+  intact: steering=176/209 median_min_signed_turn=0.17091 rad
+  pooled: steering=0/209 median_min_signed_turn=-0.00000 rad
+  ghost: steering=0/209 median_min_signed_turn=-0.00000 rad
+  repulsion_only: steering=0/209 median_min_signed_turn=-0.00000 rad
+n=1024 seed=444415 dt=0.01 window=0.65
+k=0 reach=0.3 candidates=208/1024
+  passes_with_initial_offset_within_0.02_of_0.5=0
+  intact: steering=0/208 median_min_signed_turn=-0.00004 rad
+  pooled: steering=0/208 median_min_signed_turn=-0.00005 rad
+  ghost: steering=0/208 median_min_signed_turn=-0.00000 rad
+k=12 reach=0.3 candidates=272/1024
+  passes_with_initial_offset_within_0.02_of_0.5=252
+  intact: steering=252/272 median_min_signed_turn=0.17091 rad
+  pooled: steering=0/272 median_min_signed_turn=-0.00000 rad
+  ghost: steering=0/272 median_min_signed_turn=-0.00000 rad
+  repulsion_only: steering=0/272 median_min_signed_turn=-0.00000 rad
+k=12 reach=0.15 candidates=252/1024
+  passes_with_initial_offset_within_0.02_of_0.5=219
+  intact: steering=219/252 median_min_signed_turn=0.17091 rad
+  pooled: steering=0/252 median_min_signed_turn=-0.00000 rad
+  ghost: steering=0/252 median_min_signed_turn=-0.00000 rad
+  repulsion_only: steering=0/252 median_min_signed_turn=-0.00000 rad
+n=1024 seed=444415 dt=0.005 window=0.65
+k=0 reach=0.3 candidates=208/1024
+  passes_with_initial_offset_within_0.02_of_0.5=0
+  intact: steering=0/208 median_min_signed_turn=-0.00004 rad
+  pooled: steering=0/208 median_min_signed_turn=-0.00005 rad
+  ghost: steering=0/208 median_min_signed_turn=-0.00000 rad
+k=12 reach=0.3 candidates=272/1024
+  passes_with_initial_offset_within_0.02_of_0.5=252
+  intact: steering=252/272 median_min_signed_turn=0.17089 rad
+  pooled: steering=0/272 median_min_signed_turn=-0.00000 rad
+  ghost: steering=0/272 median_min_signed_turn=-0.00000 rad
+  repulsion_only: steering=0/272 median_min_signed_turn=-0.00000 rad
+k=12 reach=0.15 candidates=252/1024
+  passes_with_initial_offset_within_0.02_of_0.5=219
+  intact: steering=219/252 median_min_signed_turn=0.17089 rad
+  pooled: steering=0/252 median_min_signed_turn=-0.00000 rad
+  ghost: steering=0/252 median_min_signed_turn=-0.00000 rad
+  repulsion_only: steering=0/252 median_min_signed_turn=-0.00000 rad
+force, torque, symmetry, isolation and reference checks passed
+sequence k=12
+  +1 cumulative passes 252/272
+  -1 cumulative passes 252/272
+  +1 cumulative passes 252/272
+  -1 cumulative passes 252/272
+  also passed intact mirror test 252
+sequence k=0
+  +1 cumulative passes 0/272
+  -1 cumulative passes 0/272
+  +1 cumulative passes 0/272
+  -1 cumulative passes 0/272
+  also passed intact mirror test 0
