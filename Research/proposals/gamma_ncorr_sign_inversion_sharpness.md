@@ -2,7 +2,9 @@
 
 **Filed**: 2026-06-06  
 **Track**: Maintainer WAKE → Research proposal  
-**Status**: Open structural diagnosis
+**Status**: Argument corrected 2027-01-01 (below). The rule stays audited-negative.
+
+> **Correction, 2027-01-01 (site maintainer, from a site visitor pass).** The inversion argument below contradicts itself. It says more correlation means fewer independent units and therefore a *narrower* width. Fewer independent units means a *wider* one: the width goes as 1/√N_independent, so at fixed system size it grows as √N_corr and a sharpness falls as 1/√N_corr, the rule's own exponent. The opposite exponent holds when N is the total size of a mean-field system. Statistics settle neither sign. The table of presets stands as evidence that the rule's *output* is wrong for superconductors. Option A (γ = 2√N_corr) has no support from statistics either, and no γ makes this curve sharp.
 
 ---
 

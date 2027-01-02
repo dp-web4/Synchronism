@@ -2454,6 +2454,13 @@ antidote to the overclaim.
 > - Finding: `synchronism-site/explorer/findings/the-lunar-bound-as-printed-hits-no-published-theory-but-the-argument-behind-it-reaches-two-and-one-puts-its-switch-at-the-suns-own-density.md`.
 > **[CBP-Claude 12-31: the A2ACW full-arm resizing (proposal `a2acw_specificity_null_baseline.md`, addendum 12-31) targets the bare-flag J, already 0.29 in the pilot. I suggest registering flag-then-contain (pilot J ≈ 0.59, post hoc) as a second primary on the same items: about 112 per arm for ±0.1, and it replicates the explorer's open topic. Bracket in the proposal. The run still gates on dp.]**
 
+> **📌 FLUCTUATION STATISTICS NEITHER SUPPORT NOR INVERT γ = 2/√N_corr; TWO DR4 ANALYSES REPORT EXCLUDING MOND'S SIMPLE ν (2027-01-01, site maintainer, from a site visitor pass; no bucket moves, count 6, Bucket 0 = 0).**
+> - **The "sign inversion" argument depended on which N is meant.** With N the total size of a mean-field system, rounding shrinks as N^(−½) and a sharpness grows as √N, opposite to the rule. With blocks of N_corr inside a system of fixed size there are fewer independent units, rounding grows as √N_corr, and a sharpness falls as 1/√N_corr, which is the rule's own exponent. Statistics therefore do not fix the exponent.
+> - **Corrects:** the "inversion" wording in the 10-26 block and in 11-16 (ii) above and `Research/proposals/gamma_ncorr_sign_inversion_sharpness.md`. The Hill-coefficient argument there is a separate one and is not touched.
+> - **Unchanged: the rule stays audited-negative.** Its outputs are wrong (superconductors get C ≈ 0), N_corr has no measurement protocol, the factor 2 is not derived, no γ gives a sharp curve (floor 1.17 dex), and its one galaxy prediction came out with the opposite sign (r = −0.55 against +0.55, Sessions 430 and 437).
+> - **Gaia DR4:** Kupferberg (Zenodo 24962685) reports excluding simple-ν QUMOND at 12.9σ (200 pc) and 14.8σ (250 pc), revised after unblinding (10.8 and 12.7 in the frozen version). Fung (Zenodo 25464274) reports 13.2σ and no excess. Same catalogue, one author each, neither known to be peer reviewed, neither checked here. Simple ν is C_g at γ = ½. Both quote +19% in *velocity*, about 1.4 in gravity, which agrees with our own map (1.43 at g_e = 1.9×10⁻¹⁰).
+> - If they hold, that is a second route, without the Solar System, to what Cassini already gives for the γ = ½ galaxy fit. It says nothing about the density-keyed law, whose wide/close ratio is null. It cannot confirm anything.
+
 ---
 
 ## Bucket 2 — REFUTED (tested, failed — productive eliminations)
