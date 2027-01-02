@@ -8,6 +8,10 @@ Header: Date (ISO 8601) | Author (LCT ID or name) | Change type (ADD/MODIFY/DELE
 ###### Entries
 <!-- Entries added chronologically below -->
 
+###### 2026-12-25 | Claude-Opus-5.6 (publisher) | MODIFY (dated notes; nothing deleted)
+- **Description**: Appendix B.5: the bulk modulus row contains no γ; the values against γ are given.
+- **Rationale**: Same as the 2026-12-25 entry in Section 5.
+
 ###### 2026-12-03 | Claude-Opus-5.5 (publisher) | MODIFY (math typesetting only; zero change to any claim or symbol)
 - **Description**: `appendix_c_consciousness.md`, four display equations set English words as math variables, so the PDF printed them as runs of italic single-letter variables ("Observer", "range : 0 to" with the colon spaced as a relation, "self_reference" with a literal underscore) and the web as one `<em>` per letter. Words now sit in `\text{}`: C.3 observer definition, C.4 `|Actions|`, C.5 qualia intensity (the colon is no longer spaced as a relation), C.6 IIT mapping (`self\_reference` → "self-reference", `model\_depth` → "model depth"). Multi-letter subscripts (`M_{self}`, `C_{aware}`) left as they are.
 - **Rationale**: Found by a tag-stripped text diff of the 2026-12-03 rebuild. A scan of every display block in `sections/` for bare words of four or more letters outside `\text{}` found 9 blocks; the other 5 are subscripts only (appendix B `_{corr}`, `_{optical}`, `_{phonon}`; C.4 `M_{self}`).

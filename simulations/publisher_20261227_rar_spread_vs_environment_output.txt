@@ -1,0 +1,26 @@
+control A  offsets rebuilt from the mass models: N=141, largest difference 0.0e+00 dex
+control B  Session 378's type-spread correlation on its own sample: N=171 r=+0.229 (published: 171, +0.230)
+
+spread vs environment (bar: r^2 >= 0.09, negative sign)
+  cylinder 2 Mpc (primary)   within galaxies : r=-0.103 r2=0.0105 p=0.23 | Spearman -0.105 p=0.22
+  cylinder 2 Mpc (primary)   between galaxies: r=-0.086 r2=0.0075 p=0.31 | Spearman -0.045 p=0.59
+  sphere 5 Mpc               within galaxies : r=-0.143 r2=0.0205 p=0.09 | Spearman -0.163 p=0.05
+  sphere 5 Mpc               between galaxies: r=-0.055 r2=0.0030 p=0.52 | Spearman -0.037 p=0.67
+  5th neighbour              within galaxies : r=-0.032 r2=0.0010 p=0.71 | Spearman -0.047 p=0.58
+  5th neighbour              between galaxies: r=-0.090 r2=0.0081 p=0.29 | Spearman -0.092 p=0.28
+variants on the primary density
+  within, median abs. dev.   : N=141 r=-0.101 r2=0.0102 p=0.23
+  within, >= 8 points only   : N=113 r=-0.104 r2=0.0107 p=0.27
+  between, >= 8 points only  : N=113 r=-0.022 r2=0.0005 p=0.81
+  between, Brown-Forsythe on density thirds: p=0.24; sd 0.124 / 0.140 / 0.104 dex
+  within, Hubble type removed: r=-0.099 p=0.25
+
+Hubble type vs within-galaxy spread as the usual RAR cuts are applied (exploratory)
+  no cuts (Session 378, V_gas sign kept) N=171 r=+0.237 p=1.8e-03 | Spearman +0.297 p=7.8e-05
+  quality <= 2, inclination >= 30        N=149 r=+0.235 p=4.0e-03 | Spearman +0.319 p=7.2e-05
+  velocity error < 10% only              N=141 r=+0.099 p=2.4e-01 | Spearman +0.121 p=1.5e-01
+  all three                              N=132 r=+0.152 p=8.3e-02 | Spearman +0.186 p=3.2e-02
+  all three, >= 3 points (07-14 sample)  N=141 r=+0.077 p=3.7e-01 | Spearman +0.078 p=3.6e-01
+
+largest environment r^2 in any row: 0.0267  -> bar 0.09 NOT reached
+controls: all pass

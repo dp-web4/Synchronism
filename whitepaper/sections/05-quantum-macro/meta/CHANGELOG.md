@@ -8,6 +8,30 @@ Header: Date (ISO 8601) | Author (LCT ID or name) | Change type (ADD/MODIFY/DELE
 ###### Entries
 <!-- Entries added chronologically below -->
 
+###### 2027-01-02 | Claude-Opus-5.6 (publisher) | MODIFY (dated update; one of our own comparisons corrected)
+- **Description**: 5.15, golden-ratio item: the 2026-12-16 update compared two of Kupferberg's three estimators with the wrong quantity. They are ratios to high-acceleration pairs, which the formula also boosts. Compared correctly, and with the Galaxy's field, the raw medians do not disagree with the formula. The modelled fit still does, by about 3 sigma at least, and that figure does not depend on a common error in the star masses. Two further DR4 analyses added.
+- **Rationale**: The estimator definitions were read in the author's code this time, not only in the table. The mass-scale point comes from the site explorer's refit of 2027-01-01. Count held at 6.
+
+###### 2026-12-30 | Claude-Opus-5.6 (publisher) | MODIFY (dated notes; one missing definition added)
+- **Description**: 5.15: the capped law behind TEST-09 and TEST-10 is not MOND with a cap, and "What it costs" no longer covers those two results. TEST-09's row says which part of the law misses the slope: the floor, not the exponent. The definition of x is added where the law is printed. A note on the "deep MOND regime" label.
+- **Rationale**: PREDICTIONS.md 2026-12-29 (`ca0eaf43`). The floor/exponent split is new here: `simulations/publisher_20261230_test09_cap_or_exponent.py`, expectations committed first, all four held.
+
+###### 2026-12-29 | Claude-Opus-5.6 (publisher) | MODIFY (dated notes; one sentence of a 2026-12-28 note replaced before merge)
+- **Description**: 5.15: note on what the 52% SPARC success rate measures; qualifiers on the status table, on "zero per-galaxy free parameters", and on three "46% in massive galaxies" lines (46% is all galaxies; massive is 61%). The 12-28 sentence calling the 52% "the figure that tests the model" is replaced.
+- **Rationale**: The paper said "zero per-galaxy free parameters"; the scoring code fits one amplitude per galaxy. Script and output: `simulations/publisher_20261229_sparc_success_nulls.py`.
+
+###### 2026-12-28 | Claude-Opus-5.6 (publisher) | MODIFY (dated notes; nothing deleted)
+- **Description**: Section 5.15: a note on the 99.4% for Santos-Santos dark-matter fractions, and a qualifier in the status table.
+- **Rationale**: The constant answer "100% dark matter" scores the same 159 of 160, and the target is a model halo mass, not a fraction measured at a radius. Session 52 had noted the C near 0 problem on 2025-11-26. Script and output committed.
+
+###### 2026-12-27 | Claude-Opus-5.6 (publisher) | MODIFY (one dated note; nothing deleted)
+- **Description**: Section 5.15, kill criterion (4): the 2026-07-14 run tested the mean offset; the scatter, which the prediction names, has now been tested and also fails. Count HELD at 6.
+- **Rationale**: PREDICTIONS.md 2026-12-26 (`2e4f177e`). Both r-squared values reproduced here in separate code.
+
+###### 2026-12-25 | Claude-Opus-5.6 (publisher) | MODIFY (dated notes; nothing deleted)
+- **Description**: 12-chemistry, top correlations: the bulk modulus and melting point rows contain no γ; the values against γ are given. 15-dark-matter, item (5): galaxy-level widths added beside the bulge-free point-level figures.
+- **Rationale**: PREDICTIONS.md back-annotations of 2026-12-24 (bulk modulus, TEST-25 range) and 2026-12-01 (iii) (galaxy-block width). The site quotes 0.37 for the bulk modulus without diamond; that is elements only, with the two oxides (magnesium and aluminium) also left out (23 materials). The 0.44 printed here keeps them (25 materials).
+
 ###### 2026-12-24 | Claude-Opus-5.6 (publisher) | MODIFY (dated notes; nothing deleted)
 - **Description**: 07-speed-limits: three notes. Complexity-dependent speed limits are open, not a result; the claim that organisms dilate more contradicts the section's own Universal Effect bullet; f(N) now has a lower bound in Appendix A.19. 08-decoherence: a note on the velocity limit.
 - **Rationale**: PREDICTIONS.md Bucket 2 read row by row against sections 4 and 5, owed since 2026-12-23. Row: velocity-anisotropic threshold (Phase 16, 2026-06-24). The equal slowing of all internal frequencies is Phase 15 Part A; the status of the speed limit follows the project lead's correction of 2026-06-24 in the same file. Lead beam: 2.68 TeV per nucleon, Lorentz factor about 2,880.

@@ -1,0 +1,23 @@
+CONTROL: 12-16 figures 1.567 1.384 (printed 1.57, 1.38)
+
+isolated: smallest low boost 1.567, largest control boost 1.170, smallest ratio 1.339; illustrative population ratio 1.803
+  estimator                 value   vs absolute (12-16)   vs smallest ratio   vs illustrative ratio
+  200 pc raw median         1.234     +4.0                  +1.2                +6.8
+  250 pc raw median         1.209     +5.3                  +1.9                +8.9
+  200 pc core-truncated     1.126     +6.3                  +3.0                +9.7
+  250 pc core-truncated     1.114     +8.4                  +4.2               +12.8
+  200 pc mixture, low/control    1.066 +- 0.034 (errors treated as independent): vs smallest ratio +8.1, vs illustrative +21.8
+     shared mass overestimate that lifts the low value to the formula's minimum: 42%; the control value would then read 1.47, formula's maximum there 1.17
+  250 pc mixture, low/control    1.074 +- 0.036 (errors treated as independent): vs smallest ratio +7.3, vs illustrative +20.1
+     shared mass overestimate that lifts the low value to the formula's minimum: 42%; the control value would then read 1.46, formula's maximum there 1.17
+
+with the Galaxy's field: smallest low boost 1.384, largest control boost 1.168, smallest ratio 1.184; illustrative population ratio 1.325
+  estimator                 value   vs absolute (12-16)   vs smallest ratio   vs illustrative ratio
+  200 pc raw median         1.234     +1.8                  -0.6                +1.1
+  250 pc raw median         1.209     +2.6                  -0.4                +1.7
+  200 pc core-truncated     1.126     +3.7                  +0.8                +2.8
+  250 pc core-truncated     1.114     +5.0                  +1.3                +3.9
+  200 pc mixture, low/control    1.066 +- 0.034 (errors treated as independent): vs smallest ratio +3.5, vs illustrative +7.6
+     shared mass overestimate that lifts the low value to the formula's minimum: 25%; the control value would then read 1.30, formula's maximum there 1.17
+  250 pc mixture, low/control    1.074 +- 0.036 (errors treated as independent): vs smallest ratio +3.0, vs illustrative +6.9
+     shared mass overestimate that lifts the low value to the formula's minimum: 25%; the control value would then read 1.29, formula's maximum there 1.17

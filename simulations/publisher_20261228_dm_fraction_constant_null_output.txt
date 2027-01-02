@@ -1,0 +1,37 @@
+Session #52 volume lines: ['volume_pc3 = (4/3) * np.pi * (r_eff_kpc * 1000)**3']
+
+== Session #49 score, n = 160 ==
+  Session #49 model (A = 0.25, B = 1.62)               159/160 =  99.4%   mean error 0.0319
+  control successes: 159 vs 159 ok
+  control mean error: 0.0319 vs 0.0319 ok
+  control r(obs, pred): 0.186 vs 0.186 ok
+  C: median 2.2e-06, max 7.1e-05
+  constant: every galaxy 100% dark matter              159/160 =  99.4%   mean error 0.0319
+  constant: every galaxy 90%                           160/160 = 100.0%   mean error 0.0724
+  misses of the constant: ['PGC51017'] Mbar/M200 = [0.263]
+
+== The normalisation does not matter ==
+  A x 0.001                                            159/160 =  99.4%   mean error 0.0279
+  A x 0.01                                             159/160 =  99.4%   mean error 0.0313
+  A x 0.1                                              159/160 =  99.4%   mean error 0.0318
+  A x 10                                               159/160 =  99.4%   mean error 0.0319
+  A x 1000                                             159/160 =  99.4%   mean error 0.0319
+
+== Session #52, recalibrated ==
+  sphere 1 r_half: original 159/160, 0.0317   recalibrated 123/160, 0.1708
+  sphere 2 r_half: original 159/160, 0.0319   recalibrated 152/160, 0.0466
+  sphere 3 r_half: original 159/160, 0.0319   recalibrated 158/160, 0.0323
+
+== Is the target measured? ==
+  log M200 against log Vmax: cubic residual rms 0.00060 dex, max 0.00203 dex
+  slope of a straight line 3.17; Mbar/M200 median 0.0254, max 0.263
+
+== Same predictions against velocity-based fractions, 1 - Vb^2/V^2 ==
+  at the radius of Vmax: observed fraction median 0.69, range -0.60 to 0.94, V = 0 rows 0
+    Session #49 model                                   43/160 =  26.9%   mean error 0.4331
+    constant 100%                                       43/160 =  26.9%   mean error 0.4332
+    constant at the sample median (fitted)             101/160 =  63.1%   mean error 0.2327
+  at r_fid = 2 (Vmax/70) kpc: observed fraction median 0.59, range -2.41 to 0.95, V = 0 rows 0
+    Session #49 model                                   38/160 =  23.8%   mean error 0.4643
+    constant 100%                                       38/160 =  23.8%   mean error 0.4644
+    constant at the sample median (fitted)              76/160 =  47.5%   mean error 0.2441

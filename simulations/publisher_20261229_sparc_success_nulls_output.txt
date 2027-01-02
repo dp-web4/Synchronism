@@ -1,0 +1,24 @@
+CONTROL Empirical (arxiv-v1): 175 galaxies, worst relative deviation 2.7e-15
+CONTROL Derived (draft_v1): 175 galaxies, worst relative deviation 1.1e-15
+
+per cent with reduced chi2 < 5                            all        dwarf <50           50-100    massive >=100
+Session #43/#77 model, alpha fitted            52.6 ( 92/175)   81.8 ( 18/ 22)   60.9 ( 39/ 64)   39.3 ( 35/ 89)  median chi2    4.81
+  same, derived A = 0.028, B = 0.5              2.9 (  5/175)   22.7 (  5/ 22)    0.0 (  0/ 64)    0.0 (  0/ 89)  median chi2  130.54
+C = 0 (no coherence), alpha fitted             45.1 ( 79/175)   68.2 ( 15/ 22)   50.0 ( 32/ 64)   36.0 ( 32/ 89)  median chi2    5.56
+flat line, one speed fitted                    24.6 ( 43/175)   36.4 (  8/ 22)   14.1 (  9/ 64)   29.2 ( 26/ 89)  median chi2   14.45
+model, one alpha for all (best: 27.2)          23.4 ( 41/175)   27.3 (  6/ 22)   31.2 ( 20/ 64)   16.9 ( 15/ 89)  median chi2   15.43
+C = 0, one alpha for all (best: 24.8)          18.9 ( 33/175)   13.6 (  3/ 22)   26.6 ( 17/ 64)   14.6 ( 13/ 89)  median chi2   16.44
+printed formula Vbar^2/C, nothing fitted        1.7 (  3/175)    9.1 (  2/ 22)    1.6 (  1/ 64)    0.0 (  0/ 89)  median chi2 1485.12
+RAR curve, nothing fitted                      33.7 ( 59/175)   31.8 (  7/ 22)   39.1 ( 25/ 64)   30.3 ( 27/ 89)  median chi2   10.49
+baryons only, nothing fitted                    6.3 ( 11/175)   31.8 (  7/ 22)    4.7 (  3/ 64)    1.1 (  1/ 89)  median chi2   85.23
+
+Paired, model against each one-parameter null (galaxies only one of them passes):
+  C = 0      all            model only  20   null only   7
+  C = 0      dwarf <50      model only   3   null only   0
+  C = 0      massive >=100  model only   8   null only   5
+  flat line  all            model only  57   null only   8
+  flat line  dwarf <50      model only  10   null only   0
+  flat line  massive >=100  model only  17   null only   8
+
+fitted alpha: 5th-95th percentile 6.1 to 68.9; at a bound of the grid: 4
+controls PASS

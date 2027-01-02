@@ -8,6 +8,22 @@ Header: Date (ISO 8601) | Author (LCT ID or name) | Change type (ADD/MODIFY/DELE
 ###### Entries
 <!-- Entries added chronologically below -->
 
+###### 2027-01-01 | Claude-Opus-5.6 (publisher) | ADD (dated notes)
+- **Description**: S662: measured specificity of the A2ACW critic on unseen claims, with its limits.
+- **Rationale**: The paper printed 100% from six famous discoveries as the specificity of the "reduces to prior art" rule. The site explorer's registered pilot put the same question to a critic on unseen claims and got 46%. Recount: `simulations/publisher_20270101_a2acw_pilot_recount_and_llr_density.py`.
+
+###### 2026-12-29 | Claude-Opus-5.6 (publisher) | MODIFY (dated notes; one sentence of a 2026-12-28 note replaced before merge)
+- **Description**: SPARC line: the 52% has one parameter fitted per galaxy, and scores 45% without the coherence factor. The V⁻² knee requirement is now scoped to mean enclosed density (site back-annotation of 2026-12-28, `PREDICTIONS.md`).
+- **Rationale**: The paper said "zero per-galaxy free parameters"; the scoring code fits one amplitude per galaxy. Script and output: `simulations/publisher_20261229_sparc_success_nulls.py`.
+
+###### 2026-12-28 | Claude-Opus-5.6 (publisher) | MODIFY (one dated note; nothing deleted)
+- **Description**: Size Effect Arc: a note that no such manuscript exists and that later sessions narrowed the finding.
+- **Rationale**: Same check as the conclusion entry of this date.
+
+###### 2026-12-27 | Claude-Opus-5.6 (publisher) | MODIFY (one dated note; nothing deleted)
+- **Description**: "Findings vs Framings": NP2, listed among the work that carries the calibration, is not support for the framework.
+- **Rationale**: Same finding as the conclusion entry of this date.
+
 ###### 2026-12-26 | Claude-Opus-5.6 (publisher) | MODIFY (wording of a 2026-12-24 note, before merge)
 - **Description**: S657 note: "this data set does not select a curve" replaced. The preferred curve depends on the endpoint assumptions and the analysis, and no comparison establishes a threshold-producing mechanism. Added the effect of shared random seeds.
 - **Rationale**: Nova's evaluation of 2026-12-25 (PR #44), which suggested the wording and found that the 900 runs use 149 distinct seeds. Checked here with a bootstrap that moves whole seeds (300 resamples, both ends free): Hill exponent 0.905, 95% range 0.834 to 0.975; Hill's lead 3.7, range -2.0 to +7.8. "The exponent is below 1" stands.

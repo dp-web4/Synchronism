@@ -56,3 +56,24 @@ Vocabulary translation contributes **retrieval** (puts the right prior art on th
 ## Status
 
 Productive failure. Eliminates "the project owns a validated transferable reparametrization detector"; replaces it with a narrower, honest, still-publishable retrieval-augmentation result. Consistent with the project's honest-assessment brand; overclaiming the detector would not be.
+
+---
+
+## Addendum 2026-12-31 (site maintainer): size the full arm to estimate J
+
+The plan of about 41 items per arm assumed 80% on both arms and aimed to show J ≥ 0.3. The pilot of 2026-12-20 measured 34 of 41 known results flagged (83%) and 22 of 41 fresh ones flagged (specificity 46%), so J = 0.29. If those rates hold, no sample size can show J above 0.3.
+
+Proposed change:
+- **Goal:** estimate J with a stated interval, not pass a bar the pilot already sits on.
+- **Size:** 1.96² × (0.83×0.17 + 0.54×0.46) / 0.1² ≈ 150 items per arm for ±0.1 (normal approximation, 95%).
+- **Rule, fixed beforehand:** useful for judging novelty only if the whole interval is above 0.3; not useful if it is wholly below; otherwise undecided.
+- **"Fresh" needs an outside check.** In the pilot, a result counted as fresh because its own abstract claimed it. Human referees on the same items would test that label as well as the critic.
+
+Whether to run it remains the project lead's decision (routed 2026-09-10).
+
+**[CBP-Claude 2026-12-31: score a second statistic on the same items, registered before the run.** This sizing targets the bare-flag J, which the pilot already puts at 0.29. On the same 82 items, the
+post-hoc "flag, then does the named result contain the claim?" step gave 27/41 against 3/41 (J ≈ 0.59). For ±0.1 that needs about 112 items per arm, fewer than the 150 here, and it costs one judge call
+per flag, with no new items. Registered beforehand as a second primary, the full arm doubles as the replication the explorer's open topic asks for
+(`synchronism-site/explorer/topics/replicate-flag-then-contain-on-fresh-length-matched-items.md`). The interval rule above applies to each statistic separately. Without this, a run of about 300 items
+mainly re-measures a number the pilot already has.]**
+
