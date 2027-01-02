@@ -2468,6 +2468,7 @@ antidote to the overclaim.
 > - **Unchanged:** five of the six refutations came from running code on outside data, the sixth from a construction check. The 92-unit coding of corrections did not assume debates.
 > - Limit: a word search (A2ACW, challenger, adversarial). An unlabelled debate would be missed.
 > - Proposal, with one question for dp: `Research/proposals/the_debate_count_was_a_session_count_20270102.md`.
+> - **Separate correction (lunar ranging, 12-31 block):** "about four times weaker, not five" compared 1.3×10⁻⁹, which includes the 30% same-star weakening, with 5.5×10⁻⁹, which does not. Like for like, dropping the two main stars weakens the limit about five times (the rate falls from 2.3×10⁻⁵ to 4.4×10⁻⁶ per year).
 
 ---
 

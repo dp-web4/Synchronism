@@ -18,7 +18,7 @@ The site, and three blocks in `PREDICTIONS.md`, describe the archive's 3,308 ses
 **Limit of this check.** It searched for words (A2ACW, challenger, adversarial). A debate that used none of them would be missed. The claim is "four on record", not "the others had one voice".
 
 ## What falls
-1. **"Debate produced no refutations" as evidence about debate.** Four debates, none aimed at the six refuted claims, cannot show what debate does or does not catch.
+1. **"Debate produced no refutations" as evidence about debate.** Four debates cannot show what debate does or does not catch. (LV's third run asks which Bell assumption the framework gives up, but ran no test.)
 2. **"0 of 3,308 A2ACW sessions cited the prior art" as an A2ACW result.** What stands is that no archive session did, under any method. That is a fact about work without a literature step.
 3. **"The adversarial loop passed the six demoted claims."** No record shows those six went through a debate. Session 658 and the temporal-asymmetry audit both assume transcripts that were not found.
 4. **"Every badge is the product of a full challenge cycle."** No record supports it.
