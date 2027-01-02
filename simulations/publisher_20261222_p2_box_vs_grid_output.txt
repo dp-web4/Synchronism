@@ -1,0 +1,5 @@
+N=201 L=40 a=5 h=0.200 b/a= 4.0 a/h= 25.0 | g_in/g0 0.4957 | vs infinite-box 0.4791: +3.47% | vs finite-box form 0.4952: +0.10%
+N=201 L=40 a=2.5 h=0.200 b/a= 8.0 a/h= 12.5 | g_in/g0 0.4878 | vs infinite-box 0.4791: +1.81% | vs finite-box form 0.4830: +0.99%
+N=401 L=40 a=5 h=0.100 b/a= 4.0 a/h= 50.0 | g_in/g0 0.4943 | vs infinite-box 0.4791: +3.18% | vs finite-box form 0.4952: -0.18%
+N=401 L=80 a=5 h=0.200 b/a= 8.0 a/h= 25.0 | g_in/g0 0.4852 | vs infinite-box 0.4791: +1.28% | vs finite-box form 0.4830: +0.45%
+N=501 L=50 a=2.5 h=0.100 b/a=10.0 a/h= 25.0 | g_in/g0 0.4840 | vs infinite-box 0.4791: +1.02% | vs finite-box form 0.4816: +0.49%

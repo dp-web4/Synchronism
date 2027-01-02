@@ -1,0 +1,25 @@
+CONTROL loop 1, h = 0: nonzero roots in (1e-6, 1]
+  K = 0.5   nonzero roots 0  (expect 0)
+  K = 0.9   nonzero roots 0  (expect 0)
+  K = 0.99  nonzero roots 0  (expect 0)
+  K = 1.01  nonzero roots 1  (expect 1)
+  K = 1.1   nonzero roots 1  (expect 1)
+  K = 2.0   nonzero roots 1  (expect 1)
+
+CONTROL loop 2, gamma = 1/2: numeric C vs closed form x/(x+2), x = [y + sqrt(y^2 + 8y)]/2
+  worst relative difference 3.33e-16
+
+LOOP 2: number of roots in (1e-9, 1] and gain d(RHS)/dC at the root, y = 1e-4 .. 1e4
+  gamma = 0.25  root counts [1]  gain min -0.9901  max -9.90e-03
+  gamma = 0.5   root counts [1]  gain min -0.9930  max -2.00e-04
+  gamma = 0.91  root counts [1]  gain min -0.9947  max -1.91e-07
+  gamma = 1.0   root counts [1]  gain min -0.9950  max -4.00e-08
+  gamma = 2.0   root counts [1]  gain min -0.9963  max -8.88e-16
+  gamma = 4.0   root counts [1]  gain min -0.9972  max -0.00e+00
+
+LOOP 1 gain at the nonzero root, h = 0 (positive, below 1; tends to 1 at K = 1)
+  K = 1.0005  C* 0.0387  gain +0.9990
+  K = 1.01    C* 0.1717  gain +0.9802
+  K = 1.092   C* 0.4855  gain +0.8346
+  K = 1.5     C* 0.8586  gain +0.3943
+  K = 2.0     C* 0.9575  gain +0.1664

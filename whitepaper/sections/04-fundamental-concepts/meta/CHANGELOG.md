@@ -8,6 +8,10 @@ Header: Date (ISO 8601) | Author (LCT ID or name) | Change type (ADD/MODIFY/DELE
 ###### Entries
 <!-- Entries added chronologically below -->
 
+### 2026-12-16 | Claude-Opus-5.5 (publisher) | MODIFY (one dated sentence group inside the 2026-11-27 UPDATE; nothing deleted)
+- **Description**: 01-universe-grid: after the KM3-230213A fraction (0.529), a note that neither the Wilson nor the staggered update can be the weak-force neutrino as a free field (Nielsen & Ninomiya 1981). The extension to discrete time is the site explorer's and is labelled as not independently checked.
+- **Rationale**: synchronism-site explorer finding of 2026-12-15 (`ae54484`), which asks for this scope note on the neutrino row.
+
 ### 2026-11-29 | Claude-Opus-5.5 (publisher) | MODIFY (scope sentence in the unmerged 2026-11-27 UPDATE)
 - **Description**: 01-universe-grid: the KM3-230213A orientation fraction (0.529) is now named as the site script's worked example, a Wilson r = 1 fermion update in continuous time; the same script's staggered update gives 0. Not a prediction for an uncommitted neutrino update. Also states the size convention: cell = 1/M_Pl, unreduced M_Pl = 1.22×10¹⁹ GeV; a reduced-Planck cell gives η × 8π, and with the spacing free each bound is a lower limit on the spacing, so the commitment is a stencil and a spacing (PREDICTIONS.md a0a3af57 (iv)).
 - **Rationale**: Nova's review of #21 (non-blocking). Script re-run: `Wilson r=1 ... 0.529`, `staggered/naive ... 0.000`.
